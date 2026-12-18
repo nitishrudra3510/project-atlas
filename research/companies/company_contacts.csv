@@ -1,0 +1,43 @@
+id,company_id,location_id,contact_type,value,label
+704e8f50-2f6f-5653-b26f-b1c21fd0cbcb,b2d4853c-fdb8-58fc-a3ab-dc03af00edd0,,email,info@ycombinator.com,'Other Inquiries' address on the official contact page
+a799ab54-6a8e-5da3-ae64-3968b5632b2f,948d3ef8-f10b-59ff-9ea5-099ceb296dea,,email,partnerships@500.co,Partnerships address linked (mailto) from the official contact page
+c7b05430-6f4d-5679-9b16-ca98279e36fa,ce91d589-2d33-5bc2-8ecc-0f813f9e2e14,,phone,+65 6677 8139,'Call us' number on the official global contact page
+57ede4df-f40f-54fb-9865-fdccabd655e5,db36d0f7-a0c8-52ee-a17f-f2a78afaa1de,,email,inquiry@cognizant.com,Organization email declared in the homepage structured data
+c15b1962-4e88-5680-a67c-b6baa23854d4,8cf7d6b4-5606-575c-83a0-58ffeece2450,,email,sales@freshworks.com,Sales address on the official contact page
+32ef9b90-48f1-5aae-b65e-4f7c25805fbb,8cf7d6b4-5606-575c-83a0-58ffeece2450,,phone,+1 855 747 6767,"Listed for 'HQ: San Mateo, CA' on the official contact page"
+7da92df6-07be-5536-a134-25798ff2c9d5,caa21727-3ec3-5abc-bbd6-fef1ae07f028,,phone,1-800-664-9073,Telephone link on the official US contact page
+661a332f-a65a-556e-9505-42610a8df17f,fc60aa80-56cd-59aa-8df3-ddf4bc5e0c1b,,phone,+1 888 482 7768,Global Headquarters phone (+1 888 HUBSPOT) on the official contact page
+b2a5bb78-576b-5458-a3f6-736cc8c90afc,158a3657-ab45-5e45-a053-b2235559ca43,,email,enquiries@wpp.com,'General enquiries' address on the official contacts page
+feade829-66f4-5deb-87f1-fb9de69c71d0,158a3657-ab45-5e45-a053-b2235559ca43,,phone,+44 (0)20 7282 4600,"Investor enquiries – general questions (WPP plc, Sea Containers, London) on the official contacts page"
+ecd9ca50-d69e-5f8c-9949-310fca004d3b,9a6797bf-9ce9-5c7c-a722-364f83bdac1d,,email,connect@havas.com,'Need help now?' general address on the official site
+894f739d-e65a-56b4-a7fe-5f9321400be3,06b71c2e-07ab-5210-8d47-5416223d59c6,,email,press@figma.com,Press address linked (mailto) from the official contact page
+e2c22e32-da9e-5bdf-bea0-6a00e11c1036,6a951265-35a4-5302-ac0e-779141aa4a77,,email,newyork@pentagram.com,New York office address on the official contact page
+3fc5a49f-a49b-5270-828b-b0b81c9b3234,6a951265-35a4-5302-ac0e-779141aa4a77,,phone,+1 212 683 7000,New York office (250 Park Avenue South) on the official contact page
+9578c3d8-1544-5994-b7d0-731246a80116,601a9e6c-2dd7-58dc-890a-71d8a2e8cf36,,phone,(503) 928-3188,"Portland, OR office (2035 NW Front Ave) on the official contact page"
+364072e6-64f4-5e22-a209-8cab59213329,adea86d1-cfa9-5541-b36e-fa395fd17a9e,,email,comms@seek.com.au,Media relations address on the official contact page
+b23a1bd2-7461-5cf4-9a59-c47e8ee72478,adea86d1-cfa9-5541-b36e-fa395fd17a9e,,phone,+61 3 8517 4100,Investor relations enquiries phone on the official contact page
+b6c756a6-7e93-5df9-94ba-e5ce541157bf,505f1411-0ed1-5205-adea-8e7dd2c3329a,,phone,+31 (0)20 569 5911,"Randstad global head office, Diemen, on the official contact page"
+ed820a41-f965-5e8a-a6b4-3b6ce64141d0,90f30bba-7e89-561c-8d7c-549e641e2036,,phone,1.855.432.0924,'Or contact us by phone' number on the official US contact page
+037b01dd-0926-58cf-beec-01f3e95fee65,7071e06a-e147-5976-8687-2c64cf22ca3a,,phone,+1 617 572 2000,"Headquarters, Bain & Company, Inc., 350 Boylston Street, Boston, on the official contact page"
+f1c26f00-6477-533a-86f2-21a7d70ec6e0,e4cc828f-41df-520d-8c6d-c5dc4eda8f9a,,email,contact@ey.com,Organization email declared in the ey.com homepage structured data
+c209f03a-0342-5825-bee1-707a824bf404,e2094017-5aa9-5f20-870f-2953f2fe3ae0,,email,pr@lw.com,Press address linked (mailto) from the official homepage
+b3a74542-c582-5082-bd2c-d2586a7af36f,bdf580f9-c231-5bdc-988e-821a290fdf6a,,phone,+44 20 7936 4000,London office (100 Bishopsgate) on the official contact page
+96e0f445-390b-540a-9eb1-fba9f14a625e,1481140f-06f5-5937-b864-297a5a6f6715,,email,press@coursera.org,Press team address on the official contact page
+9f815397-3dde-5595-9ac6-875cca0b874a,54e2bfc2-0f23-535d-8cdc-ab501180c001,,phone,1-800-835-2362,Member Support number on the official contact page
+574b4918-5a55-51b9-b2f0-e44418d588a9,2de84a9a-e288-57e5-adff-18a52464187d,,phone,+41 61 688 11 11,Organization telephone declared in the homepage structured data
+efec20e8-18f0-505f-b4ad-52c69bf9e45d,3cceefee-7838-5a42-85cc-d64e2d12c335,,phone,+41 61 324 11 11,'Global' telephone on the official contacts page
+151c6c6e-84e9-52a3-b93e-3021956696dd,d308b27f-4cd6-585d-9084-7c8c6a026d3a,,phone,(800) 328-5979,UnitedHealth Group general phone on the official contact page
+371286ee-cc5f-53fb-99d6-3f7c0cbfa492,7b2b80c1-a6d2-5a29-82a2-393267505d07,,email,ir@walmart.com,Investor relations address on the official contact page
+49589019-c2d9-5358-9453-6e6fe8dd896a,7b2b80c1-a6d2-5a29-82a2-393267505d07,,phone,1-800-925-6278,Customer service (1-800-WALMART) on the official contact page
+318be195-58e3-562f-bdf4-103ba6d92888,4a546631-f294-5015-8821-99cea524fe54,,email,press@postnord.com,Media relations address on the official group contact page
+308ce62e-d801-5d58-bff9-8b3b33fe4520,4a546631-f294-5015-8821-99cea524fe54,,phone,+46 10 436 10 10,"Media contacts, Sweden and Group, on the official contact page"
+d6602c87-81d0-5876-a00f-81afefb93c2f,649bd640-81d8-51ee-83f8-3f8f179dcf64,,email,office@spotify.com,"Listed for 'Spotify HQ, Spotify AB, Regeringsgatan 19, Stockholm' on the official contact page"
+f4c1fc2d-9de8-5725-abd9-8bcdafbb4835,df0533a4-0122-5cf5-b515-14bff46730ec,,email,TWDC.pressinquiries@Disney.com,Press inquiries address linked (mailto) from the official contact page
+98fb25c0-d0e2-5263-b235-524baf1fe0b4,5666c6c2-500d-5465-bce0-a6a606fa6689,,email,contact.press@airbnb.com,General press inquiries address on the official newsroom contact page
+daa346de-f027-5cd0-8dfa-a9e7f8f89c6e,4c0a8c5f-b382-5057-8512-8f390571b435,,phone,+1 703 883 1000,"Global Headquarters, 7930 Jones Branch Drive, McLean, on the official contact page"
+93fdb742-9ba8-56b5-b2f2-4478f099a1d0,f256104b-4a35-5813-bdcd-0a26dbd76396,,email,Businessinquiry.americas@aecom.com,Americas business-inquiry address on the official contact page (regional addresses also listed)
+a1a387ef-1b48-5249-bdc8-5d512816c6bc,0f8792fc-f4f5-5cc6-99c3-621dcb0ad425,,phone,+46 8 695 60 00,"Group telephone (Gjörwellsgatan 22, Stockholm) on the official contact page"
+c218e40a-daaa-5e33-8d12-0324d18a2389,4fdf0e8f-0b8e-5843-adfa-b9132729725e,,phone,(402) 399-1000,"Headquarters, 1917 S. 67th Street, Omaha, on the official contact page"
+c3bbe91e-da94-5916-ab86-25b7bc451f67,67f3afa0-5815-5bca-a3d3-71311f578672,,email,support@cohere.com,Support address linked (mailto) from the official site
+f772fb72-f7c2-5734-9808-f7d59fa065c3,524bc0d0-39fd-5be8-9713-2ab11aa53af5,,email,press@mistral.ai,'Press and events' address on the official contact page
+986de851-069a-519f-822c-6a4d12d80a28,1785fbe3-19b2-5ca3-81df-54dce75687d8,,phone,+1 416 363 9491,"Canada main office, Brookfield Place, 181 Bay Street, Toronto, on the official contact page"

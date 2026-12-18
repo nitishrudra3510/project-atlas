@@ -1,0 +1,63 @@
+# Leads only: names and domains to CHECK. A lead is not evidence; see docs in README.md of this folder.
+@startup-accelerators-incubators
+Techstars|techstars.com;Seedcamp|seedcamp.com;Entrepreneur First|joinef.com;MassChallenge|masschallenge.org;Startupbootcamp|startupbootcamp.org;Rockstart|rockstart.com;Station F|stationf.co;SOSV|sosv.com;Alchemist Accelerator|alchemistaccelerator.com;Dreamit Ventures|dreamit.com;Capital Factory|capitalfactory.com;1871|1871.com;Flat6Labs|flat6labs.com;Startmate|startmate.com;Cicada Innovations|cicadainnovations.com;Accelerace|accelerace.io;Startup Wise Guys|startupwiseguys.com;Berkeley SkyDeck|skydeck.berkeley.edu;AngelPad|angelpad.com;gener8tor|gener8tor.com;Chinaccelerator|chinaccelerator.com;Wayra|wayra.com;H-FARM|h-farm.com;Venture Catalysts|venturecatalysts.in;T-Hub|t-hub.co;CIIE.CO|ciie.co;Endeavor|endeavor.org;Idealab|idealab.com;Hub71|hub71.com;in5|infive.ae;BLOCK71|block71.co;Startup Chile|startupchile.org;Le Village by CA|levillagebyca.com;NUMA|numa.co;Axel Springer Plug and Play|axelspringerplugandplay.com;IndieBio|indiebio.co;HAX|hax.co;Maker's Row|makersrow.com;Greentown Labs|greentownlabs.com;mHUB|mhubchicago.com;Elemental Impact|elementalimpact.com;LAUNCH|launch.co;Village Global|villageglobal.com;Betaworks|betaworks.com;Conception X|conceptionx.org;Creative Destruction Lab|creativedestructionlab.com;MaRS Discovery District|marsdd.com;Communitech|communitech.ca;DMZ|dmz.torontomu.ca;Surge|surgeahead.com;Accel Atoms|atoms.accel.com;100X.VC|100x.vc;Z Nation Lab|znationlab.com;NSRCEL|nsrcel.org;Villgro|villgro.org
+@venture-studios
+Rocket Internet|rocket-internet.com;Atomic|atomic.vc;eFounders|efounders.com;Hexa|hexa.com;High Alpha|highalpha.com;Pioneer Square Labs|psl.com;Founders Factory|foundersfactory.com;Blenheim Chalcot|blenheimchalcot.com;Science Inc.|science-inc.com;Expa|expa.com;Flagship Pioneering|flagshippioneering.com;Team8|team8.vc;Mach49|mach49.com;Human Ventures|human.vc;Builders|builders.studio;Finleap|finleap.com;Project A|project-a.com
+@startup-formation-services
+Firstbase|firstbase.io;Doola|doola.com;Clerky|clerky.com;LegalZoom|legalzoom.com;ZenBusiness|zenbusiness.com;Northwest Registered Agent|northwestregisteredagent.com;Incfile|bizee.com;Osome|osome.com;Sleek|sleek.com;Vakilsearch|vakilsearch.com;IndiaFilings|indiafilings.com;1st Formations|1stformations.co.uk;Xolo|xolo.io;Companies Made Simple|companiesmadesimple.com;Harvard Business Services|delawareinc.com
+@startup-workspaces
+WeWork|wework.com;IWG|iwgplc.com;Industrious|industriousoffice.com;Awfis|awfis.com;91springboard|91springboard.com;Smartworks|smartworksoffice.com;The Hive|thehive.com;JustCo|justcoglobal.com;Mindspace|mindspace.me;Impact Hub|impacthub.net;Talent Garden|talentgarden.com;Betahaus|betahaus.com;Knotel|knotel.com;Servcorp|servcorp.com;Fishburners|fishburners.org;Stone & Chalk|stoneandchalk.com.au;The Office Group|theofficegroup.com;Huckletree|huckletree.com;Workspace Group|workspace.co.uk;Deskpass|deskpass.com;LiquidSpace|liquidspace.com;Convene|convene.com;Letswork|letswork.io;AstroLabs|astrolabs.com
+@startup-operations-platforms
+Carta|carta.com;AngelList|angellist.com;Crunchbase|crunchbase.com;Gust|gust.com;Republic|republic.com;Wefunder|wefunder.com;SeedInvest|seedinvest.com;StartEngine|startengine.com;Crowdcube|crowdcube.com;Seedrs|seedrs.com;Kickstarter|kickstarter.com;Indiegogo|indiegogo.com;F6S|f6s.com;Product Hunt|producthunt.com;Pulley|pulley.com;Tracxn|tracxn.com;Dealroom.co|dealroom.co;LetsVenture|letsventure.com;Mercury|mercury.com;Brex|brex.com;Ledgy|ledgy.com;Capdesk|capdesk.com;OurCrowd|ourcrowd.com;Companisto|companisto.com;Seedblink|seedblink.com;Funderbeam|funderbeam.com
+@entrepreneurship-programs
+Startup Grind|startupgrind.com;On Deck|beondeck.com;Reforge|reforge.com;Junior Achievement|jaworldwide.org;SCORE|score.org;Acumen|acumen.org;Ashoka|ashoka.org;NFTE|nfte.com
+@custom-software-development
+Globant|globant.com;Endava|endava.com;SoftServe|softserveinc.com;Intellias|intellias.com;ELEKS|eleks.com;N-iX|n-ix.com;Ciklum|ciklum.com;Luxoft|luxoft.com;Netguru|netguru.com;Persistent Systems|persistent.com;Encora|encora.com;BairesDev|bairesdev.com;10Pearls|10pearls.com;Andela|andela.com;Toptal|toptal.com;STX Next|stxnext.com;Softeq|softeq.com;ScienceSoft|scnsoft.com;Itransition|itransition.com;DataArt|dataart.com;Xebia|xebia.com;Nearsure|nearsure.com;Wizeline|wizeline.com;Reaktor|reaktor.com;Futurice|futurice.com;Nagarro|nagarro.com;CI&T|ciandt.com;Stefanini|stefanini.com;Grid Dynamics|griddynamics.com;Innowise|innowise.com;Infopulse|infopulse.com;Sigma Software|sigma.software;Tietoevry|tietoevry.com;Exadel|exadel.com
+@web-application-development
+Thoughtbot|thoughtbot.com;10up|10up.com;Lullabot|lullabot.com;Acquia|acquia.com;Automattic|automattic.com;Human Made|humanmade.com;Bitovi|bitovi.com;Evil Martians|evilmartians.com
+@mobile-application-development
+Appinventiv|appinventiv.com;Fueled|fueled.com;WillowTree|willowtreeapps.com;Robosoft Technologies|robosoftin.com;ustwo|ustwo.com;Hyperlink InfoSystem|hyperlinkinfosystem.com
+@it-consulting-services
+Infosys|infosys.com;Wipro|wipro.com;Tata Consultancy Services|tcs.com;HCLTech|hcltech.com;Tech Mahindra|techmahindra.com;LTIMindtree|ltimindtree.com;Mphasis|mphasis.com;Capgemini|capgemini.com;Atos|atos.net;CGI|cgi.com;DXC Technology|dxc.com;Sopra Steria|soprasteria.com;Reply|reply.com;Indra|indracompany.com;Softcat|softcat.com;NCS|ncs.co;Datacom|datacom.com;Kainos|kainos.com;Bechtle|bechtle.com;adesso|adesso.de;Netcompany|netcompany.com;Slalom|slalom.com;Perficient|perficient.com;Birlasoft|birlasoft.com;Zensar|zensar.com;Hexaware|hexaware.com;Coforge|coforge.com;Fujitsu|fujitsu.com;Injazat|injazat.com;Bouvet|bouvet.no
+@cybersecurity-services
+CrowdStrike|crowdstrike.com;Palo Alto Networks|paloaltonetworks.com;Fortinet|fortinet.com;Check Point|checkpoint.com;Trend Micro|trendmicro.com;Sophos|sophos.com;Darktrace|darktrace.com;Kaspersky|kaspersky.com;Bitdefender|bitdefender.com;ESET|eset.com;Rapid7|rapid7.com;NCC Group|nccgroup.com;SentinelOne|sentinelone.com;WithSecure|withsecure.com;Zscaler|zscaler.com;Quick Heal|quickheal.co.in;CyberArk|cyberark.com;Tenable|tenable.com;Snyk|snyk.io;Group-IB|group-ib.com
+@it-managed-services
+Rackspace Technology|rackspace.com;Kyndryl|kyndryl.com;Insight Enterprises|insight.com;Computacenter|computacenter.com;CDW|cdw.com;OVHcloud|ovhcloud.com
+@software-testing-qa
+BrowserStack|browserstack.com;Sauce Labs|saucelabs.com;Tricentis|tricentis.com;Applause|applause.com;QA Wolf|qawolf.com;LambdaTest|lambdatest.com;SmartBear|smartbear.com;Qualitest|qualitestgroup.com;Cigniti|cigniti.com;Testlio|testlio.com
+@devops-infrastructure-services
+HashiCorp|hashicorp.com;Red Hat|redhat.com;SUSE|suse.com;Canonical|canonical.com;Puppet|puppet.com;CircleCI|circleci.com
+@business-intelligence-services
+Qlik|qlik.com;MicroStrategy|microstrategy.com;Fractal Analytics|fractal.ai;Mu Sigma|mu-sigma.com;Sisense|sisense.com
+@b2b-saas
+ServiceNow|servicenow.com;Zendesk|zendesk.com;Intercom|intercom.com;Box|box.com;DocuSign|docusign.com;Dropbox|dropbox.com;Workiva|workiva.com;Zuora|zuora.com;Chargebee|chargebee.com;Veeva Systems|veeva.com;Coupa|coupa.com;Pipefy|pipefy.com;Typeform|typeform.com;SurveyMonkey|surveymonkey.com;TeamViewer|teamviewer.com;Kissflow|kissflow.com;CleverTap|clevertap.com;Whatfix|whatfix.com;Sprinklr|sprinklr.com;Gainsight|gainsight.com;Contentful|contentful.com;Storyblok|storyblok.com;Wix|wix.com;Squarespace|squarespace.com;SafetyCulture|safetyculture.com;Personio|personio.com;LeadSquared|leadsquared.com
+@crm-software
+Zoho|zoho.com;Pipedrive|pipedrive.com;Copper|copper.com;Insightly|insightly.com;SugarCRM|sugarcrm.com;Close|close.com;Creatio|creatio.com;Attio|attio.com;Kommo|kommo.com
+@erp-software
+SAP|sap.com;Oracle|oracle.com;Odoo|odoo.com;Infor|infor.com;Epicor|epicor.com;Sage|sage.com;IFS|ifs.com;Unit4|unit4.com;Acumatica|acumatica.com;Visma|visma.com;TOTVS|totvs.com;TechnologyOne|technology1.com;Ramco Systems|ramco.com;Tally Solutions|tallysolutions.com;MYOB|myob.com;ERPNext|frappe.io
+@project-management-software
+Asana|asana.com;monday.com|monday.com;Smartsheet|smartsheet.com;ClickUp|clickup.com;Wrike|wrike.com;Basecamp|basecamp.com;Linear|linear.app;Teamwork.com|teamwork.com;Planview|planview.com
+@marketing-automation-software
+Mailchimp|mailchimp.com;Klaviyo|klaviyo.com;Braze|braze.com;ActiveCampaign|activecampaign.com;Brevo|brevo.com;Iterable|iterable.com;MoEngage|moengage.com;WebEngage|webengage.com;Insider|useinsider.com;Campaign Monitor|campaignmonitor.com;Hootsuite|hootsuite.com;GetResponse|getresponse.com
+@collaboration-software
+Slack|slack.com;Zoom|zoom.com;Miro|miro.com;Notion|notion.com;Airtable|airtable.com;Mural|mural.co;Mattermost|mattermost.com;Nextcloud|nextcloud.com;Loom|loom.com;Evernote|evernote.com
+@developer-tools
+GitLab|gitlab.com;GitHub|github.com;JetBrains|jetbrains.com;Postman|postman.com;Docker|docker.com;Sentry|sentry.io;Datadog|datadoghq.com;New Relic|newrelic.com;Twilio|twilio.com;Vercel|vercel.com;Netlify|netlify.com;MongoDB|mongodb.com;Elastic|elastic.co;Grafana Labs|grafana.com;PagerDuty|pagerduty.com;Redis|redis.io;Algolia|algolia.com;Supabase|supabase.com
+@cloud-platform-products
+Cloudflare|cloudflare.com;DigitalOcean|digitalocean.com;Snowflake|snowflake.com;Fastly|fastly.com;Akamai|akamai.com;Hetzner|hetzner.com;Nutanix|nutanix.com
+@digital-marketing-strategy
+Publicis Groupe|publicisgroupe.com;Interpublic Group|interpublic.com;Stagwell|stagwellglobal.com;S4 Capital|s4capital.com;VML|vml.com;Digitas|digitas.com;R/GA|rga.com;AKQA|akqa.com;Wunderman Thompson|wundermanthompson.com;BBDO|bbdo.com;DDB|ddb.com;TBWA|tbwa.com;McCann|mccann.com;Leo Burnett|leoburnett.com;Saatchi & Saatchi|saatchi.com;Grey|grey.com;FCB|fcb.com;Dept|deptagency.com;Wieden+Kennedy|wk.com;Droga5|droga5.com;Hakuhodo|hakuhodo-global.com;Cheil Worldwide|cheil.com;M&C Saatchi|mcsaatchi.com;Mother|motherlondon.com;72andSunny|72andsunny.com;Anomaly|anomaly.com;Crispin|cpbgroup.com;Jellyfish|jellyfish.com;Bartle Bogle Hegarty|bartleboglehegarty.com;Serviceplan|serviceplan.com;Jung von Matt|jvm.com;Clemenger BBDO|clemengerbbdo.com.au;Memac Ogilvy|memacogilvy.com;Webchutney|dentsuwebchutney.com;WATConsult|watconsult.com;Schbang|schbang.com;Social Beat|socialbeat.in
+@performance-advertising
+Tinuiti|tinuiti.com;WebFX|webfx.com;Merkle|merkle.com;iProspect|iprospect.com;Brainlabs|brainlabsdigital.com;Wpromote|wpromote.com;AdRoll|adroll.com;Performics|performics.com;Smartly|smartly.io;Marin Software|marinsoftware.com
+@search-engine-marketing
+Semrush|semrush.com;Ahrefs|ahrefs.com;Moz|moz.com;BrightEdge|brightedge.com;Conductor|conductor.com;Searchmetrics|searchmetrics.com;Similarweb|similarweb.com;SISTRIX|sistrix.com;Botify|botify.com;Yext|yext.com
+@content-marketing
+Contently|contently.com;Skyword|skyword.com;Outbrain|outbrain.com;Taboola|taboola.com;Brafton|brafton.com;NewsCred|newscred.com
+@social-influencer-marketing
+We Are Social|wearesocial.com;Sprout Social|sproutsocial.com;Buffer|buffer.com;Later|later.com;Upfluence|upfluence.com;Traackr|traackr.com;AspireIQ|aspire.io;HypeAuditor|hypeauditor.com;VaynerMedia|vaynermedia.com;The Goat Agency|goatagency.com;Emplifi|emplifi.io;Meltwater|meltwater.com
+@digital-advertising-networks
+The Trade Desk|thetradedesk.com;Criteo|criteo.com;InMobi|inmobi.com;PubMatic|pubmatic.com;Magnite|magnite.com;Teads|teads.com;Media.net|media.net;JCDecaux|jcdecaux.com;Clear Channel Outdoor|clearchanneloutdoor.com;Lamar Advertising|lamar.com;Outfront Media|outfront.com;Stroeer|stroeer.com;AppLovin|applovin.com;Index Exchange|indexexchange.com;OpenX|openx.com;Adform|adform.com;Affle|affle.com;Digital Turbine|digitalturbine.com;oOh!media|oohmedia.com.au;Smaato|smaato.com;Equativ|equativ.com;RTB House|rtbhouse.com
+@marketing-analytics-measurement
+AppsFlyer|appsflyer.com;Adjust|adjust.com;Comscore|comscore.com;DoubleVerify|doubleverify.com;Integral Ad Science|integralads.com;Branch|branch.io;Amplitude|amplitude.com;Mixpanel|mixpanel.com;Hotjar|hotjar.com;Optimizely|optimizely.com;Matomo|matomo.org;Singular|singular.net
+@affiliate-partner-marketing
+Awin|awin.com;CJ Affiliate|cj.com;Rakuten Advertising|rakutenadvertising.com;impact.com|impact.com;Tradedoubler|tradedoubler.com;PartnerStack|partnerstack.com;Admitad|admitad.com;Skimlinks|skimlinks.com;ClickBank|clickbank.com;Webgains|webgains.com

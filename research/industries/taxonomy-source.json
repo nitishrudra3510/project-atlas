@@ -1,0 +1,324 @@
+{
+  "version": "1.0.0",
+  "id_namespace": "project-atlas:industry",
+  "industries": [
+    {
+      "slug": "startups-emerging-businesses",
+      "name": "Startups and Emerging Businesses",
+      "description": "Cross-cutting business-building services for newly formed or high-growth ventures. This is not a company age or funding-stage label; classify a startup by its actual operating industry unless it primarily provides startup support.",
+      "subcategories": [
+        {"slug": "startup-accelerators-incubators", "name": "Startup Accelerators and Incubators", "description": "Includes organizations that cohort, mentor, fund, or provide structured incubation to early-stage ventures."},
+        {"slug": "venture-studios", "name": "Venture Studios", "description": "Includes organizations that repeatedly originate and build companies using shared teams, capital, and operating infrastructure."},
+        {"slug": "startup-formation-services", "name": "Startup Formation Services", "description": "Includes services focused on incorporation, company setup, founder administration, and early venture operations."},
+        {"slug": "startup-advisory", "name": "Startup Advisory", "description": "Includes specialist advisory firms serving early-stage ventures on launch, fundraising readiness, or operating foundations."},
+        {"slug": "entrepreneurship-programs", "name": "Entrepreneurship Programs", "description": "Includes independent programs that teach or support venture creation rather than general education."},
+        {"slug": "startup-workspaces", "name": "Startup Workspaces and Innovation Hubs", "description": "Includes shared workspaces and hubs whose primary service is supporting startup and innovation communities."},
+        {"slug": "startup-operations-platforms", "name": "Startup Operations Platforms", "description": "Includes products specifically designed to coordinate early-stage company formation, governance, or founder operations."}
+      ]
+    },
+    {
+      "slug": "it-software-development",
+      "name": "IT and Software Development",
+      "description": "Software engineering, IT delivery, and managed technology services. Use for organizations whose primary activity is building or operating technology for clients, not for software product vendors.",
+      "subcategories": [
+        {"slug": "custom-software-development", "name": "Custom Software Development", "description": "Includes client-specific software engineering and application delivery."},
+        {"slug": "enterprise-software-development", "name": "Enterprise Software Development", "description": "Includes bespoke enterprise systems and integrations delivered as contracted engineering work."},
+        {"slug": "web-application-development", "name": "Web Application Development", "description": "Includes client work centered on websites, web applications, and browser-based systems."},
+        {"slug": "mobile-application-development", "name": "Mobile Application Development", "description": "Includes client work centered on native or cross-platform mobile applications."},
+        {"slug": "cloud-application-development", "name": "Cloud Application Development", "description": "Includes designing and building client cloud-native applications and migrations."},
+        {"slug": "devops-infrastructure-services", "name": "DevOps and Infrastructure Services", "description": "Includes implementation and operation of cloud, platform, deployment, and infrastructure systems for clients."},
+        {"slug": "cybersecurity-services", "name": "Cybersecurity Services", "description": "Includes contracted security assessment, implementation, incident response, and managed security."},
+        {"slug": "it-consulting-services", "name": "IT Consulting Services", "description": "Includes technology architecture, implementation planning, and IT transformation advisory."},
+        {"slug": "software-testing-qa", "name": "Software Testing and Quality Assurance", "description": "Includes independent or contracted software testing, test automation, and quality engineering."},
+        {"slug": "data-engineering-services", "name": "Data Engineering Services", "description": "Includes client data integration, pipelines, platforms, and engineering."},
+        {"slug": "business-intelligence-services", "name": "Business Intelligence Services", "description": "Includes client analytics, reporting, and decision-support implementation."},
+        {"slug": "it-managed-services", "name": "IT Managed Services", "description": "Includes ongoing outsourced IT operations, support, and infrastructure management."}
+      ]
+    },
+    {
+      "slug": "saas-technology-products",
+      "name": "SaaS and Technology Products",
+      "description": "Repeatable software or technology products sold or licensed to multiple customers. Use product subcategories here rather than client-specific software delivery.",
+      "subcategories": [
+        {"slug": "b2b-saas", "name": "B2B SaaS", "description": "Includes subscription software primarily sold to organizations when no more specific product category applies."},
+        {"slug": "b2c-saas", "name": "B2C SaaS", "description": "Includes subscription software primarily sold directly to individual consumers."},
+        {"slug": "crm-software", "name": "CRM Software", "description": "Includes products whose core function is customer, sales, or relationship management."},
+        {"slug": "erp-software", "name": "ERP Software", "description": "Includes products coordinating finance, supply, production, or other enterprise resource processes."},
+        {"slug": "project-management-software", "name": "Project Management Software", "description": "Includes software for planning, assigning, and tracking projects and work."},
+        {"slug": "marketing-automation-software", "name": "Marketing Automation Software", "description": "Includes software that automates campaign execution, lead workflows, or marketing operations."},
+        {"slug": "hr-technology-products", "name": "HR Technology Products", "description": "Includes software products for human resources, talent, payroll, or workforce management."},
+        {"slug": "collaboration-software", "name": "Collaboration Software", "description": "Includes products for team communication, shared work, and collaboration."},
+        {"slug": "developer-tools", "name": "Developer Tools", "description": "Includes software products primarily used to build, test, deploy, or observe software."},
+        {"slug": "cloud-platform-products", "name": "Cloud Platform Products", "description": "Includes commercial cloud platforms and reusable infrastructure products."},
+        {"slug": "productivity-software", "name": "Productivity Software", "description": "Includes general-purpose consumer or business software for individual productivity not better classified above."}
+      ]
+    },
+    {
+      "slug": "digital-marketing-advertising",
+      "name": "Digital Marketing and Advertising",
+      "description": "Services or products primarily used to plan, deliver, optimize, or measure digital promotion. Excludes design-only studios and marketing software vendors.",
+      "subcategories": [
+        {"slug": "digital-marketing-strategy", "name": "Digital Marketing Strategy", "description": "Includes digital channel strategy and campaign planning as a primary client service."},
+        {"slug": "performance-advertising", "name": "Performance Advertising", "description": "Includes paid digital media buying and conversion-focused campaign management."},
+        {"slug": "search-engine-marketing", "name": "Search Engine Marketing", "description": "Includes SEO and paid search services where search visibility is the main offering."},
+        {"slug": "content-marketing", "name": "Content Marketing", "description": "Includes content planning and distribution designed to support client marketing outcomes."},
+        {"slug": "social-influencer-marketing", "name": "Social and Influencer Marketing", "description": "Includes social channel management, creator campaigns, and influencer marketing services."},
+        {"slug": "digital-advertising-networks", "name": "Digital Advertising Networks", "description": "Includes platforms or networks that connect digital advertisers and publishers."},
+        {"slug": "marketing-analytics-measurement", "name": "Marketing Analytics and Measurement", "description": "Includes services focused on campaign attribution, analytics, and marketing measurement."},
+        {"slug": "affiliate-partner-marketing", "name": "Affiliate and Partner Marketing", "description": "Includes performance-based partner, referral, and affiliate campaign services."}
+      ]
+    },
+    {
+      "slug": "ui-ux-graphic-design",
+      "name": "UI/UX and Graphic Design",
+      "description": "Specialist visual, interaction, and experience design providers. Use for design-led businesses; software implementation belongs under IT services.",
+      "subcategories": [
+        {"slug": "ux-research", "name": "User Experience Research", "description": "Includes user research, usability studies, and evidence-led experience evaluation."},
+        {"slug": "product-experience-design", "name": "Product and Experience Design", "description": "Includes end-to-end digital product interaction and experience design."},
+        {"slug": "user-interface-design", "name": "User Interface Design", "description": "Includes visual interface systems and interaction specifications for digital products."},
+        {"slug": "graphic-design", "name": "Graphic Design", "description": "Includes visual communication and graphic design services."},
+        {"slug": "brand-identity-design", "name": "Brand Identity Design", "description": "Includes visual identity systems, logos, and brand design services."},
+        {"slug": "design-systems", "name": "Design Systems", "description": "Includes creation and governance of reusable design languages and component systems."},
+        {"slug": "motion-visual-design", "name": "Motion and Visual Design", "description": "Includes motion graphics, animation, and visual design for communication or products."},
+        {"slug": "service-design", "name": "Service Design", "description": "Includes design of multi-channel services, user journeys, and supporting service operations."},
+        {"slug": "accessibility-design", "name": "Accessible and Inclusive Design", "description": "Includes specialist accessibility audits and inclusive experience design."}
+      ]
+    },
+    {
+      "slug": "hr-recruitment",
+      "name": "HR and Recruitment",
+      "description": "People operations, talent acquisition, and workforce services. Classify HR software products under SaaS when product sales are primary.",
+      "subcategories": [
+        {"slug": "recruitment-staffing", "name": "Recruitment and Staffing", "description": "Includes permanent hiring, contingent staffing, and recruitment process services."},
+        {"slug": "executive-search", "name": "Executive Search", "description": "Includes retained leadership and senior executive placement."},
+        {"slug": "payroll-benefits-services", "name": "Payroll and Benefits Services", "description": "Includes payroll processing, benefits administration, and related employer services."},
+        {"slug": "hr-consulting", "name": "HR Consulting", "description": "Includes people strategy, HR operating model, and policy advisory."},
+        {"slug": "learning-development", "name": "Learning and Development Services", "description": "Includes workforce training and talent development services sold to employers."},
+        {"slug": "workforce-management", "name": "Workforce Management Services", "description": "Includes outsourced workforce scheduling, contingent labor, and workforce operations."},
+        {"slug": "background-screening", "name": "Employment Screening", "description": "Includes lawful employment background, credential, and reference screening services."},
+        {"slug": "outplacement-career-services", "name": "Outplacement and Career Services", "description": "Includes employer-sponsored transition and career placement services."}
+      ]
+    },
+    {
+      "slug": "finance-fintech",
+      "name": "Finance and Fintech",
+      "description": "Financial institutions, financial technology products, and financial operations. Classify providers by their primary regulated or commercial financial activity.",
+      "subcategories": [
+        {"slug": "digital-payments", "name": "Digital Payments", "description": "Includes payment processing, wallets, remittances, and payment infrastructure."},
+        {"slug": "digital-banking", "name": "Digital Banking", "description": "Includes digital-first deposit-taking, business banking, and banking platforms."},
+        {"slug": "lending-credit", "name": "Lending and Credit", "description": "Includes consumer or commercial credit origination and lending platforms."},
+        {"slug": "wealth-investment-management", "name": "Wealth and Investment Management", "description": "Includes investment, brokerage, and wealth-management services or platforms."},
+        {"slug": "insurance-insurtech", "name": "Insurance and Insurtech", "description": "Includes insurance underwriting, distribution, administration, and enabling technology."},
+        {"slug": "regtech-compliance", "name": "Regtech and Financial Compliance", "description": "Includes products and services supporting financial regulatory compliance and reporting."},
+        {"slug": "accounting-finance-operations", "name": "Accounting and Finance Operations", "description": "Includes accounting, bookkeeping, and finance operations primarily for businesses."},
+        {"slug": "capital-markets", "name": "Capital Markets", "description": "Includes securities trading, market infrastructure, and investment banking."},
+        {"slug": "financial-data-infrastructure", "name": "Financial Data and Infrastructure", "description": "Includes financial data, identity, risk, and infrastructure used by financial institutions."}
+      ]
+    },
+    {
+      "slug": "business-consulting",
+      "name": "Business Consulting",
+      "description": "Advisory services that improve organizational strategy, operations, or performance, excluding specialist legal advice and pure IT implementation.",
+      "subcategories": [
+        {"slug": "strategy-consulting", "name": "Strategy Consulting", "description": "Includes corporate, growth, market-entry, and portfolio strategy advisory."},
+        {"slug": "management-consulting", "name": "Management Consulting", "description": "Includes organization, operating-model, and management effectiveness advisory."},
+        {"slug": "operations-consulting", "name": "Operations Consulting", "description": "Includes process, procurement, supply, and operational performance improvement."},
+        {"slug": "technology-transformation-consulting", "name": "Technology Transformation Consulting", "description": "Includes business-led technology transformation and digital operating-model advisory."},
+        {"slug": "risk-governance-consulting", "name": "Risk and Governance Consulting", "description": "Includes enterprise risk, controls, governance, and non-legal compliance advisory."},
+        {"slug": "sustainability-consulting", "name": "Sustainability Consulting", "description": "Includes climate, ESG, and sustainability strategy and implementation advisory."},
+        {"slug": "market-research-consulting", "name": "Market Research and Insights", "description": "Includes commissioned market intelligence, customer research, and commercial insights."},
+        {"slug": "human-capital-consulting", "name": "Human Capital Consulting", "description": "Includes workforce strategy and organization change advisory distinct from recruitment."}
+      ]
+    },
+    {
+      "slug": "legal-professional-services",
+      "name": "Legal and Professional Services",
+      "description": "Organizations providing legal counsel or closely regulated professional expertise. Use for legal practices and specialist professional firms, not general management consultancy.",
+      "subcategories": [
+        {"slug": "corporate-commercial-law", "name": "Corporate and Commercial Law", "description": "Includes company transactions, commercial contracts, and corporate counsel."},
+        {"slug": "litigation-dispute-resolution", "name": "Litigation and Dispute Resolution", "description": "Includes court litigation, arbitration, and dispute resolution services."},
+        {"slug": "intellectual-property-law", "name": "Intellectual Property Law", "description": "Includes patent, trademark, copyright, and related IP legal practice."},
+        {"slug": "employment-law", "name": "Employment Law", "description": "Includes employer or worker legal advice on employment relationships."},
+        {"slug": "tax-legal-advisory", "name": "Tax Legal Advisory", "description": "Includes legal interpretation and counsel on tax obligations and disputes."},
+        {"slug": "immigration-law-services", "name": "Immigration Law Services", "description": "Includes legal representation on immigration, visas, and mobility matters."},
+        {"slug": "regulatory-legal-compliance", "name": "Regulatory Legal Compliance", "description": "Includes legal advice on regulated industries and compliance obligations."},
+        {"slug": "accounting-audit-professional", "name": "Accounting and Audit Practices", "description": "Includes licensed accounting, audit, and assurance practices where these are the primary professional service."}
+      ]
+    },
+    {
+      "slug": "manufacturing-industrial",
+      "name": "Manufacturing and Industrial",
+      "description": "Businesses that transform materials or components into physical goods or industrial equipment. Use for manufacturers rather than distributors or logistics providers.",
+      "subcategories": [
+        {"slug": "electronics-manufacturing", "name": "Electronics Manufacturing", "description": "Includes manufacturers of electronic components, devices, and equipment."},
+        {"slug": "automotive-manufacturing", "name": "Automotive Manufacturing", "description": "Includes manufacturers of vehicles, powertrains, and automotive components."},
+        {"slug": "industrial-machinery", "name": "Industrial Machinery and Equipment", "description": "Includes manufacturers of machinery, tools, and production equipment."},
+        {"slug": "materials-metals-chemicals", "name": "Materials, Metals, and Chemicals", "description": "Includes primary producers of industrial materials, metals, and chemicals."},
+        {"slug": "aerospace-manufacturing", "name": "Aerospace Manufacturing", "description": "Includes manufacturers of aircraft, spacecraft, and aerospace systems."},
+        {"slug": "medical-device-manufacturing", "name": "Medical Device Manufacturing", "description": "Includes manufacturers of regulated medical devices and diagnostic equipment."},
+        {"slug": "industrial-automation-products", "name": "Industrial Automation Products", "description": "Includes makers of control systems, sensors, robotics, and factory automation equipment."},
+        {"slug": "contract-manufacturing", "name": "Contract Manufacturing", "description": "Includes firms that manufacture products or components for other brands."},
+        {"slug": "packaging-manufacturing", "name": "Packaging Manufacturing", "description": "Includes producers of commercial and consumer packaging materials and systems."}
+      ]
+    },
+    {
+      "slug": "education-edtech",
+      "name": "Education and EdTech",
+      "description": "Education providers and technologies whose principal purpose is learning, teaching, or educational administration.",
+      "subcategories": [
+        {"slug": "early-childhood-primary-education", "name": "Early Childhood and Primary Education", "description": "Includes early-years and primary education providers and learning services."},
+        {"slug": "k12-education", "name": "K-12 Education", "description": "Includes schools and products serving primary and secondary school education."},
+        {"slug": "higher-education", "name": "Higher Education", "description": "Includes universities, colleges, and services primarily for post-secondary education."},
+        {"slug": "online-learning-platforms", "name": "Online Learning Platforms", "description": "Includes digital platforms delivering structured courses and learning content."},
+        {"slug": "vocational-professional-training", "name": "Vocational and Professional Training", "description": "Includes occupational skills, certification, and vocational learning providers."},
+        {"slug": "assessment-credentialing", "name": "Assessment and Credentialing", "description": "Includes education assessment, testing, and credential services."},
+        {"slug": "language-learning", "name": "Language Learning", "description": "Includes language instruction providers and language-learning products."},
+        {"slug": "corporate-learning", "name": "Corporate Learning", "description": "Includes learning platforms and training providers focused on employee development."}
+      ]
+    },
+    {
+      "slug": "healthcare-healthtech",
+      "name": "Healthcare and HealthTech",
+      "description": "Care delivery, health products, and healthcare technology. Distinguish providers of care from pharmaceutical, medical device, and software vendors.",
+      "subcategories": [
+        {"slug": "healthcare-providers", "name": "Healthcare Providers", "description": "Includes hospitals, clinics, and organizations delivering clinical care."},
+        {"slug": "digital-health-services", "name": "Digital Health Services", "description": "Includes remote care and digital clinical services delivered to patients or providers."},
+        {"slug": "medical-technology-devices", "name": "Medical Technology and Devices", "description": "Includes medical equipment, devices, and clinical technology products."},
+        {"slug": "diagnostics-laboratories", "name": "Diagnostics and Laboratories", "description": "Includes diagnostic testing, laboratory services, and clinical testing systems."},
+        {"slug": "pharmaceutical-biotechnology", "name": "Pharmaceuticals and Biotechnology", "description": "Includes research, development, and manufacture of medicines and therapeutic biotechnology."},
+        {"slug": "healthcare-administration", "name": "Healthcare Administration Services", "description": "Includes billing, claims, care coordination, and administrative services for healthcare organizations."},
+        {"slug": "mental-behavioral-health", "name": "Mental and Behavioral Health", "description": "Includes providers and products focused on mental or behavioral healthcare."},
+        {"slug": "pharmacy-services", "name": "Pharmacy Services", "description": "Includes dispensing and pharmacy services, excluding general retail without a pharmacy focus."},
+        {"slug": "health-data-software", "name": "Health Data and Software", "description": "Includes software and data products for clinical records, analytics, and healthcare operations."}
+      ]
+    },
+    {
+      "slug": "ecommerce-retail",
+      "name": "E-commerce and Retail",
+      "description": "Businesses selling goods through digital or physical retail channels. Classify marketplace software vendors under SaaS when they sell tools rather than operate a marketplace.",
+      "subcategories": [
+        {"slug": "online-marketplaces", "name": "Online Marketplaces", "description": "Includes platforms that connect third-party buyers and sellers of goods."},
+        {"slug": "ecommerce-platforms", "name": "E-commerce Platforms", "description": "Includes hosted or licensed commerce storefront products sold to merchants."},
+        {"slug": "online-retailers", "name": "Online Retailers", "description": "Includes retailers whose primary sales channel is direct online sales."},
+        {"slug": "omnichannel-retail", "name": "Omnichannel Retail", "description": "Includes retailers operating integrated online and physical sales channels."},
+        {"slug": "direct-to-consumer-brands", "name": "Direct-to-Consumer Brands", "description": "Includes brands primarily selling their own goods directly to consumers."},
+        {"slug": "grocery-food-retail", "name": "Grocery and Food Retail", "description": "Includes retail and online grocery businesses selling food to end consumers."},
+        {"slug": "specialty-retail", "name": "Specialty Retail", "description": "Includes focused retail businesses not better classified by a more specific product sector."},
+        {"slug": "resale-recommerce", "name": "Resale and Recommerce", "description": "Includes businesses facilitating or conducting resale of previously owned goods."}
+      ]
+    },
+    {
+      "slug": "logistics-supply-chain",
+      "name": "Logistics and Supply Chain",
+      "description": "Physical movement, storage, and coordination of goods. Classify pure software vendors under SaaS unless they also operate logistics services as their primary business.",
+      "subcategories": [
+        {"slug": "freight-forwarding", "name": "Freight Forwarding", "description": "Includes arranging and managing international or domestic freight transport."},
+        {"slug": "ocean-shipping", "name": "Ocean Shipping", "description": "Includes maritime cargo carriers and ocean container shipping operations."},
+        {"slug": "last-mile-delivery", "name": "Last-Mile Delivery", "description": "Includes parcel and goods delivery from local distribution points to recipients."},
+        {"slug": "warehousing-fulfillment", "name": "Warehousing and Fulfillment", "description": "Includes storage, order picking, packing, and fulfillment operations."},
+        {"slug": "supply-chain-services", "name": "Supply Chain Services", "description": "Includes operated supply-chain planning, procurement, and managed logistics services."},
+        {"slug": "cold-chain-logistics", "name": "Cold Chain Logistics", "description": "Includes temperature-controlled storage and transport of goods."},
+        {"slug": "customs-trade-compliance", "name": "Customs and Trade Compliance", "description": "Includes customs brokerage and trade documentation services."},
+        {"slug": "courier-postal-services", "name": "Courier and Postal Services", "description": "Includes parcel, express, and postal delivery networks."},
+        {"slug": "fleet-transport-operations", "name": "Fleet and Transport Operations", "description": "Includes commercial road freight and managed fleet operations."}
+      ]
+    },
+    {
+      "slug": "real-estate-construction",
+      "name": "Real Estate and Construction",
+      "description": "Property ownership, development, brokerage, construction, and property technology. Architecture and engineering design providers belong in their specialist category.",
+      "subcategories": [
+        {"slug": "property-development", "name": "Property Development", "description": "Includes businesses developing residential, commercial, or mixed-use property."},
+        {"slug": "residential-property", "name": "Residential Property", "description": "Includes residential property ownership, development, and residential brokerage."},
+        {"slug": "commercial-real-estate", "name": "Commercial Real Estate", "description": "Includes commercial property ownership, leasing, and investment."},
+        {"slug": "real-estate-brokerage", "name": "Real Estate Brokerage", "description": "Includes property transaction and brokerage services."},
+        {"slug": "property-management", "name": "Property Management", "description": "Includes ongoing management of real estate assets and rental operations."},
+        {"slug": "construction-contractors", "name": "Construction Contractors", "description": "Includes general and specialist construction and building contractors."},
+        {"slug": "property-technology", "name": "Property Technology", "description": "Includes digital products focused on property transactions, management, or real-estate operations."},
+        {"slug": "infrastructure-construction", "name": "Infrastructure Construction", "description": "Includes construction of civil infrastructure and major public works."},
+        {"slug": "building-materials", "name": "Building Materials", "description": "Includes producers and suppliers of materials specifically for building and construction."}
+      ]
+    },
+    {
+      "slug": "media-entertainment",
+      "name": "Media and Entertainment",
+      "description": "Businesses producing, publishing, distributing, or monetizing editorial and entertainment content.",
+      "subcategories": [
+        {"slug": "film-television-production", "name": "Film and Television Production", "description": "Includes production studios and producers of scripted or unscripted screen content."},
+        {"slug": "streaming-media", "name": "Streaming Media", "description": "Includes on-demand or live digital audio and video distribution services."},
+        {"slug": "music-recording-publishing", "name": "Music and Recording", "description": "Includes music labels, recording, and music publishing businesses."},
+        {"slug": "video-game-publishers", "name": "Video Game Publishers", "description": "Includes game studios and publishers of interactive entertainment."},
+        {"slug": "book-digital-publishing", "name": "Book and Digital Publishing", "description": "Includes publishers of books and digital editorial works."},
+        {"slug": "news-journalism", "name": "News and Journalism", "description": "Includes editorial newsrooms and journalism-led media publishers."},
+        {"slug": "sports-media", "name": "Sports Media", "description": "Includes sports content producers, rights holders, and sports media publishers."},
+        {"slug": "creator-content-platforms", "name": "Creator and Content Platforms", "description": "Includes platforms centered on creator distribution and audience monetization."},
+        {"slug": "live-entertainment-events", "name": "Live Entertainment and Events", "description": "Includes promoters and operators of ticketed entertainment and cultural events."}
+      ]
+    },
+    {
+      "slug": "hospitality-tourism",
+      "name": "Hospitality and Tourism",
+      "description": "Lodging, food service, travel planning, and visitor experiences. Transport carriers belong here only when travel hospitality is the primary service.",
+      "subcategories": [
+        {"slug": "hotels-lodging", "name": "Hotels and Lodging", "description": "Includes hotels, resorts, hostels, and other accommodation operators."},
+        {"slug": "vacation-rentals", "name": "Vacation Rentals", "description": "Includes operators and marketplaces focused on short-term accommodation."},
+        {"slug": "travel-booking-platforms", "name": "Travel Booking Platforms", "description": "Includes consumer platforms booking travel, stays, or travel experiences."},
+        {"slug": "tour-operators", "name": "Tour Operators", "description": "Includes businesses organizing guided tours and packaged visitor experiences."},
+        {"slug": "destination-management", "name": "Destination Management", "description": "Includes destination marketing, visitor services, and tourism development organizations."},
+        {"slug": "restaurants-foodservice", "name": "Restaurants and Food Service", "description": "Includes restaurant groups, catering, and organized food-service operators."},
+        {"slug": "hospitality-technology", "name": "Hospitality Technology", "description": "Includes technology products primarily serving lodging, restaurants, or travel operators."},
+        {"slug": "travel-services", "name": "Travel Services", "description": "Includes travel agencies and itinerary or trip services not better classified above."}
+      ]
+    },
+    {
+      "slug": "architecture-engineering",
+      "name": "Architecture and Engineering",
+      "description": "Professional design and engineering services for buildings, infrastructure, and industrial systems. Construction execution belongs under Real Estate and Construction.",
+      "subcategories": [
+        {"slug": "architecture-practice", "name": "Architecture Practices", "description": "Includes architectural planning and design practices."},
+        {"slug": "civil-structural-engineering", "name": "Civil and Structural Engineering", "description": "Includes structural and civil design and engineering consultancy."},
+        {"slug": "mechanical-electrical-engineering", "name": "Mechanical and Electrical Engineering", "description": "Includes building and industrial mechanical or electrical engineering design."},
+        {"slug": "environmental-engineering", "name": "Environmental Engineering", "description": "Includes engineering services for environmental infrastructure and remediation."},
+        {"slug": "infrastructure-design", "name": "Infrastructure Design", "description": "Includes planning and engineering design of transport and public infrastructure."},
+        {"slug": "surveying-geospatial", "name": "Surveying and Geospatial Services", "description": "Includes land surveying, mapping, and geospatial measurement services."},
+        {"slug": "landscape-architecture", "name": "Landscape Architecture", "description": "Includes landscape planning and design of outdoor environments."},
+        {"slug": "interior-architecture", "name": "Interior Architecture", "description": "Includes spatial planning and interior architectural design services."},
+        {"slug": "engineering-consulting", "name": "Engineering Consulting", "description": "Includes multidisciplinary engineering analysis and advisory not captured by a specialty above."},
+        {"slug": "bim-digital-construction-design", "name": "BIM and Digital Design", "description": "Includes specialist building information modeling and digital design services."}
+      ]
+    },
+    {
+      "slug": "ai-emerging-technology",
+      "name": "AI and Emerging Technology",
+      "description": "Companies whose core product or research develops artificial intelligence or emerging digital technologies. Use a more specific operating industry when AI is only an enabling feature.",
+      "subcategories": [
+        {"slug": "generative-ai", "name": "Generative AI", "description": "Includes models and products generating text, images, audio, video, or code."},
+        {"slug": "machine-learning-platforms", "name": "Machine Learning Platforms", "description": "Includes platforms for training, deploying, and operating machine-learning systems."},
+        {"slug": "computer-vision", "name": "Computer Vision", "description": "Includes products interpreting or generating information from images and video."},
+        {"slug": "natural-language-processing", "name": "Natural Language Processing", "description": "Includes products focused on language understanding, search, translation, and speech."},
+        {"slug": "ai-agents-automation", "name": "AI Agents and Automation", "description": "Includes autonomous or agentic systems and AI-centered workflow automation."},
+        {"slug": "robotics", "name": "Robotics", "description": "Includes autonomous robots and robotic systems combining software and physical actuation."},
+        {"slug": "ai-infrastructure", "name": "AI Infrastructure", "description": "Includes compute, data, and deployment infrastructure specialized for AI workloads."},
+        {"slug": "data-science-platforms", "name": "Data Science Platforms", "description": "Includes platforms for advanced analytics, data science, and model operations."},
+        {"slug": "internet-of-things", "name": "Internet of Things", "description": "Includes connected-device platforms and IoT systems where connectivity is the core product."},
+        {"slug": "blockchain-web3", "name": "Blockchain and Web3", "description": "Includes distributed-ledger infrastructure and blockchain-native products."},
+        {"slug": "quantum-emerging-computing", "name": "Quantum and Emerging Computing", "description": "Includes quantum computing and other pre-mainstream computing platforms."}
+      ]
+    },
+    {
+      "slug": "other-business-sectors",
+      "name": "Other Business Sectors",
+      "description": "Residual sector for economically distinct activities not represented by another industry. Reclassify when a better-defined industry is added; do not use as a convenience for unknown companies.",
+      "subcategories": [
+        {"slug": "agriculture-agtech", "name": "Agriculture and AgTech", "description": "Includes crop and livestock production and agriculture-specific technology or services."},
+        {"slug": "energy-utilities", "name": "Energy and Utilities", "description": "Includes electricity, gas, water, and energy generation or distribution operators."},
+        {"slug": "climate-environmental-services", "name": "Climate and Environmental Services", "description": "Includes environmental services and climate businesses not classified as consulting."},
+        {"slug": "telecommunications", "name": "Telecommunications", "description": "Includes telecommunications carriers and network access providers."},
+        {"slug": "consumer-goods", "name": "Consumer Goods", "description": "Includes consumer product businesses not better categorized as retail or manufacturing."},
+        {"slug": "mobility-transit", "name": "Mobility and Transit", "description": "Includes passenger mobility, public transit, and transport services outside freight logistics."},
+        {"slug": "security-defense", "name": "Security and Defense", "description": "Includes security services and defense systems not better classified as IT or manufacturing."},
+        {"slug": "diversified-holdings", "name": "Diversified Holdings", "description": "Includes diversified parent companies with no clearly dominant operating sector."}
+      ]
+    }
+  ]
+}

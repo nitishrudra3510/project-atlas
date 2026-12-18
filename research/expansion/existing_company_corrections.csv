@@ -1,0 +1,66 @@
+slug,field,previous_value,new_value,kind,reason,source_url
+y-combinator,founded_year,(empty),2005,completed,Wikidata inception (P571) 2005,https://www.wikidata.org/wiki/Q2616400
+founder-institute,public_contact_url,(empty),https://fi.co/support,completed,Contact page on the official website,https://fi.co/support
+epam-systems,legal_name,(empty),"EPAM SYSTEMS, INC.",completed,Active GLEIF record of the parent entity named by the company's Wikidata item,https://api.gleif.org/api/v1/lei-records/549300XCR4R530HJP604
+epam-systems,founded_year,(empty),1993,completed,Wikidata inception (P571) 1993,https://www.wikidata.org/wiki/Q1275613
+salesforce,employee_range,(empty),"10,001+",completed,"35,000 employees (2019, Wikidata)",https://www.wikidata.org/wiki/Q941127
+hubspot,legal_name,(empty),"HUBSPOT, INC.",completed,Active GLEIF record of the parent entity named by the company's Wikidata item,https://api.gleif.org/api/v1/lei-records/529900BLNVEW0MVKJB37
+atlassian,founded_year,(empty),2002,completed,foundingDate in the page's structured data: 2002,https://www.atlassian.com/
+wpp,founded_year,(empty),1971,completed,Wikidata inception (P571) 1971,https://www.wikidata.org/wiki/Q1318049
+wpp,employee_range,(empty),"10,001+",completed,"109,000 employees (2022, Wikidata)",https://www.wikidata.org/wiki/Q1318049
+ogilvy,employee_range,(empty),"10,001+",completed,"17,500 employees (2022, Wikidata)",https://www.wikidata.org/wiki/Q1937850
+havas,founded_year,(empty),1835,completed,"""Founded in 1835""",https://www.havas.com/who-we-are/our-mission/
+figma,founded_year,(empty),2012,completed,Wikidata inception (P571) 2012,https://www.wikidata.org/wiki/Q138548226
+canva,founded_year,(empty),2013,completed,Wikidata inception (P571) 2013,https://www.wikidata.org/wiki/Q23498528
+manpowergroup,legal_name,(empty),MANPOWERGROUP INC.,completed,Active GLEIF record of the parent entity named by the company's Wikidata item,https://api.gleif.org/api/v1/lei-records/ERO1WSFOSR0JJ6CRQ987
+manpowergroup,founded_year,(empty),1948,completed,Wikidata inception (P571) 1948,https://www.wikidata.org/wiki/Q1472539
+stripe,(conflict note),(empty),"Founded year: Y Combinator states 2009, Wikidata states 2010; 2009 kept",conflict recorded,Sources disagree; recorded value kept,https://www.wikidata.org/wiki/Q7624104
+boston-consulting-group,founded_year,(empty),1963,completed,foundingDate in the page's structured data: 1963,https://www.bcg.com/about/overview
+boston-consulting-group,official_linkedin_url,(empty),https://www.linkedin.com/company/boston-consulting-group,completed,Linked from the company's own website,https://www.bcg.com/
+boston-consulting-group,official_logo_url,(empty),https://web-assets.bcg.com/b7/a0/539fb16e45f4bcd0c8caeafb1802/bcg-logo.png,completed,logo in the official page's structured data,https://www.bcg.com/
+bain-company,employee_range,(empty),"10,001+",completed,"19,000 employees (2026, Wikidata)",https://www.wikidata.org/wiki/Q764850
+ey,founded_year,(empty),1989,completed,Wikidata inception (P571) 1989,https://www.wikidata.org/wiki/Q489097
+toyota,employee_range,(empty),"10,001+",completed,"359,542 employees (2020, Wikidata)",https://www.wikidata.org/wiki/Q53268
+tata-motors,official_linkedin_url,(empty),https://www.linkedin.com/company/tata-motors,completed,Linked from the company's own website,https://www.tatamotors.com/
+tata-motors,public_contact_url,(empty),https://www.tatamotors.com/contact-us/,completed,Contact page on the official website,https://www.tatamotors.com/contact-us/
+coursera,founded_year,(empty),2012,completed,Wikidata inception (P571) 2012,https://www.wikidata.org/wiki/Q499962
+udemy,founded_year,(empty),2010,completed,Wikidata inception (P571) 2010,https://www.wikidata.org/wiki/Q7877165
+pearson,founded_year,(empty),1844,completed,Wikidata inception (P571) 1844,https://www.wikidata.org/wiki/Q1916402
+novartis,founded_year,(empty),1996,completed,Wikidata inception (P571) 1996,https://www.wikidata.org/wiki/Q507154
+philips,founded_year,(empty),1891,completed,Wikidata inception (P571) 1891,https://www.wikidata.org/wiki/Q170416
+philips,employee_range,(empty),"10,001+",completed,"81,592 employees (2020, Wikidata)",https://www.wikidata.org/wiki/Q170416
+etsy,founded_year,(empty),2005,completed,Wikidata inception (P571) 2005,https://www.wikidata.org/wiki/Q1353939
+amazon,legal_name,(empty),"AMAZON.COM, INC.",completed,Active GLEIF record of the parent entity named by the company's Wikidata item,https://api.gleif.org/api/v1/lei-records/ZXTILKJKG63JELOEG630
+amazon,founded_year,(empty),1994,completed,Wikidata inception (P571) 1994,https://www.wikidata.org/wiki/Q3884
+zalando,legal_name,(empty),Zalando SE,completed,Active GLEIF record of the parent entity named by the company's Wikidata item,https://api.gleif.org/api/v1/lei-records/529900YRFFGH5AXU4S86
+zalando,employee_range,(empty),"10,001+",completed,"14,194 employees (2021, Wikidata)",https://www.wikidata.org/wiki/Q136570
+mercado-libre,founded_year,(empty),1997,completed,Wikidata inception (P571) 1997,https://www.wikidata.org/wiki/Q950419
+mercado-libre,(conflict note),(empty),"Headquarters: recorded in Montevideo from its own evidence, Wikidata names Buenos Aires (Saavedra); recorded value kept",conflict recorded,Sources disagree; recorded value kept,https://www.wikidata.org/wiki/Q950419
+dhl-group,legal_name,Deutsche Post AG,DHL AG,corrected,"Entity correction: the group parent (HRB 6792 Bonn) is now registered as DHL AG, previous legal name Deutsche Post AG. The LEI used before belongs to a separate Deutsche Post AG (HRB 30085) registered in August 2025",https://api.gleif.org/api/v1/lei-records/8ER8GIG7CSMVD8VUFE78
+dhl-group,official_linkedin_url,(empty),https://www.linkedin.com/company/dhl,completed,Linked from the company's own website,https://group.dhl.com/en.html
+dhl-group,official_logo_url,(empty),https://group.dhl.com/content/dam/deutschepostdhl/en/logos/DHL_Group_logo_rgb_BG.svg,completed,logo image on the official page,https://group.dhl.com/en.html
+dhl-group,public_contact_url,(empty),https://group.dhl.com/en/contact.html,completed,Contact page on the official website,https://group.dhl.com/en/contact.html
+dp-world,founded_year,(empty),2005,completed,Wikidata inception (P571) 2005,https://www.wikidata.org/wiki/Q1154956
+postnord,legal_name,(empty),PostNord AB,completed,Active GLEIF record of the parent entity named by the company's Wikidata item,https://api.gleif.org/api/v1/lei-records/549300W4IYQJIBX9XR63
+postnord,founded_year,(empty),2009,completed,Wikidata inception (P571) 2009,https://www.wikidata.org/wiki/Q3181430
+postnord,employee_range,(empty),"10,001+",completed,"29,000 employees (2019, Wikidata)",https://www.wikidata.org/wiki/Q3181430
+ch-robinson,founded_year,(empty),1905,completed,Wikidata inception (P571) 1905,https://www.wikidata.org/wiki/Q931200
+zillow,official_linkedin_url,(empty),https://www.linkedin.com/company/zillow,completed,Linked from the company's own website,https://www.zillow.com/news/about/
+zillow,public_contact_url,(empty),https://www.zillow.com/c/info/contact-us/,completed,Contact page on the official website,https://www.zillow.com/c/info/contact-us/
+spotify,founded_year,2008,2006,corrected,"The cited newsroom page says Spotify launched in 2008, which is not its founding year; Wikidata records 2006",https://www.wikidata.org/wiki/Q689141
+walt-disney-company,employee_range,(empty),"10,001+",completed,"223,000 employees (2019, Wikidata)",https://www.wikidata.org/wiki/Q7414
+bbc,employee_range,(empty),"10,001+",completed,"21,508 employees (2025, Wikidata)",https://www.wikidata.org/wiki/Q9531
+new-york-times-company,legal_name,(empty),New York Times Co.,completed,Active GLEIF record of the parent entity named by the company's Wikidata item,https://api.gleif.org/api/v1/lei-records/529900J1WEMMIW7BOH57
+booking-holdings,founded_year,(empty),1997,completed,Wikidata inception (P571) 1997,https://www.wikidata.org/wiki/Q18674747
+booking-holdings,official_linkedin_url,https://www.linkedin.com/company/the-priceline-group,https://www.linkedin.com/company/bookingholdings,corrected,The official website now links the company's current LinkedIn address; the old one carries its former name,https://www.bookingholdings.com/
+hilton,founded_year,(empty),1919,completed,Wikidata inception (P571) 1919,https://www.wikidata.org/wiki/Q1057464
+anthropic,founded_year,(empty),2021,completed,Wikidata inception (P571) 2021,https://www.wikidata.org/wiki/Q116758847
+anthropic,employee_range,(empty),"5,001-10,000",completed,"5,300 employees (2026, Wikidata)",https://www.wikidata.org/wiki/Q116758847
+openai,founded_year,(empty),2015,completed,Wikidata inception (P571) 2015,https://www.wikidata.org/wiki/Q21708200
+openai,employee_range,(empty),"1,001-5,000",completed,"4,500 employees (2026, Wikidata)",https://www.wikidata.org/wiki/Q21708200
+google-deepmind,founded_year,(empty),2010,completed,Wikidata inception (P571) 2010,https://www.wikidata.org/wiki/Q15733006
+vodafone,founded_year,(empty),1984,completed,Wikidata inception (P571) 1984,https://www.wikidata.org/wiki/Q122141
+vodafone,employee_range,(empty),"10,001+",completed,"96,506 employees (2021, Wikidata)",https://www.wikidata.org/wiki/Q122141
+vestas,(conflict note),(empty),"Founded year: the company dates its history from 1898, Wikidata gives 1945; the company's own statement is kept",conflict recorded,Sources disagree; recorded value kept,https://www.wikidata.org/wiki/Q868259
+enel,employee_range,(empty),"10,001+",completed,"61,055 employees (2023, Wikidata)",https://www.wikidata.org/wiki/Q651222
+ikea,founded_year,(empty),1943,completed,Wikidata inception (P571) 1943,https://www.wikidata.org/wiki/Q54078

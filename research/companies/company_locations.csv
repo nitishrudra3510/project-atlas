@@ -1,0 +1,288 @@
+id,company_id,location_name,address_line_1,address_line_2,locality,region,postal_code,country_code,is_headquarters,location_type
+01ad8183-6858-5ba2-8b73-473c4d4f682e,40664259-6365-51c4-8a15-2a39419107d7,Antler program location,,,Austin,,,US,false,operating_office
+70793e2c-2ef7-56a3-b7c9-5974637b4501,40664259-6365-51c4-8a15-2a39419107d7,Antler program location,,,New York City,,,US,false,operating_office
+062dd914-7f04-5fa9-979f-13e172e05942,40664259-6365-51c4-8a15-2a39419107d7,Antler program location,,,San Francisco,,,US,false,operating_office
+60de7291-723d-5703-98d7-e107c0df803c,40664259-6365-51c4-8a15-2a39419107d7,Antler program location,,,Toronto,,,CA,false,operating_office
+629d94ad-57f1-5271-9b22-adfd001f9bd8,40664259-6365-51c4-8a15-2a39419107d7,Antler program location,,,São Paulo,,,BR,false,operating_office
+dd9e4a13-fa28-539c-9019-ab7db07244a5,40664259-6365-51c4-8a15-2a39419107d7,Antler program location,,,London,,,GB,false,operating_office
+18e4faf7-2403-5e77-8933-c8162aaebcd7,40664259-6365-51c4-8a15-2a39419107d7,Antler program location,,,Berlin,,,DE,false,operating_office
+ab59cc54-9e48-5c3a-8f8b-f859f9f16d67,40664259-6365-51c4-8a15-2a39419107d7,Antler program location,,,Stockholm,,,SE,false,operating_office
+fae56f14-3cb6-5c27-80ba-1af1f851e847,40664259-6365-51c4-8a15-2a39419107d7,Antler program location,,,Oslo,,,NO,false,operating_office
+01598797-2f60-5b0a-b359-4d3ead9ce934,40664259-6365-51c4-8a15-2a39419107d7,Antler program location,,,Copenhagen,,,DK,false,operating_office
+f5f79fd9-8e44-5d7e-a65c-4e79fe978024,40664259-6365-51c4-8a15-2a39419107d7,Antler program location,,,Helsinki,,,FI,false,operating_office
+74c6776e-9600-512d-a7c0-def8bdf59f8f,40664259-6365-51c4-8a15-2a39419107d7,Antler program location,,,Bangalore,,,IN,false,operating_office
+7b88f7b7-fe1f-516e-ae8e-37e7aa443871,40664259-6365-51c4-8a15-2a39419107d7,Antler program location,,,Sydney,,,AU,false,operating_office
+3ffd4f8d-fa47-5673-bc4a-b2d20177a99f,40664259-6365-51c4-8a15-2a39419107d7,Antler program location,,,Melbourne,,,AU,false,operating_office
+2c21d2a6-3cd3-5c66-b45a-7d46bd32ea09,40664259-6365-51c4-8a15-2a39419107d7,Antler program location,,,Brisbane,,,AU,false,operating_office
+2da08fd2-82c8-55da-8d80-15f1af0e7bfc,40664259-6365-51c4-8a15-2a39419107d7,Headquarters (Singapore),,,Singapore,,,SG,true,headquarters
+59271817-f0b7-54e6-9c3e-2a5d766b87ae,40664259-6365-51c4-8a15-2a39419107d7,Antler program location,,,Tokyo,,,JP,false,operating_office
+06d9dce9-9663-5288-936a-1694d6a9b393,40664259-6365-51c4-8a15-2a39419107d7,Antler program location,,,Seoul,,,KR,false,operating_office
+b4d808a9-e9a1-53fa-aeea-c7a376b1cbf7,40664259-6365-51c4-8a15-2a39419107d7,Antler program location,,,Dubai,,,AE,false,operating_office
+afdd2b7a-7484-588c-b46d-c3eec65c206b,40664259-6365-51c4-8a15-2a39419107d7,Antler program location,,,Riyadh,,,SA,false,operating_office
+97380cd6-1df7-54b9-9a02-1ec49c31b411,40664259-6365-51c4-8a15-2a39419107d7,Antler program location,,,Nairobi,,,KE,false,operating_office
+e9df7dab-ab0d-5fa8-9c85-fbf1531e81af,40664259-6365-51c4-8a15-2a39419107d7,Antler program location,,,Lagos,,,NG,false,operating_office
+c4944c3f-844c-5787-9ef2-b657ea24b7d7,d69e42a0-b5b2-5d84-91d7-25e76d1a43d8,Headquarters (Silicon Valley),,,,California,,US,true,headquarters
+a60c2737-7be7-5ac9-844d-1e702769e0e2,d69e42a0-b5b2-5d84-91d7-25e76d1a43d8,Bentonville location,,,Bentonville,Arkansas,,US,false,operating_office
+ace5b075-8689-51a6-9abb-15d044571531,d69e42a0-b5b2-5d84-91d7-25e76d1a43d8,Bryan location,,,Bryan,Texas,,US,false,operating_office
+6c090585-5aa1-5a7a-b496-93f627feb433,d69e42a0-b5b2-5d84-91d7-25e76d1a43d8,Cedar Park location,,,Cedar Park,Texas,,US,false,operating_office
+141ba6a7-974d-5da6-8fbd-c05ed0472b95,d69e42a0-b5b2-5d84-91d7-25e76d1a43d8,Detroit location,,,Detroit,Michigan,,US,false,operating_office
+2d9fdd77-d90e-5c62-8c87-237c2f645c20,d69e42a0-b5b2-5d84-91d7-25e76d1a43d8,Frisco location,,,Frisco,Texas,,US,false,operating_office
+dc9da2e7-d079-5d86-99ce-87bea636fb2d,d69e42a0-b5b2-5d84-91d7-25e76d1a43d8,Hoboken location,,,Hoboken,New Jersey,,US,false,operating_office
+a1ac3251-8bc2-5e91-88ba-70bc9fa2b2da,d69e42a0-b5b2-5d84-91d7-25e76d1a43d8,Indianapolis location,,,Indianapolis,Indiana,,US,false,operating_office
+5e145fef-1aaa-58c3-88fb-dc7627a06d6b,d69e42a0-b5b2-5d84-91d7-25e76d1a43d8,Los Angeles location,,,Los Angeles,California,,US,false,operating_office
+7b7786d3-2d22-538c-b846-aadc7dfb0f0c,d69e42a0-b5b2-5d84-91d7-25e76d1a43d8,McKinney location,,,McKinney,Texas,,US,false,operating_office
+29d89ac3-6684-5005-9ce7-42cc9a2ef2f8,d69e42a0-b5b2-5d84-91d7-25e76d1a43d8,NeoCity location,,,NeoCity,Florida,,US,false,operating_office
+26c232dd-2d15-5bcd-b3eb-1d75ea5472a2,d69e42a0-b5b2-5d84-91d7-25e76d1a43d8,New York City location,,,New York City,New York,,US,false,operating_office
+137c72a7-0552-51c6-a498-6737bd652c0f,d69e42a0-b5b2-5d84-91d7-25e76d1a43d8,Orlando location,,,Orlando,Florida,,US,false,operating_office
+ab35939e-04d2-58a9-9c3d-fec8c992c29e,d69e42a0-b5b2-5d84-91d7-25e76d1a43d8,Phoenix location,,,Phoenix,Arizona,,US,false,operating_office
+5cc6b782-6e5b-564c-8bb8-e190b283c876,d69e42a0-b5b2-5d84-91d7-25e76d1a43d8,Princeton location,,,Princeton,New Jersey,,US,false,operating_office
+e36bd1e6-b97d-5cf5-9547-76a0ecbb4ff7,d69e42a0-b5b2-5d84-91d7-25e76d1a43d8,San Jose location,,,San Jose,California,,US,false,operating_office
+d2e768ea-7b50-5d84-8185-297d4e57c45d,d69e42a0-b5b2-5d84-91d7-25e76d1a43d8,Seattle location,,,Seattle,Washington,,US,false,operating_office
+ec08535b-9f57-5a04-b5bb-8f1f399bc380,d69e42a0-b5b2-5d84-91d7-25e76d1a43d8,Sugar Land location,,,Sugar Land,Texas,,US,false,operating_office
+67b35482-ea44-571e-a971-58d904ff5a6f,d69e42a0-b5b2-5d84-91d7-25e76d1a43d8,Topeka location,,,Topeka,Kansas,,US,false,operating_office
+1dd719cd-4426-53a5-a3ca-251f1f128dff,d69e42a0-b5b2-5d84-91d7-25e76d1a43d8,Warsaw location,,,Warsaw,Indiana,,US,false,operating_office
+6589c9fb-f8dd-5475-9fa1-3de5a958ba4b,d69e42a0-b5b2-5d84-91d7-25e76d1a43d8,"Washington, D.C. location",,,"Washington, D.C.",District of Columbia,,US,false,operating_office
+26ddfb9a-0e2c-52a7-a56e-bd24b1386858,d69e42a0-b5b2-5d84-91d7-25e76d1a43d8,São Paulo location,,,São Paulo,,,BR,false,operating_office
+7720f8f8-0a68-5db3-a350-cabc1106cffe,d69e42a0-b5b2-5d84-91d7-25e76d1a43d8,Calgary location,,,Calgary,,,CA,false,operating_office
+69257a95-90c1-5226-827a-537d50fb97da,ce91d589-2d33-5bc2-8ecc-0f813f9e2e14,Headquarters,1 GRAND CANAL SQUARE,GRAND CANAL HARBOUR,Dublin,D,D02P820,IE,true,headquarters
+3a24476f-0478-5247-b0f2-582d0bc0543c,2ddb671c-a3d2-5890-945d-a732159f5c82,Headquarters,"200 East Randolph Street, 25th Floor",,Chicago,IL,60601,US,true,headquarters
+5a74b96a-41c0-5251-9421-00168907fedb,db36d0f7-a0c8-52ee-a17f-f2a78afaa1de,Cognizant office,"Al Ghaith Tower, Office no. 1204","Hamdan Street, PO Box 38271",Abu Dhabi,,,AE,false,operating_office
+8c06f4a8-72bf-5a2b-a10e-9aea1ae8d4ca,db36d0f7-a0c8-52ee-a17f-f2a78afaa1de,Cognizant office,Paul van Vlissingenstraat 10,,Amsterdam,,1096 BK,NL,false,operating_office
+2264b2d4-3a6f-5421-984e-114dd26290cc,db36d0f7-a0c8-52ee-a17f-f2a78afaa1de,Cognizant office,"Level 22, 191 Queen Street",Auckland Central,Auckland,,1010,NZ,false,operating_office
+4ec241a4-8948-559b-85ec-9f247e735986,db36d0f7-a0c8-52ee-a17f-f2a78afaa1de,Cognizant office,Altgasse 63,,Baar,,6340,CH,false,operating_office
+ece982b1-ad35-5d51-ba3c-8470f1b22c6f,db36d0f7-a0c8-52ee-a17f-f2a78afaa1de,Cognizant office,Bulevardul Unirii 15B,,Baia Mare,,,RO,false,operating_office
+b99be633-d818-5214-8d9c-01493fde8214,db36d0f7-a0c8-52ee-a17f-f2a78afaa1de,Cognizant office,"Bhiraj Tower, 30th Floor","689 Sukhumvit Road (Soi 35), Khlong Tan Nuea, Watthana",Bangkok,,10110,TH,false,operating_office
+616e43ca-3d0e-5c41-a207-45a0a6b7ae2c,db36d0f7-a0c8-52ee-a17f-f2a78afaa1de,Cognizant delivery center,"Torre Realia, Plaça d'Europa 41-43, 11th Floor",L'Hospitalet de Llobregat,Barcelona,,08908,ES,false,operating_office
+b08cc070-f8a9-5e69-a54f-4ff60788b2e8,db36d0f7-a0c8-52ee-a17f-f2a78afaa1de,Cognizant office,Bagmane Solarium City,"Near Graphite India Road, Doddanekundi Extension",Bengaluru,Karnataka,560037,IN,false,operating_office
+3e59c40c-7d68-5900-b4ce-86dd5de311f8,db36d0f7-a0c8-52ee-a17f-f2a78afaa1de,Cognizant listed office,"Plot no. 23, Level 2, Nadathur Place","8th Main Road, Jayanagar 3rd Block, Bangalore South",Bengaluru,Karnataka,560011,IN,false,operating_office
+922bf7aa-dec0-58d1-bc2a-484f8a30b36c,db36d0f7-a0c8-52ee-a17f-f2a78afaa1de,Cognizant sales and delivery office,"Manyata Embassy Business Park, F3 and G3 Buildings","Outer Ring Road, near Nagawara, Rachenahalli Village",Bengaluru,Karnataka,560045,IN,false,operating_office
+c044bd99-d67a-5894-9bb2-36c2151b65dd,db36d0f7-a0c8-52ee-a17f-f2a78afaa1de,Cognizant delivery center,3317 SW I Street,,Bentonville,AR,72712,US,false,operating_office
+0e0728ac-1c24-5ef0-8fdf-6d3831c23e5f,db36d0f7-a0c8-52ee-a17f-f2a78afaa1de,Headquarters,300 Frank West Burr Boulevard,"Glenpointe Center West, 6th Floor, Suite 36",Teaneck,NJ,07666,US,true,headquarters
+1b2480ee-a3dd-5e5f-b9af-90c46e3f408b,5f4526c2-74e5-538a-8524-49e44325a7c2,Global Headquarters,41 University Drive,Suite 202,Newtown,PA,18940,US,true,headquarters
+4fd6bb60-db71-500e-a56c-d5b898f6a641,327ead3a-f92d-516b-b3ca-6ff7ee1082bc,Head Office,"Toyosu Center Building, 3-3-3 Toyosu",Koto-ku,Tokyo,,135-6033,JP,true,headquarters
+090e0c1a-d7b8-531a-a1c2-88594e7e42d4,8cf7d6b4-5606-575c-83a0-58ffeece2450,Headquarters,2950 S Delware Street,Suite 201,San Mateo,CA,94403-2199,US,true,headquarters
+ffc13880-244f-551e-b9db-ccdf1e495d49,caa21727-3ec3-5abc-bbd6-fef1ae07f028,Salesforce Tower (headquarters),Salesforce Tower,"415 Mission Street, 3rd Floor",San Francisco,CA,94105,US,true,headquarters
+c62774d3-f2d1-50cf-9b6e-82af2e2e93a4,caa21727-3ec3-5abc-bbd6-fef1ae07f028,Atlanta office,950 East Paces Ferry Road NE,Suite 3300,Atlanta,GA,30326,US,false,operating_office
+60cb523b-e3bc-5bca-aab5-f3b59559abe4,caa21727-3ec3-5abc-bbd6-fef1ae07f028,Austin office,600 Congress Avenue,,Austin,TX,78701,US,false,operating_office
+74c8b74e-f400-5234-bdee-d596ca0c7f77,caa21727-3ec3-5abc-bbd6-fef1ae07f028,Bellevue office,929 108th Ave NE,St 1800,Bellevue,WA,98004,US,false,operating_office
+854dc8ee-1771-584c-abad-5bb3c201e7b6,caa21727-3ec3-5abc-bbd6-fef1ae07f028,Boston office,500 Boylston Street,19th Floor,Boston,MA,02116,US,false,operating_office
+9eca6f37-fe1a-5e4b-b5ac-cbb3d45c7c5c,caa21727-3ec3-5abc-bbd6-fef1ae07f028,Burlington office,5 Wall Street,,Burlington,MA,01803,US,false,operating_office
+79d62e45-25c3-5690-ba27-85f92a24bf34,caa21727-3ec3-5abc-bbd6-fef1ae07f028,Chicago office,333 W Wolf Point Plaza,,Chicago,IL,60654,US,false,operating_office
+7ffbba10-c387-5914-b275-063c9b9e0b93,caa21727-3ec3-5abc-bbd6-fef1ae07f028,Dallas office,2300 N. Field Street,,Dallas,TX,75201,US,false,operating_office
+87de8c71-5040-5dba-8fcc-c082f35855ec,caa21727-3ec3-5abc-bbd6-fef1ae07f028,Denver office,17th Street Plaza,1225 17th St Suite 500,Denver,CO,80202,US,false,operating_office
+d43b78ca-71e6-502c-baa3-7315d5f51104,caa21727-3ec3-5abc-bbd6-fef1ae07f028,Indianapolis office,11 Monument Circle,,Indianapolis,IN,46204,US,false,operating_office
+ab5443b5-175c-5ebf-8b40-f36c224a9368,caa21727-3ec3-5abc-bbd6-fef1ae07f028,Irvine office,200 Spectrum Center Drive,Suite 1500,Irvine,CA,92618,US,false,operating_office
+abf36560-91e0-528d-a73d-a7d3e11acf21,caa21727-3ec3-5abc-bbd6-fef1ae07f028,McLean office,8280 Greensboro Dr.,4th Floor,McLean,VA,22102,US,false,operating_office
+9261c09a-2353-56f4-acd2-e11d1030e039,caa21727-3ec3-5abc-bbd6-fef1ae07f028,New York office,1095 Avenue of the Americas,17th Floor,New York,NY,10036,US,false,operating_office
+0363f368-c394-5467-94d1-e9edc85b856c,caa21727-3ec3-5abc-bbd6-fef1ae07f028,Palo Alto office,181 Lytton,,Palo Alto,CA,94301,US,false,operating_office
+70e0894b-ae25-5890-9fbe-55f92ed3b68c,caa21727-3ec3-5abc-bbd6-fef1ae07f028,Palo Alto office,502 Emerson St.,,Palo Alto,CA,94301,US,false,operating_office
+6a517195-7d35-5045-801a-aca2770a1de9,caa21727-3ec3-5abc-bbd6-fef1ae07f028,Redwood City office,2100 Seaport Blvd,,Redwood City,CA,94063,US,false,operating_office
+0c54eb3d-c092-5f44-8614-87f83c5a86bd,caa21727-3ec3-5abc-bbd6-fef1ae07f028,San Francisco office,50 Fremont St.,,San Francisco,CA,94105,US,false,operating_office
+fd56c703-8e6a-5d50-b4ec-d2fd0821ad0d,caa21727-3ec3-5abc-bbd6-fef1ae07f028,Seattle office,744 N. 34th Street,,Seattle,WA,98103,US,false,operating_office
+f36564a8-8061-5cb0-99cc-a8373588b930,caa21727-3ec3-5abc-bbd6-fef1ae07f028,"Washington, D.C. office",1801 K St.,,"Washington, D.C.",DC,20006,US,false,operating_office
+efaf5290-c00f-5b5b-8f74-3bf608df8733,caa21727-3ec3-5abc-bbd6-fef1ae07f028,Toronto office,10 Bay Street,Suite 400,Toronto,ON,M5J 2R8,CA,false,operating_office
+09ed6463-114d-56ba-8ef1-b959230b8d73,caa21727-3ec3-5abc-bbd6-fef1ae07f028,Vancouver office,333 Seymour Street,7th Floor,Vancouver,BC,V6B 5A7,CA,false,operating_office
+c1b4b781-8ec1-5eb9-9e68-df65f5c8b171,caa21727-3ec3-5abc-bbd6-fef1ae07f028,Montreal office,,,Montreal,Quebec,,CA,false,operating_office
+1f272fed-0353-5f16-b983-4674d48c894a,caa21727-3ec3-5abc-bbd6-fef1ae07f028,Pilar office,Avenida Beliera 3025 Parque Austral,Edificio M4,Pilar,Provincia de Buenos Aires,B1629WWA,AR,false,operating_office
+a3c2852e-d53e-58eb-9ec3-51dc3fbdf364,caa21727-3ec3-5abc-bbd6-fef1ae07f028,Puerto Madero office,Juana Manso 999,6th & 5th Floor,Buenos Aires,CABA,C1107CBS,AR,false,operating_office
+430da8f3-8f62-5f77-b590-5cf420b15089,caa21727-3ec3-5abc-bbd6-fef1ae07f028,São Paulo office,Av. Jornalista Roberto Marinho 85,14º Andar - Cidade Monções,São Paulo,SP,04576-010,BR,false,operating_office
+7269ab00-1efd-55bf-834a-92e7cab55deb,fc60aa80-56cd-59aa-8df3-ddf4bc5e0c1b,Global Headquarters,2 Canal Park,,Cambridge,MA,02141,US,true,headquarters
+4cbefacd-222f-5480-9975-664f4a5e8d38,fc60aa80-56cd-59aa-8df3-ddf4bc5e0c1b,Dublin (European HQ),1 Sir John Rogerson's Quay,,Dublin,,,IE,false,regional_headquarters
+81851380-cc0a-5c67-a6e4-5fda3f62ce32,fc60aa80-56cd-59aa-8df3-ddf4bc5e0c1b,Singapore office,1 George Street,"#10-01, One George Street",Singapore,,049145,SG,false,operating_office
+b5631412-4eba-597a-8b60-95e2bc0e195a,fc60aa80-56cd-59aa-8df3-ddf4bc5e0c1b,Sydney (APJ HQ),123 Pitt Street,"Angel Place, Level 30",Sydney,NSW,2000,AU,false,regional_headquarters
+cb42b73f-37f3-5428-a0c6-0124ff8eda7e,fc60aa80-56cd-59aa-8df3-ddf4bc5e0c1b,Tokyo office,"4-1, Marunouchi 1-chome",,"Chiyoda City, Tokyo",,100-0005,JP,false,operating_office
+188c315c-c223-5e25-b333-c9a7e00b5c7b,fc60aa80-56cd-59aa-8df3-ddf4bc5e0c1b,Berlin office,AM Postbahnhof 17,,Berlin,,10243,DE,false,operating_office
+17320e5e-0d99-5c10-8053-e0da6949901e,fc60aa80-56cd-59aa-8df3-ddf4bc5e0c1b,Bogotá (Latin American HQ),Carrera 11 #79-35,5th Floor,Bogotá,,111321,CO,false,regional_headquarters
+07501be9-328b-598a-8aa3-cffb975d9607,fc60aa80-56cd-59aa-8df3-ddf4bc5e0c1b,Paris office,91 Boulevard Haussmann,,Paris,,75008,FR,false,operating_office
+3fc3c8bd-a8eb-5ef8-af45-d20875735dd3,fc60aa80-56cd-59aa-8df3-ddf4bc5e0c1b,Ghent office,Notarisstraat 1,,Ghent,,9000,BE,false,operating_office
+5ded8058-05ae-5edc-be8e-8332fdb826ed,fc60aa80-56cd-59aa-8df3-ddf4bc5e0c1b,San Francisco office,343 Sansome St.,Floor 16,San Francisco,CA,94104,US,false,operating_office
+e16ab6b7-ea7e-54d0-bfa1-2640708e63fa,fc60aa80-56cd-59aa-8df3-ddf4bc5e0c1b,London office,199 Bishopsgate,,London,,,GB,false,operating_office
+cf880487-f34a-518b-b35f-f1dc630ee326,fc60aa80-56cd-59aa-8df3-ddf4bc5e0c1b,Toronto office,340 King Street E,,Toronto,Ontario,M5A 1K8,CA,false,operating_office
+a201af03-60c7-5049-8a0b-eb039c42dd05,fc60aa80-56cd-59aa-8df3-ddf4bc5e0c1b,Amsterdam office,Raamplein 1,Tribes Amsterdam Raamplein,Amsterdam,,1016 XK,NL,false,operating_office
+a5fd8300-03b8-5007-ab0d-900fc5d21464,fc60aa80-56cd-59aa-8df3-ddf4bc5e0c1b,Madrid office,Paseo de la Castellana 91,10th Floor,Madrid,,28046,ES,false,operating_office
+5ff14475-682c-53b9-b237-29f6d1f83720,fc60aa80-56cd-59aa-8df3-ddf4bc5e0c1b,Bengaluru office,"WeWork Cherry Hills, Embassy Golf Links Business Park","#04B-105 and #04B-114, Challaghatta",Bengaluru,Karnataka,560071,IN,false,operating_office
+90ca669a-74ce-5a73-a8f8-4af349e22dc6,c3f23424-1ce1-52a8-bf52-e04ba224af0c,Global Headquarters,"Level 6, 341 George Street",,Sydney,NSW,2000,AU,true,headquarters
+d29096f3-aeb9-549a-a870-27f4c6051ee7,c3f23424-1ce1-52a8-bf52-e04ba224af0c,Bengaluru office,"4th Floor, 5th Floor, Divyasree Greens Sy No 12/1, 12/2A, 13/1A",Chalaghatta Village,Bengaluru Urban,Karnataka,560071,IN,false,operating_office
+a8a2c068-7082-505f-a2d5-29053b3458f1,c3f23424-1ce1-52a8-bf52-e04ba224af0c,Sydney office,"Level 29, 363 George Street",,Sydney,NSW,2000,AU,false,operating_office
+fb68c75a-b494-53a8-bf92-db89d439021f,c3f23424-1ce1-52a8-bf52-e04ba224af0c,Yokohama office,"14F, Yokohama Landmark Tower 2-2-1, Minatomirai","Nishi-ku, Yokohama-shi",Yokohama,Kanagawa,220-8114,JP,false,operating_office
+bed94583-e045-5751-96b6-4b6dc68feba4,c3f23424-1ce1-52a8-bf52-e04ba224af0c,Melbourne office,"Level 20 Queen & Collins Tower, 100 Queen Street",,Melbourne,VIC,3000,AU,false,operating_office
+5e192046-5cf5-586d-9702-4de1ce604068,df1c9e74-bba1-5c1f-8b68-60f48cef72b4,Melbourne office (Australia HQ),260 Burwood Road,"Level 3, Hawthorn",Melbourne,VIC,3122,AU,false,regional_headquarters
+6e84d514-c7d7-5650-9346-a877e6210e6d,df1c9e74-bba1-5c1f-8b68-60f48cef72b4,Brisbane office,243 Edward Street,Level 10,Brisbane,QLD,4000,AU,false,operating_office
+3a84d60e-62f3-5f2a-9d63-8dbaa2515583,df1c9e74-bba1-5c1f-8b68-60f48cef72b4,Sydney office,45 Clarence Street,Level 25,Sydney,NSW,2000,AU,false,operating_office
+39f1af97-7c08-54ff-b53a-1b45c1c5eaa7,df1c9e74-bba1-5c1f-8b68-60f48cef72b4,Wellington office (Xero Limited headquarters),19–23 Taranaki Street,"Xero One, Te Aro",Wellington,,6011,NZ,true,headquarters
+66035cb3-cff3-511d-b4e5-49f7a37a3577,df1c9e74-bba1-5c1f-8b68-60f48cef72b4,Auckland office,96 St Georges Bay Road,"Te Ara Turoa, Parnell",Auckland,,1052,NZ,false,operating_office
+89a2241f-8de5-50af-b2cf-72eb62da83ca,df1c9e74-bba1-5c1f-8b68-60f48cef72b4,Napier office,2 Bridge Street,Ahuriri,Napier,Hawke's Bay,4110,NZ,false,operating_office
+24d89302-029a-5940-b795-f675407df7a9,df1c9e74-bba1-5c1f-8b68-60f48cef72b4,Milton Keynes office (UK HQ),100 Avebury Boulevard,5th Floor,Milton Keynes,,MK9 1FH,GB,false,regional_headquarters
+bdd94b8c-311d-5777-b4a6-b9762d7df45b,df1c9e74-bba1-5c1f-8b68-60f48cef72b4,Manchester office,1 Oxford Street,"13th Floor, Landmark, St Peter's Square",Manchester,,M1 4PB,GB,false,operating_office
+e94b8bbb-0cf8-5903-9532-8d52c6534136,df1c9e74-bba1-5c1f-8b68-60f48cef72b4,London office,7 Devonshire Square,3rd floor,London,,EC2M 4YH,GB,false,operating_office
+839d7ca2-8f5a-54e8-aa4b-ce5f0215fc38,df1c9e74-bba1-5c1f-8b68-60f48cef72b4,San Mateo office (US HQ),1875 South Grant Street,Suite #640,San Mateo,CA,94402,US,false,regional_headquarters
+a70f612f-f4a9-5b5f-b601-acb4b7fa67e5,df1c9e74-bba1-5c1f-8b68-60f48cef72b4,New York office,124 E 14th St,,New York,NY,10003,US,false,operating_office
+4f4ead42-e5c1-5622-bbe9-3d193453ac21,df1c9e74-bba1-5c1f-8b68-60f48cef72b4,Singapore office (Southeast Asia HQ),18 Cross Street,"Cross Street Exchange, #13-01",Singapore,,048423,SG,false,regional_headquarters
+d65e7e3f-13ea-51b0-9923-35facdd4b6e6,df1c9e74-bba1-5c1f-8b68-60f48cef72b4,Toronto office,111 Richmond St. W.,Suite No. 501,Toronto,ON,M5H 2G4,CA,false,operating_office
+06d8b4b1-519f-51dc-9baf-ae45c61f4bc9,df1c9e74-bba1-5c1f-8b68-60f48cef72b4,Calgary office,1333 8 St SW,#800,Calgary,AB,T2R 1B2,CA,false,operating_office
+26d4f19d-1438-5b2c-a5f9-bf4bd830322a,df1c9e74-bba1-5c1f-8b68-60f48cef72b4,Cape Town office,39 Carl Cronje Drive,"Ground Floor, Willowbridge Place",Cape Town,,7530,ZA,false,operating_office
+91e85390-471b-52a6-8ca7-8cfb354f9fbf,158a3657-ab45-5e45-a053-b2235559ca43,WPP campus,153 Little Stanley St,,Brisbane,,4101,AU,false,operating_office
+a4294c80-95c3-57c6-ba31-06dc50cac7c8,158a3657-ab45-5e45-a053-b2235559ca43,WPP campus,"1 Shelley St, L7",Barangaroo,Sydney,NSW,2000,AU,false,operating_office
+ab5da7b4-34bb-5060-9f8d-756c9de02198,158a3657-ab45-5e45-a053-b2235559ca43,WPP campus,Victoria Regina Square 1,,Saint-Josse-ten-Noode,,,BE,false,operating_office
+df15d8f1-67b7-5d36-bee0-0c9009cb4af8,158a3657-ab45-5e45-a053-b2235559ca43,WPP campus,Av. Providencia 111,,Santiago,,,CL,false,operating_office
+ed6a11ce-dfd6-5ff5-846a-ccdae47a8c52,158a3657-ab45-5e45-a053-b2235559ca43,WPP campus,"500, rue Saint-Jacques",,Montréal,,H2Y 1S1,CA,false,operating_office
+c15eeb07-9190-5923-a348-2a90988d7b80,158a3657-ab45-5e45-a053-b2235559ca43,WPP campus,155 Queens Quay E,,Toronto,ON,M5A 1B6,CA,false,operating_office
+f56f7fe4-88bf-5c59-9b3e-09b9b837714c,158a3657-ab45-5e45-a053-b2235559ca43,Headquarters,SEA CONTAINERS HOUSE,18 UPPER GROUND,London,LND,SE1 9GL,GB,true,headquarters
+5e6be679-6919-5494-b927-a9b0fd0a563c,7e56b8a9-140d-50a0-ab9f-06aceb2de2ce,Ogilvy office,Sheikha Fatima bint Mubarak Building,"Abu Dhabi Island, West 9",Abu Dhabi,,,AE,false,operating_office
+5f9ae7d5-62c3-5453-b167-bb3ce51bfe6f,7e56b8a9-140d-50a0-ab9f-06aceb2de2ce,Ogilvy office,"Al Reem Tower, 11th floor","West Bay, Al Dafna",Doha,,,QA,false,operating_office
+7ca83432-a93b-5a50-9cc1-1b12bd292631,7e56b8a9-140d-50a0-ab9f-06aceb2de2ce,Ogilvy office,"Al Saqr Business Tower, 24th Floor","Sheikh Zayed Road, P.O. Box 74170",Dubai,,,AE,false,operating_office
+17af240f-ab16-5713-8695-468629ac32f7,7e56b8a9-140d-50a0-ab9f-06aceb2de2ce,Ogilvy office,"Al Hakbani Building, 1st Floor",Olaya Street,Riyadh,,11514,SA,false,operating_office
+d79e2529-dafc-51b1-9e2f-c89a94f6782c,7e56b8a9-140d-50a0-ab9f-06aceb2de2ce,Ogilvy office,41 Sir Lowry Road,Woodstock,Cape Town,,7925,ZA,false,operating_office
+e34bf016-903e-5c6c-9daa-3faeb6809599,7e56b8a9-140d-50a0-ab9f-06aceb2de2ce,Ogilvy office,"The Brand Building, 15 Sloane Street",Bryanston,Johannesburg,,2152,ZA,false,operating_office
+bb67d67f-f71c-50a5-92c0-b8dc3967dc9e,7e56b8a9-140d-50a0-ab9f-06aceb2de2ce,Ogilvy office,"The Atrium, 1st Floor, Chaka Road",,Nairobi,,00100,KE,false,operating_office
+e7c8f235-7b3e-51e1-87eb-41d28e4c3c64,7e56b8a9-140d-50a0-ab9f-06aceb2de2ce,Ogilvy office,"Sea Containers, 18 Upper Ground",,London,,SE1 9RQ,GB,false,operating_office
+f4e9168c-388b-5f9d-a890-229f21e776fb,7e56b8a9-140d-50a0-ab9f-06aceb2de2ce,Ogilvy office,Amsteldijk 166,,Amsterdam,,1079 LH,NL,false,operating_office
+0e7315ec-95b2-5eb7-b4aa-49f5885d56c0,7e56b8a9-140d-50a0-ab9f-06aceb2de2ce,Ogilvy office,"Rosenborggade 15, 3rd floor",,Copenhagen,,1130,DK,false,operating_office
+ce7df8e7-2565-58da-8a6f-e46c80f89431,7e56b8a9-140d-50a0-ab9f-06aceb2de2ce,Ogilvy office,Jakobsgatan 6,,Stockholm,,114 80,SE,false,operating_office
+7ca1b802-d3bd-5dd2-9ad2-f0b2f0ece185,7e56b8a9-140d-50a0-ab9f-06aceb2de2ce,Ogilvy office,"Level 1, 36 Lorne Street",,Auckland,,1010,NZ,false,operating_office
+7289fba9-de53-54e5-9864-da6420d8ccfd,7e56b8a9-140d-50a0-ab9f-06aceb2de2ce,Ogilvy office,"Level 8, 1 Shelley Street",,Sydney,NSW,2000,AU,false,operating_office
+f42e7ec7-03e1-5fe0-9ee9-1b447618b820,7e56b8a9-140d-50a0-ab9f-06aceb2de2ce,Ogilvy office,"Golden Enclave, Old Airport Road","5th–7th Floor, Units B-5, B-6 and B-7",Bengaluru,,560017,IN,false,operating_office
+8f013791-4c70-57ca-a3d7-38f04a683e48,7e56b8a9-140d-50a0-ab9f-06aceb2de2ce,Ogilvy office,"71 Robinson Road, #07-01",,Singapore,,068895,SG,false,operating_office
+677259ce-c0b4-5ab1-9396-f46ff4989e85,7e56b8a9-140d-50a0-ab9f-06aceb2de2ce,Ogilvy office,"Yebisu Garden Place Tower, 25th Floor","4-20-3 Ebisu, Shibuya-ku",Tokyo,,150-6025,JP,false,operating_office
+a86caba7-f7e0-5cb6-a335-ca94743c40f8,7e56b8a9-140d-50a0-ab9f-06aceb2de2ce,Ogilvy office,"Avenida das Nações Unidas, 5777",,São Paulo,,05477-900,BR,false,operating_office
+b8c416b8-0c84-59e1-95e1-4115aecfbefd,356a2199-2a4e-5766-8497-140f4e49b1de,Global Headquarters,"Dentsu Building, 1-8-1 Higashishimbashi",Minato-ku,Tokyo,,105-7050,JP,true,headquarters
+657abd61-7e0c-5426-b513-77e59fda8550,9a6797bf-9ce9-5c7c-a722-364f83bdac1d,Headquarters,29/30 quai de Dion Bouton,,Puteaux,,92800,FR,true,headquarters
+019cac3c-1ef2-5ac2-a4df-d9e5e28bbbe1,77745b6c-76b9-5e22-895d-cb6fa02f84c9,Headquarters,280 PARK AVENUE,,New York,NY,10017,US,true,headquarters
+ca617d7f-8c0d-56c9-805a-2ceb93b2c703,06b71c2e-07ab-5210-8d47-5416223d59c6,Headquarters,760 Market Street,Floor 10,San Francisco,CA,94102,US,true,headquarters
+08bc4ed0-7337-599f-a216-1d7548ca6675,0b4e63ca-b243-5d3b-9c70-5d62d8a6c09a,Cambridge office,80 Prospect St,,Cambridge,MA,02139,US,false,operating_office
+7496d8ec-0f48-5ec9-a5b6-1c9dd6fcb8dc,0b4e63ca-b243-5d3b-9c70-5d62d8a6c09a,Chicago office,626 W Jackson Blvd,,Chicago,IL,60661,US,false,operating_office
+687b7481-0d7a-5a43-9f27-ca72966ffcde,0b4e63ca-b243-5d3b-9c70-5d62d8a6c09a,London office,"Herbal House, 8 Back Hill",,London,,EC1R 5EN,GB,false,operating_office
+1b2f6325-e834-528a-a176-aa66565658e7,0b4e63ca-b243-5d3b-9c70-5d62d8a6c09a,San Francisco office,350 Florida St,,San Francisco,CA,94103,US,false,operating_office
+053de745-8f34-5cdd-81ac-93adfc488f90,0b4e63ca-b243-5d3b-9c70-5d62d8a6c09a,Shanghai office,上海市长宁区延安西路1262号上生新所11号楼,,Shanghai,,200050,CN,false,operating_office
+5ac4ef07-1d8c-5277-8386-72e70b888f27,0b4e63ca-b243-5d3b-9c70-5d62d8a6c09a,Headquarters,780 High Street,,Palo Alto,CA,94301,US,true,headquarters
+1efc0637-f8f2-5c90-8f71-9f53c5eaa77f,da7d82af-6953-5e02-9ed3-469276bedf1f,Headquarters,"Level 1, 110 Kippax Street",,Surry Hills,NSW,2010,AU,true,headquarters
+1dd639d8-e9d3-5700-894d-439bbcd54577,6a951265-35a4-5302-ac0e-779141aa4a77,New York office,250 Park Avenue South,,New York,NY,10003,US,false,operating_office
+02e54bf2-7f86-5a97-8ce1-40167f718789,6a951265-35a4-5302-ac0e-779141aa4a77,London office,162 Packington Street,,London,,N1 8RA,GB,false,operating_office
+081768dc-67bf-5d3c-9a47-e7aa0663dce5,6a951265-35a4-5302-ac0e-779141aa4a77,Austin office,1634 East Cesar Chavez Street,,Austin,TX,78702,US,false,operating_office
+1a8dd09b-1106-5816-b36a-c4845a1bf28c,6a951265-35a4-5302-ac0e-779141aa4a77,Berlin office,Geisbergstrasse 8 / L2,,Berlin,,10777,DE,false,operating_office
+a32ddcec-e938-5f7d-9416-a01998795768,601a9e6c-2dd7-58dc-890a-71d8a2e8cf36,Portland office,2035 NW Front Ave,Suite 600,Portland,OR,97209,US,false,operating_office
+255b0374-2b37-5818-9bf3-9c772cd69c57,601a9e6c-2dd7-58dc-890a-71d8a2e8cf36,New York office,One World Trade Center,"87 Vesey St., Floor 69",New York,NY,10007,US,false,operating_office
+1d1a5fd6-2ffe-58db-902d-8731e7765ebe,6bb31ea8-681e-5381-b17e-78c86644b75f,Headquarters,425 1ST STREET,,San Francisco,CA,94105,US,true,headquarters
+9097e550-cf70-5fb7-87fa-c99b033ce883,adea86d1-cfa9-5541-b36e-fa395fd17a9e,Headquarters,60 Cremorne Street,,Melbourne,VIC,3121,AU,true,headquarters
+b817622a-2825-5282-aec6-796d9b22fd0a,505f1411-0ed1-5205-adea-8e7dd2c3329a,Headquarters,Diemermere 25,,Diemen,,1112TC,NL,true,headquarters
+5307bc35-9f6e-5c71-9723-08452b6c76a2,3f99700a-00f6-5f07-8e93-0b7201c86c0c,Global Headquarters,100 Manpower Place,,Milwaukee,WI,53212,US,true,headquarters
+fc33cee5-c1ea-5f96-ae94-159bf9bd1301,90f30bba-7e89-561c-8d7c-549e641e2036,Robert Half office,,,Chicago,IL,,US,false,operating_office
+9c919a2f-6c07-5052-8d05-7634bda27912,90f30bba-7e89-561c-8d7c-549e641e2036,Robert Half office,,,San Francisco,CA,,US,false,operating_office
+76128ff3-73ef-59df-aa27-8f8c994502a5,90f30bba-7e89-561c-8d7c-549e641e2036,Robert Half office,,,New York City - Midtown,NY,,US,false,operating_office
+5b51ca77-db9c-5449-b0e9-440d132d5982,90f30bba-7e89-561c-8d7c-549e641e2036,Headquarters,2884 Sand Hill Road,,Menlo Park,CA,94025,US,true,headquarters
+0bf498cd-5f53-5696-9419-21de3feacd69,5c794884-c34e-523b-ae38-0892ab5ac696,Headquarters (San Francisco),,,San Francisco,,,US,false,headquarters
+71f6c50c-d4c0-58b6-bdd8-4f9a3c7ec71b,5c794884-c34e-523b-ae38-0892ab5ac696,Headquarters (Dublin),One Wilton Park,,Dublin,,,IE,false,headquarters
+553c5e79-8555-5180-9178-115ae17f439d,3527ef47-7e85-5efa-830f-6a8855979250,Headquarters,1st Floor Worship Square,65 Clifton Street,London,LND,EC2A 4JE,GB,true,headquarters
+48dff72a-455f-57bc-a545-e9e582d0db1d,d46be7b5-971b-506f-bd53-73fbaa8ca2d6,Headquarters,"1st Floor, SJR Cyber, 22, Laskar Hosur Road",Adugodi,Bangalore,Karnataka,560030,IN,true,headquarters
+3ccbaafa-0853-5b4a-b4d9-2cf43487bea2,59f8fbe0-51f3-54be-a0e0-71d7f2c63b07,Main corporate headquarters,"Rua Capote Valente, 39",Pinheiros,São Paulo,SP,,BR,true,headquarters
+ab6ea3a2-f90b-5048-82ac-ae46d98a9c7a,59f8fbe0-51f3-54be-a0e0-71d7f2c63b07,Spark office,,Vila Leopoldina,São Paulo,SP,,BR,false,operating_office
+493c25cf-0e95-5459-a3a2-e09c9a956fab,59f8fbe0-51f3-54be-a0e0-71d7f2c63b07,Campinas office,,,Campinas,SP,,BR,false,operating_office
+9bc1b833-eced-5426-bc88-379eeeaaa802,59f8fbe0-51f3-54be-a0e0-71d7f2c63b07,Rio de Janeiro office,,,Rio de Janeiro,RJ,,BR,false,operating_office
+4a94c0da-4818-513f-8c03-5a1d79ec052f,59f8fbe0-51f3-54be-a0e0-71d7f2c63b07,Belo Horizonte office,,,Belo Horizonte,MG,,BR,false,operating_office
+4ec881d3-680d-5478-a362-6f41838051f0,6132c750-4c64-5097-b963-165d7b88dff1,Headquarters,30 SOUTH COLONNADE,,London,LND,E14 5HX,GB,true,headquarters
+a9e8c19c-46e6-5fd1-b548-0f3b8be9d398,ac594c1e-040d-57f9-9175-6b22d14b51bb,Cairo office,"511, Fifth Floor, Building 2, Podium 1","Cairo Festival City, New Cairo",Cairo,,,EG,false,operating_office
+f4c24612-7bbd-538a-a3e9-17e7bda14f30,ac594c1e-040d-57f9-9175-6b22d14b51bb,Casablanca office,CFC Cube Tower,"Lot 65.1, Avenue Mainstreet, Quartier Casa Anfa, Hay Hassani",Casablanca,,20250,MA,false,operating_office
+4bf088a2-5174-5084-a2ab-912187497ee6,ac594c1e-040d-57f9-9175-6b22d14b51bb,Platinion Casablanca office,104 Boulevard Abdellatif Ben Kaddour,,Casablanca,,20050,MA,false,operating_office
+f5df6ffb-e0b2-58b6-a665-c9c7d61cc182,ac594c1e-040d-57f9-9175-6b22d14b51bb,Johannesburg office,5 Parks Boulevard,"Oxford Parks, Dunkeld",Johannesburg,,2196,ZA,false,operating_office
+6ea35c0f-b6a9-5ac6-b9f3-f2e8d67f31f1,ac594c1e-040d-57f9-9175-6b22d14b51bb,Lagos office,"The Rising Sun Building, 2 Olumegbon Road","Off Alfred Rewane (Kingsway) Road, Ikoyi",Lagos,,,NG,false,operating_office
+b3f93e31-2a90-542f-af25-f388ed2ec5f4,ac594c1e-040d-57f9-9175-6b22d14b51bb,Nairobi office,One Africa Place,"Waiyaki Way, Westlands, 19th Floor",Nairobi,,,KE,false,operating_office
+5dc93368-a4be-5b64-9954-c6c5fbad584a,ac594c1e-040d-57f9-9175-6b22d14b51bb,Headquarters,200 PIER FOUR BOULEVARD,,Boston,MA,02210,US,true,headquarters
+757a6321-2854-57b0-9076-0ea5b6005c7f,7071e06a-e147-5976-8687-2c64cf22ca3a,Corporate Headquarters,350 Boylston Street,,Boston,Massachusetts,02116,US,true,headquarters
+34bc34fb-60e5-554e-bbc0-e99aa6d3a597,7071e06a-e147-5976-8687-2c64cf22ca3a,Bain office,335 Madison Avenue,,New York,New York,10017,US,false,operating_office
+bb9cefb9-e3d0-57bf-bdaa-175d70afd1ff,7071e06a-e147-5976-8687-2c64cf22ca3a,Bain office,40 Strand,,London,,WC2N 5RW,GB,false,operating_office
+a9b0c535-3d16-5868-b0d3-b8c42efa1f52,4f804556-bc59-5248-ae59-83c4c21a0389,Deloitte Global (DTTL) registered office,1 New Street Square,,London,,EC4A 3HQ,GB,false,registered_office
+eedfbee7-9d8e-5536-b72a-a50a902c0473,e4cc828f-41df-520d-8c6d-c5dc4eda8f9a,One More London Place (UK and Global headquarters),One More London Place,,London,,,GB,true,headquarters
+4af60adc-1bf6-57c7-bd96-83c9f744a3e7,f0913969-e8b0-5ade-9bf6-7368440a03be,KPMG International registered office,15 Canada Square,,London,,E14 5GL,GB,false,registered_office
+322f91a7-f2db-510e-9ccc-a06b47480bc8,ad934d6c-d1c7-5f01-8969-f09f6fcbe8ff,Linklaters office,,,New York,,,US,false,operating_office
+f14cd82c-a59b-51e3-a8fc-7058ea6bd7b1,ad934d6c-d1c7-5f01-8969-f09f6fcbe8ff,Linklaters office,,,"Washington, D.C.",,,US,false,operating_office
+05d005c1-d5ee-5067-8909-3bb109469367,ad934d6c-d1c7-5f01-8969-f09f6fcbe8ff,London (headquarters),20 Ropemaker Street,,London,,EC2Y 9AR,GB,true,headquarters
+dc90a79f-68f5-588e-ac45-9c0451a1e11e,14e1ae87-2315-5eae-8c2e-a0284a07cce0,Headquarters,10 UPPER BANK STREET,,London,LND,E14 5JJ,GB,true,headquarters
+2428df8b-ee35-5787-b6c5-833036dcde8c,e2094017-5aa9-5f20-870f-2953f2fe3ae0,Headquarters,555 WEST 5TH STREET,SUITE 300,Los Angeles,CA,90013-1021,US,true,headquarters
+5867986a-8898-5ee6-9926-9a2750c4a2a2,bdf580f9-c231-5bdc-988e-821a290fdf6a,Headquarters,100 BISHOPSGATE,,London,LND,EC2P 2SR,GB,true,headquarters
+b967294b-38f2-51f6-bbb4-53eb00734cdc,e5e6a408-bcbc-547d-b049-8aa6d91cb704,Headquarters,ONE BISHOPS SQUARE,,London,LND,E1 6AD,GB,true,headquarters
+76f6700f-6f6c-5cbd-8d08-3197e23aa54d,3f42b266-cc0f-55da-a502-0b38e3a74ae1,Headquarters,Werner-von-Siemens-Str. 1,,München,BY,80333,DE,true,headquarters
+28e32fee-0e31-5b44-a3a8-07a13d308feb,c74a11e5-ca9d-59aa-b569-b97f1b25a492,Headquarters,1 Toyota-cho,,Toyota City,Aichi,471-8571,JP,true,headquarters
+f0c77b95-944c-5aae-9b35-af25182a8909,edf93c1f-679c-50b4-93a5-b5f0067bf791,Headquarters,Robert-Bosch-Platz 1,,Gerlingen,BW,70839,DE,true,headquarters
+1fd21449-15bb-5e83-8aae-6848308834ac,cee7dd41-b4fc-5b40-8bb9-ea26af2b2d0a,Headquarters,"35, Rue Joseph Monier",,Rueil-Malmaison,92,92500,FR,true,headquarters
+acfadbb3-e7e5-56d2-a1f4-e76101711eee,f993850c-4a80-57c8-92d8-1e208f282e98,Registered office and headquarters,"24, Bombay House",Homi Mody Street,Mumbai,MH,400001,IN,true,headquarters
+b3ddbb02-e9cf-58ad-a5c1-338a4ae37921,f993850c-4a80-57c8-92d8-1e208f282e98,International business office,"A Block, Shivasagar Estate","Dr. Annie Besant Road, Worli",Mumbai,,400018,IN,false,operating_office
+76af1db5-475b-5771-8873-783ef488be9c,1481140f-06f5-5937-b864-297a5a6f6715,Principal place of business (headquarters),"2440 West El Camino Real, Suite 500",,Mountain View,CA,94040,US,true,headquarters
+b47507a5-0fee-50fd-8cab-f537d258724e,8fc8aa9b-9fbd-5f56-b05e-10c73f2c4242,Headquarters,2345 Crystal Drive,Suite 1100,Arlington,VA,22202,US,true,headquarters
+cf5727c8-a536-597b-bc6b-94630ce12e40,3d64c7ad-efb8-51a8-b4d8-3b85b0c44792,Headquarters,,,San Francisco,,,US,true,headquarters
+25f1c19d-2b64-5f4f-9b9d-62ffc610725f,3d64c7ad-efb8-51a8-b4d8-3b85b0c44792,Udemy office (country-level only),,,,,,TR,false,operating_office
+63dbe7bb-b2c0-5b02-b910-c59fd6e7b14f,3d64c7ad-efb8-51a8-b4d8-3b85b0c44792,Udemy office (country-level only),,,,,,IE,false,operating_office
+69d6ee8b-4e73-54e5-b829-321573662bd1,3baba58a-95de-52bc-b420-201fb8d550b1,Headquarters,80 STRAND,,London,LND,WC2R 0RL,GB,true,headquarters
+917f1ed2-a3a1-5c7b-a468-e96be26776c6,54e2bfc2-0f23-535d-8cdc-ab501180c001,Headquarters,"2 Manhattanville Road, Suite 203",Purchase,Harrison,NY,10577,US,true,headquarters
+209c114d-0005-5659-bd73-c7ebaa40003b,2de84a9a-e288-57e5-adff-18a52464187d,Headquarters,Grenzacherstr. 124,,Basel,BS,4058,CH,true,headquarters
+04922664-4c88-5aaf-ad36-ceaf2cf23bf5,3cceefee-7838-5a42-85cc-d64e2d12c335,Basel location — Novartis Campus,Fabrikstrasse 2,Novartis Campus,Basel,,4056,CH,false,operating_office
+410a446e-7ecf-5dd2-9783-65423a3a23cd,3cceefee-7838-5a42-85cc-d64e2d12c335,Basel location — Novartis Campus,Forum 1,Novartis Campus,Basel,,4056,CH,false,operating_office
+ca29c0ae-212a-560e-8b1d-5b8ceabb5666,3cceefee-7838-5a42-85cc-d64e2d12c335,Basel headquarters,Lichtstrasse 35,,Basel,BS,4056,CH,true,headquarters
+e260c73e-d746-5b99-bffa-dca5ce455e40,3cceefee-7838-5a42-85cc-d64e2d12c335,Geneva location,"Rue de la Tour-de-l'Ile, 4",,Genève,,1204,CH,false,operating_office
+6660c5d2-4ad8-5bc0-bdee-712b1998faf7,3cceefee-7838-5a42-85cc-d64e2d12c335,Locarno location,Via S. Balestra 31,,Locarno,,6601,CH,false,operating_office
+77c87262-83a9-5e74-b971-c4107a7986b7,3cceefee-7838-5a42-85cc-d64e2d12c335,Rotkreuz location,"Suurstoffi, 14",,Rotkreuz,,6343,CH,false,operating_office
+5c6f35c8-4c74-5713-b9ce-9de0297f957c,3cceefee-7838-5a42-85cc-d64e2d12c335,Schweizerhalle location,Rheinfelderstrasse,,Schweizerhalle,,4133,CH,false,operating_office
+7b0028e3-f46a-5b18-b440-7e0f137a1aaf,3cceefee-7838-5a42-85cc-d64e2d12c335,Stein location,Schaffhauserstrasse,,Stein,,4332,CH,false,operating_office
+8a730238-33a0-5c0f-b45b-f9a086f68fa5,1186b57d-6ed0-5ddb-aebd-a5c8a2fbfe55,Headquarters,High Tech Campus 34,,Eindhoven,,5656AE,NL,true,headquarters
+2e1ea19b-2133-5634-a546-61b432c907bd,d308b27f-4cd6-585d-9084-7c8c6a026d3a,Headquarters,,,Eden Prairie,Minnesota,,US,true,headquarters
+728b89b6-ead5-5a09-8356-3f540e1714ae,69455cfb-4cb5-584a-84b5-0f84422beb43,Headquarters,117 Adams Street,Brooklyn,New York,NY,11201,US,true,headquarters
+d10c5255-1178-55b0-b197-81c28bd311cd,38cd31c7-e509-54bd-a02a-246f73aa5b6f,HQ1: Puget Sound headquarters (Puget Sound region),,,,Washington,,US,true,headquarters
+80cbea43-1ad4-5d15-a369-2df1cb22fda5,38cd31c7-e509-54bd-a02a-246f73aa5b6f,Corporate office,,,Seattle,Washington,,US,false,operating_office
+3d1d465d-9ccb-5f26-9d63-106e59b4de4b,38cd31c7-e509-54bd-a02a-246f73aa5b6f,Corporate office,,,Bellevue,Washington,,US,false,operating_office
+71b3cb53-fb70-54a7-8d73-f372fa52a53a,38cd31c7-e509-54bd-a02a-246f73aa5b6f,HQ2: Arlington headquarters,,,Arlington,Virginia,,US,false,headquarters
+f73e2396-c449-5bdf-9d10-fafff109405f,7b2b80c1-a6d2-5a29-82a2-393267505d07,Walmart Home Office (headquarters),1 Customer Drive,,Bentonville,AR,72712,US,true,headquarters
+dde8cda7-5f91-55e7-a555-0ac10185658d,5ce71e3e-fe49-5444-bba7-39db9d6fd50f,Headquarters,,,Berlin,,,DE,true,headquarters
+8d3d0c46-5904-5682-bafd-8c002f02916b,588d4984-1384-52db-afd3-aae9e714ec70,Headquarters,WTC FREE ZONE,DR. LUIS BONAVITA 1294,Montevideo,MO,11300,UY,true,headquarters
+44f3e7ee-7c03-5e0c-99ae-9fd87609a751,93ec0c95-ac39-5ee2-a9f3-1b73346cd74f,Headquarters,Charles-de-Gaulle-Straße 20,,Bonn,NW,53113,DE,true,headquarters
+823b8fae-86a8-59b9-ab6b-211dd671d30d,28c35b3b-6fd7-53a5-9181-b04f71d05f63,Headquarters,GV-00-04-03-BC-39 Level 3,"Gate Village Building 4, Dubai International Financial Centre",Dubai,DU,,AE,true,headquarters
+ce6eeda4-5fe1-58f9-88b6-c546871ba560,4a546631-f294-5015-8821-99cea524fe54,Headquarters,Terminalvägen 24,,Solna,,171 73,SE,true,headquarters
+d29a2b8b-11f4-5598-bf68-42441b563fae,4a546631-f294-5015-8821-99cea524fe54,PostNord Denmark,Hedegaardsvej 88,,København S,,2300,DK,false,operating_office
+52feb89f-175c-5e6f-bd1b-38a8dc86bbfa,4a546631-f294-5015-8821-99cea524fe54,PostNord Finland,Osumakuja 1-3,P.O. Box 179,Vantaa,,01530,FI,false,operating_office
+0db2ac7f-d443-58c2-b707-1e409cc2a94f,4a546631-f294-5015-8821-99cea524fe54,PostNord Norway,"Alfaset, 3. industrivei 25",,Oslo,,0668,NO,false,operating_office
+e9ac0c9f-b728-5268-bec3-78e576c896e5,4a546631-f294-5015-8821-99cea524fe54,PostNord Hong Kong,1035-1037 Yee Kuk West Street,"Workshop C, 4/F, Wui Wah Factory Building","Lai Chi Kok, Kowloon",Hong Kong,,HK,false,operating_office
+b4291674-b49f-5bab-aa67-529cac418942,4a546631-f294-5015-8821-99cea524fe54,PostNord Shanghai,"Room 1117S, 11F, Carlton Building","No. 21 Huanghe Road, Huangpu District",Shanghai,,,CN,false,operating_office
+e10da483-f1cd-5ac2-944b-920b0de30a16,4a546631-f294-5015-8821-99cea524fe54,PostNord Shenzhen,"Unit 0FA030, Level 4, Loft B, The Town, UpperHills","5001 Huanggang Road, Futian District",Shenzhen,,518036,CN,false,operating_office
+8824fa56-1504-51e9-b407-40dd7653450a,4a546631-f294-5015-8821-99cea524fe54,PostNord Singapore,30 Raffles Place,#12-01,Singapore,,048622,SG,false,operating_office
+f524738e-a99b-5ffe-82f9-8c94393bdb43,4a546631-f294-5015-8821-99cea524fe54,PostNord Travemünde,Skandinavienallee 5,,Lübeck-Travemünde,,23570,DE,false,operating_office
+146152ba-62df-5f36-99c0-6b0d9d71d34f,4a546631-f294-5015-8821-99cea524fe54,PostNord Hayes,"Fairview Business Centre, 25 Clayton Road",,Hayes,Middlesex,UB3 1AN,GB,false,operating_office
+1df3b0c4-34e7-50c2-825d-8d7f1daac2df,4a546631-f294-5015-8821-99cea524fe54,PostNord Żerniki,Ul. Składowa 15,,Żerniki,,62-023,PL,false,operating_office
+82b49ea6-d9fd-573c-bed5-01b7dcb35d8f,af2e26b9-4196-5faa-ae9e-7dca7072e961,Headquarters,5 American Lane,,Greenwich,CT,06831,US,true,headquarters
+c6873fe6-bf1d-5d77-b205-860dd141f9eb,2e03544b-19f3-5ba9-af39-b65368271fc0,Headquarters,14701 Charlson Road,,Eden Prairie,MN,55347,US,true,headquarters
+04cff9c0-159e-5fa9-9376-62b3b17f8b3e,871761cc-4b6f-56a0-b4fe-137dbddc6f0a,Principal executive offices (headquarters),"2100 McKinney Avenue, 12th Floor",,Dallas,TX,75201,US,true,headquarters
+d37fcc9d-a249-594b-8cf9-14b00a5e2ac8,e295e72c-dcd5-52ae-9a3a-6aa0f60007f8,Global headquarters (Aon Center),200 East Randolph Drive,,Chicago,IL,60601,US,true,headquarters
+42fa8c3e-0e76-5256-86e6-bb20e2009671,3e4253c8-ea40-5d0f-88e2-9257a5325346,Headquarters,1301 SECOND AVE,FLOOR 36,Seattle,WA,98101,US,true,headquarters
+49ee19b9-31ff-57cd-a343-03b962b64cad,d6e02152-43ae-5c71-93cc-1ab00b518a75,Headquarters,"SHOPPING MALL, 3RD FLOOR ARJUN MARG, DLF CITY PHASE - I",,Gurgaon,HR,122002,IN,true,headquarters
+906b2608-630f-5287-b1f9-e1021ebcddb9,49e78014-9db8-5f45-aec8-43b0c576c748,"Cushman & Wakefield, Inc. (New York)",1290 Avenue of the Americas,,New York,NY,10104,US,false,operating_office
+7c4779d6-f111-5374-9063-db56330f92be,49e78014-9db8-5f45-aec8-43b0c576c748,Cushman & Wakefield International Limited (London),125 Old Broad Street,,London,,EC2N 1AR,GB,false,operating_office
+2c894e74-8ede-54c9-a87e-7a135515d55e,49e78014-9db8-5f45-aec8-43b0c576c748,Cushman and Wakefield India Private Limited (Gurgaon),"14th Floor Phase II Tower C, Building No. 8",DLF Cyber City,Gurgaon,HR,122002,IN,false,operating_office
+3dac3497-14ad-5835-bfc6-489ed4645e76,de601216-b86a-51c0-b0f7-6348bb784127,Headquarters,100 Winchester Circle,,Los Gatos,CA,95032,US,true,headquarters
+bdce8311-4c43-5841-958b-5ad60cad817d,649bd640-81d8-51ee-83f8-3f8f179dcf64,Headquarters,Regeringsgatan 19,,Stockholm,AB,111 53,SE,true,headquarters
+d4085809-576f-5986-a75e-ce8802f6c432,df0533a4-0122-5cf5-b515-14bff46730ec,Corporate office (Board correspondence address),500 South Buena Vista Street,,Burbank,CA,91521-0931,US,false,operating_office
+8dd3f615-e2dc-53e3-9dd8-d1e0f383540e,616fd763-a177-537a-8e7d-fb0c5aadd18e,Headquarters,NEW BROADCASTING HOUSE,,London,LND,W1A 1AA,GB,true,headquarters
+e855f1a5-1ec1-51da-b755-c7fe1c7f55c1,5666c6c2-500d-5465-bce0-a6a606fa6689,Headquarters,3RD FLOOR,888 BRANNAN STREET,San Francisco,CA,94103,US,true,headquarters
+3651e5ba-0080-588a-84e4-b857fdd8ee8d,15f78631-fe80-5cdd-b7c5-cd3d988325eb,Headquarters,800 Connecticut Avenue,,Norwalk,CT,06854,US,true,headquarters
+223279f9-5fc5-52ae-92b0-a88eaa4a41d9,bfd27328-62b1-5622-8748-9ed95df525e5,Headquarters,Karl-Wiechert-Allee 23,,Hannover,NI,30625,DE,true,headquarters
+a3ccb0d3-f3d4-5419-91e9-6fdfc517169d,54791b7b-9fb3-5e5a-b7dd-a044bb2fe2ca,Headquarters,82 RUE H FARMAN,,Issy Les Moulineaux,92,92130,FR,true,headquarters
+8efdf83d-f892-5d8e-9c72-4177540203c9,4c0a8c5f-b382-5057-8512-8f390571b435,Headquarters,7930 Jones Branch Drive,,McLean,VA,22102,US,true,headquarters
+a2217bea-f3c4-584e-84f3-cac23ab63c34,f256104b-4a35-5813-bdcd-0a26dbd76396,Headquarters,13355 Noel Rd #400,,Dallas,TX,75240,US,true,headquarters
+b2a48ac5-590a-5eb3-87f9-a508f8f10c60,884468c6-477a-5998-b629-c076a9c0727b,Arup India office,"4th Floor, Aurobindo Galaxy","Plot No.1, Sy No. 83/1, Knowledge City, Raidurg",Hyderabad,,500 081,IN,false,operating_office
+7b3b977c-e903-54a8-8e65-f1e32c3272a6,884468c6-477a-5998-b629-c076a9c0727b,Headquarters,8 Fitzroy Street,,London,,W1T 4BJ,GB,true,headquarters
+535561da-106e-5bb0-bf26-7511132c1271,532e5d5d-92e9-5bdd-a86c-30d96ca2d746,Headquarters,220 MONTGOMERY STREET,SUITE 200,San Francisco,CA,94104,US,true,headquarters
+a69ec34b-9b0c-5381-a70c-e8991ae58458,0f8792fc-f4f5-5cc6-99c3-621dcb0ad425,Headquarters,,,Stockholm,AB,,SE,true,headquarters
+63fe51ae-6af8-5409-bc9a-857762dffbaf,4fdf0e8f-0b8e-5843-adfa-b9132729725e,Headquarters,,,Omaha,Nebraska,,US,true,headquarters
+160a9245-6ea7-5d21-9fbb-12e0b4895518,7af09f84-c9c9-5c17-950e-3a01b46b7ab9,Headquarters,,,San Francisco,CA,,US,true,headquarters
+68ebb2f8-6203-59cc-8b15-a03963cc4577,5f749d4d-18d8-5c6b-9c83-dbc01b2a6ceb,"OpenAI OpCo, LLC registered office",1455 Third Street,,San Francisco,CA,94158,US,false,registered_office
+9217fe61-6f47-511a-b190-929bcb579a73,5f749d4d-18d8-5c6b-9c83-dbc01b2a6ceb,OpenAI Ireland Limited registered office,"1st Floor, The Liffey Trust Centre",117-126 Sheriff Street Upper,Dublin,,D01 YC43,IE,false,registered_office
+b2744cae-ddd5-500f-b43f-3669eca86453,67f3afa0-5815-5bca-a3d3-71311f578672,Principal place of business (headquarters),"171 John Street, Suite 200",,Toronto,ON,M5T 1X3,CA,true,headquarters
+bea32d90-95a0-54b5-b19f-f463c086a31d,524bc0d0-39fd-5be8-9713-2ab11aa53af5,Headquarters,15 RUE DES HALLES,,Paris,,75001,FR,true,headquarters
+b60e87e7-3735-54ae-af58-e65f9b90b6d7,b2aa57f8-e7a9-5fcc-8e1e-61a7e3d74b42,Headquarters,VODAFONE HOUSE,THE CONNECTION,Newbury,WBK,RG14 2FN,GB,true,headquarters
+1ef7ed6e-82e7-5f87-b2d4-804aed4107f4,68f1d974-8418-5012-b998-ddc327d1e7b3,Headquarters,Hedeager 42,,Aarhus,82,8200,DK,true,headquarters
+e53f159b-f054-5ecc-be87-4a402e6f3998,c97043df-f404-5413-9eeb-472832cd5731,Headquarters,VIALE REGINA MARGHERITA 137,,Roma,RM,00198,IT,true,headquarters
+7a193038-3154-5625-ab54-fe745304d1a9,1785fbe3-19b2-5ca3-81df-54dce75687d8,Brookfield main office,225 Liberty Street,8th Floor,New York,NY,10281-1048,US,false,operating_office
+44aeb7bb-09cb-5e6d-8660-2c5a31b48f0f,1785fbe3-19b2-5ca3-81df-54dce75687d8,Brookfield main office (headquarters),181 Bay Street,"Suite 100, Bay Wellington Tower",Toronto,ON,M5J 2T3,CA,true,headquarters
+d46526cb-7360-5000-a064-6f45f50e93ef,1785fbe3-19b2-5ca3-81df-54dce75687d8,Brookfield main office,One Canada Square,"Level 25, Canary Wharf",London,,E14 5AA,GB,false,operating_office
+fdfc1b29-cb4b-59d3-a433-994374f598a6,1785fbe3-19b2-5ca3-81df-54dce75687d8,Brookfield main office,10 Carrington Street,"Level 19, Brookfield Place",Sydney,NSW,2000,AU,false,operating_office
+2861e4cb-aed8-556c-a8e4-904f44262ba6,1785fbe3-19b2-5ca3-81df-54dce75687d8,Brookfield main office,"Avenida das Nações Unidas, 14.401","Parque da Cidade-Torre Paineira, 15º andar",São Paulo,SP,04794-000,BR,false,operating_office
+22faed66-2662-55a0-bac6-b001a9411849,1785fbe3-19b2-5ca3-81df-54dce75687d8,Brookfield main office,"ICD Brookfield Place, Al Mustaqbal Street","Level 24, DIFC; P.O. Box 507234",Dubai,,,AE,false,operating_office
+2e2e8721-c43a-5a05-82b4-68bb2156d042,1785fbe3-19b2-5ca3-81df-54dce75687d8,Brookfield main office,"Unit 1, 4th Floor, Godrej BKC",,Mumbai,,400 051,IN,false,operating_office
+ae8117bd-9f0f-5db7-a3e1-a616bb2c2668,1785fbe3-19b2-5ca3-81df-54dce75687d8,Brookfield main office,"Unit 01, 11F, Tower C, One East","No. 768 South Zhongshan 1st Road, Huangpu District",Shanghai,,200023,CN,false,operating_office
+1d4ae7e0-ff32-5d54-92ee-42d608fb55fc,1785fbe3-19b2-5ca3-81df-54dce75687d8,Brookfield main office,Roppongi Hills Mori Tower 17F,"6-10-1 Roppongi, Minato-ku",Tokyo,,106-6117,JP,false,operating_office

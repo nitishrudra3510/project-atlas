@@ -1,0 +1,82 @@
+@corporate-commercial-law
+Allen & Gledhill|allenandgledhill.com;Ashurst|ashurst.com;Baker McKenzie|bakermckenzie.com;Cooley|cooley.com;Cyril Amarchand Mangaldas|cyrilshroff.com;Shardul Amarchand Mangaldas|amsshardul.com;Khaitan & Co|khaitanco.com;AZB & Partners|azbpartners.com;Trilegal|trilegal.com;Dentons|dentons.com;DLA Piper|dlapiper.com;Eversheds Sutherland|eversheds-sutherland.com;Herbert Smith Freehills Kramer|hsfkramer.com;Hogan Lovells|hoganlovells.com;Kirkland & Ellis|kirkland.com;King & Wood Mallesons|kwm.com;Macfarlanes|macfarlanes.com;Norton Rose Fulbright|nortonrosefulbright.com;Skadden|skadden.com;Slaughter and May|slaughterandmay.com;Sullivan & Cromwell|sullcrom.com;White & Case|whitecase.com;Travers Smith|traverssmith.com;CMS|cms.law;Bird & Bird|twobirds.com;Taylor Wessing|taylorwessing.com;Osborne Clarke|osborneclarke.com;Al Tamimi & Company|tamimi.com;Rajah & Tann|rajahtannasia.com;WongPartnership|wongpartnership.com;Drew & Napier|drewnapier.com;Allens|allens.com.au;Clayton Utz|claytonutz.com;MinterEllison|minterellison.com;Gilbert + Tobin|gtlaw.com.au;Corrs Chambers Westgarth|corrs.com.au;Garrigues|garrigues.com;Uría Menéndez|uria.com;Cuatrecasas|cuatrecasas.com;Gide Loyrette Nouel|gide.com;Hengeler Mueller|hengeler.com;Noerr|noerr.com;Gleiss Lutz|gleisslutz.com;Loyens & Loeff|loyensloeff.com;NautaDutilh|nautadutilh.com;Stibbe|stibbe.com;De Brauw Blackstone Westbroek|debrauw.com;Mannheimer Swartling|mannheimerswartling.se;Vinge|vinge.se;Schoenherr|schoenherr.eu;Wolf Theiss|wolftheiss.com;Pinsent Masons|pinsentmasons.com;Addleshaw Goddard|addleshawgoddard.com;Simmons & Simmons|simmons-simmons.com;Bowmans|bowmanslaw.com;ENS|ensafrica.com;Webber Wentzel|webberwentzel.com;Mattos Filho|mattosfilho.com.br;Nishimura & Asahi|nishimura.com;Ropes & Gray|ropesgray.com;Sidley Austin|sidley.com;Morrison Foerster|mofo.com;Goodwin|goodwinlaw.com;Orrick|orrick.com;Mayer Brown|mayerbrown.com;Jones Day|jonesday.com;Nishith Desai Associates|nishithdesai.com;JSA|jsalaw.com
+@litigation-dispute-resolution
+Quinn Emanuel|quinnemanuel.com;Boies Schiller Flexner|bsfllp.com;Burford Capital|burfordcapital.com;Omni Bridgeway|omnibridgeway.com;Slater and Gordon|slatergordon.com.au;Maurice Blackburn|mauriceblackburn.com.au;Williams & Connolly|wc.com;JAMS|jamsadr.com;Clyde & Co|clydeco.com;Kennedys|kennedyslaw.com
+@intellectual-property-law
+Marks & Clerk|marks-clerk.com;Fish & Richardson|fr.com;Finnegan|finnegan.com;Anand and Anand|anandandanand.com;Remfry & Sagar|remfry.com;Dennemeyer|dennemeyer.com;Clarivate|clarivate.com;IPH Limited|iphltd.com.au;Carpmaels & Ransford|carpmaels.com;Mewburn Ellis|mewburn.com;Questel|questel.com;Anaqua|anaqua.com
+@employment-law
+Littler|littler.com;Fisher Phillips|fisherphillips.com;Ogletree Deakins|ogletree.com;Jackson Lewis|jacksonlewis.com;Seyfarth|seyfarth.com;Ius Laboris|iuslaboris.com
+@immigration-law-services
+Fragomen|fragomen.com;Berry Appleman & Leiden|bal.com;Henley & Partners|henleyglobal.com;Boundless|boundless.com;Newland Chase|newlandchase.com
+@regulatory-legal-compliance
+Clio|clio.com;Ironclad|ironcladapp.com;Relativity|relativity.com;LexisNexis|lexisnexis.com;Wolters Kluwer|wolterskluwer.com;Thomson Reuters|thomsonreuters.com;OneTrust|onetrust.com;Axiom|axiomlaw.com;Luminance|luminance.com;Lexology|lexology.com;Rocket Lawyer|rocketlawyer.com;Everlaw|everlaw.com;Epiq|epiqglobal.com;Harvey|harvey.ai;vLex|vlex.com;SpotDraft|spotdraft.com
+@accounting-audit-professional
+PwC|pwc.com;Mazars|forvismazars.com;Baker Tilly|bakertilly.global;Moore Global|moore-global.com;Nexia|nexia.com;HLB International|hlb.global;PKF International|pkf.com;Kreston Global|kreston.com;TMF Group|tmf-group.com;Intertrust|intertrustgroup.com;Vistra|vistra.com;CBIZ|cbiz.com;Marcum|marcumllp.com
+@electronics-manufacturing
+Foxconn|foxconn.com;Samsung Electronics|samsung.com;Intel|intel.com;TSMC|tsmc.com;ASML|asml.com;Infineon|infineon.com;STMicroelectronics|st.com;NXP Semiconductors|nxp.com;Texas Instruments|ti.com;Qualcomm|qualcomm.com;Sony|sony.com;LG Electronics|lg.com;Panasonic|panasonic.com;Havells|havells.com;Dixon Technologies|dixoninfo.com;Bharat Electronics|bel-india.in;Murata Manufacturing|murata.com;TDK|tdk.com;TE Connectivity|te.com;Amphenol|amphenol.com
+@automotive-manufacturing
+Volkswagen Group|volkswagen-group.com;BMW Group|bmwgroup.com;Mercedes-Benz Group|group.mercedes-benz.com;Ford|ford.com;General Motors|gm.com;Honda|global.honda;Hyundai Motor|hyundai.com;Mahindra|mahindra.com;Maruti Suzuki|marutisuzuki.com;Tesla|tesla.com;Volvo Group|volvogroup.com;Renault Group|renaultgroup.com;Stellantis|stellantis.com;Ferrari|ferrari.com;Hero MotoCorp|heromotocorp.com;Bajaj Auto|bajajauto.com;TVS Motor|tvsmotor.com;Ashok Leyland|ashokleyland.com;Continental|continental.com;ZF|zf.com;Valeo|valeo.com;Magna|magna.com;Michelin|michelin.com;Bridgestone|bridgestone.com;BYD|byd.com
+@industrial-machinery
+ABB|global.abb;Caterpillar|caterpillar.com;John Deere|deere.com;Komatsu|komatsu.com;Atlas Copco|atlascopcogroup.com;Sandvik|home.sandvik;Alfa Laval|alfalaval.com;GEA|gea.com;KUKA|kuka.com;Trumpf|trumpf.com;Larsen & Toubro|larsentoubro.com;Bharat Heavy Electricals|bhel.com;Thermax|thermaxglobal.com;Cummins|cummins.com;Honeywell|honeywell.com;GE Aerospace|geaerospace.com;Hitachi|hitachi.com;Mitsubishi Electric|mitsubishielectric.com;KONE|kone.com;Otis|otis.com;Schindler|schindler.com;SKF|skf.com;Danfoss|danfoss.com;Grundfos|grundfos.com;Wärtsilä|wartsila.com
+@materials-metals-chemicals
+BASF|basf.com;Dow|dow.com;ArcelorMittal|corporate.arcelormittal.com;Tata Steel|tatasteel.com;JSW Steel|jsw.in;Hindalco|hindalco.com;BHP|bhp.com;Rio Tinto|riotinto.com;BlueScope|bluescope.com;Thyssenkrupp|thyssenkrupp.com;Umicore|umicore.com;Solvay|solvay.com;Air Liquide|airliquide.com;Linde|linde.com;3M|3m.com;DuPont|dupont.com;Evonik|evonik.com;Johnson Matthey|matthey.com;Emirates Global Aluminium|ega.ae;Norsk Hydro|hydro.com;Borouge|borouge.com
+@aerospace-manufacturing
+Airbus|airbus.com;Boeing|boeing.com;Rolls-Royce|rolls-royce.com;Safran|safran-group.com;Embraer|embraer.com;Bombardier|bombardier.com;Hindustan Aeronautics|hal-india.co.in;SpaceX|spacex.com;Rocket Lab|rocketlabusa.com;ST Engineering|stengg.com
+@medical-device-manufacturing
+Medtronic|medtronic.com;Stryker|stryker.com;Becton Dickinson|bd.com;B. Braun|bbraun.com;Coloplast|coloplast.com;Cochlear|cochlear.com
+@industrial-automation-products
+Rockwell Automation|rockwellautomation.com;Omron|omron.com;Keyence|keyence.com;Yokogawa|yokogawa.com;Emerson|emerson.com;Festo|festo.com;Beckhoff|beckhoff.com;Phoenix Contact|phoenixcontact.com
+@contract-manufacturing
+Flex|flex.com;Jabil|jabil.com;Sanmina|sanmina.com;Celestica|celestica.com;Venture Corporation|venture.com.sg
+@packaging-manufacturing
+Amcor|amcor.com;Tetra Pak|tetrapak.com;Smurfit Westrock|smurfitwestrock.com;Mondi|mondigroup.com;Huhtamaki|huhtamaki.com;Uflex|uflexltd.com;Orora|ororagroup.com
+@k12-education
+GEMS Education|gemseducation.com;Nord Anglia Education|nordangliaeducation.com;BYJU'S|byjus.com;Cognita|cognita.com;Khan Academy|khanacademy.org;ClassDojo|classdojo.com;Kahoot!|kahoot.com;Quizlet|quizlet.com;Brainly|brainly.com;Vedantu|vedantu.com;Instructure|instructure.com;PowerSchool|powerschool.com;Seesaw|seesaw.com;Stride|stridelearning.com;Taaleem|taaleem.ae;Inspired Education|inspirededu.com;Physics Wallah|pw.live;Toddle|toddleapp.com;Genially|genially.com;Edpuzzle|edpuzzle.com;Remind|remind.com;Newsela|newsela.com;Carnegie Learning|carnegielearning.com;Scholastic|scholastic.com;McGraw Hill|mheducation.com;Houghton Mifflin Harcourt|hmhco.com;Navneet Education|navneet.com
+@early-childhood-primary-education
+Bright Horizons|brighthorizons.com;KinderCare|kindercare.com;Goodstart Early Learning|goodstart.org.au;G8 Education|g8education.edu.au;Busy Bees|busybeeschildcare.co.uk;EuroKids|eurokidsindia.com;Kidzee|kidzee.com;Primrose Schools|primroseschools.com;ABCmouse|ageoflearning.com;Lingokids|lingokids.com;Epic|getepic.com;Brightwheel|mybrightwheel.com
+@higher-education
+2U|2u.com;Laureate Education|laureate.net;Adtalem|adtalem.com;Chegg|chegg.com;Navitas|navitas.com;IDP Education|idp.com;Kaplan|kaplan.com;Galileo Global Education|ggeedu.com;Cengage|cengage.com;upGrad|upgrad.com;Studyportals|studyportals.com;ApplyBoard|applyboard.com;Leverage Edu|leverageedu.com;Minerva Project|minervaproject.com;Top Hat|tophat.com
+@online-learning-platforms
+FutureLearn|futurelearn.com;Udacity|udacity.com;Skillshare|skillshare.com;MasterClass|masterclass.com;Pluralsight|pluralsight.com;Codecademy|codecademy.com;DataCamp|datacamp.com;OpenClassrooms|openclassrooms.com;Great Learning|mygreatlearning.com;Unacademy|unacademy.com;Teachable|teachable.com;Thinkific|thinkific.com;Kajabi|kajabi.com;Brilliant|brilliant.org;Moodle|moodle.com;Open edX|openedx.org;Canvas|canvas.net;iversity|iversity.org;Domestika|domestika.org
+@vocational-professional-training
+Simplilearn|simplilearn.com;General Assembly|generalassemb.ly;Le Wagon|lewagon.com;NIIT|niit.com;Aptech|aptech-worldwide.com;Ironhack|ironhack.com;Scaler|scaler.com;Multiverse|multiverse.io;QA|qa.com;Universal Technical Institute|uti.edu;Emeritus|emeritus.org;Lincoln Tech|lincolntech.edu
+@assessment-credentialing
+ETS|ets.org;Prometric|prometric.com;Credly|credly.com;Cambridge Assessment|cambridgeassessment.org.uk;ACT|act.org;NWEA|nwea.org;Turnitin|turnitin.com;Mercer Mettl|mettl.com;Inspera|inspera.com;HackerRank|hackerrank.com
+@language-learning
+Babbel|babbel.com;Berlitz|berlitz.com;Busuu|busuu.com;EF Education First|ef.com;Rosetta Stone|rosettastone.com;Memrise|memrise.com;Preply|preply.com;italki|italki.com;Lingoda|lingoda.com;Wall Street English|wallstreetenglish.com;Cambly|cambly.com
+@corporate-learning
+Skillsoft|skillsoft.com;Docebo|docebo.com;360Learning|360learning.com;Degreed|degreed.com;GoodHabitz|goodhabitz.com;Go1|go1.com;Litmos|litmos.com;TalentLMS|talentlms.com;Articulate|articulate.com;Learning Technologies Group|ltgplc.com
+@healthcare-providers
+Apollo Hospitals|apollohospitals.com;Fortis Healthcare|fortishealthcare.com;Max Healthcare|maxhealthcare.in;Narayana Health|narayanahealth.org;Manipal Hospitals|manipalhospitals.com;HCA Healthcare|hcahealthcare.com;Tenet Healthcare|tenethealth.com;Kaiser Permanente|kaiserpermanente.org;Mayo Clinic|mayoclinic.org;Cleveland Clinic|clevelandclinic.org;Bupa|bupa.com;Ramsay Health Care|ramsayhealth.com;Fresenius|fresenius.com;NMC Healthcare|nmc.ae;Aster DM Healthcare|asterdmhealthcare.com;IHH Healthcare|ihhhealthcare.com;Raffles Medical Group|rafflesmedicalgroup.com;Mediclinic|mediclinic.com;Spire Healthcare|spirehealthcare.com;Healius|healius.com.au;DaVita|davita.com;Burjeel Holdings|burjeelholdings.com
+@digital-health-services
+Practo|practo.com;Doctolib|doctolib.fr;Zocdoc|zocdoc.com;Amwell|business.amwell.com;Hims & Hers|hims.com;Ro|ro.co;Doctor on Demand|includedhealth.com;Kry|kry.se;Halodoc|halodoc.com;Vezeeta|vezeeta.com;Altibbi|altibbi.com;Healthengine|healthengine.com.au;Huma|huma.com;Omada Health|omadahealth.com;Hinge Health|hingehealth.com;Sword Health|swordhealth.com;Ada Health|ada.com;Flo Health|flo.health;Clue|helloclue.com;Doctor Anywhere|doctoranywhere.com;HealthifyMe|healthifyme.com;Docplanner|docplanner.com;WebMD|webmd.com
+@medical-technology-devices
+Siemens Healthineers|siemens-healthineers.com;GE HealthCare|gehealthcare.com;Abbott|abbott.com;Intuitive Surgical|intuitive.com;ResMed|resmed.com;Dexcom|dexcom.com;Straumann|straumann.com;Smith+Nephew|smith-nephew.com;Boston Scientific|bostonscientific.com;Align Technology|aligntech.com;Fisher & Paykel Healthcare|fphcare.com;Elekta|elekta.com;Getinge|getinge.com
+@diagnostics-laboratories
+Labcorp|labcorp.com;Quest Diagnostics|questdiagnostics.com;Sonic Healthcare|sonichealthcare.com;Dr Lal PathLabs|lalpathlabs.com;Metropolis Healthcare|metropolisindia.com;Thyrocare|thyrocare.com;SRL Diagnostics|agilusdiagnostics.com;Eurofins Scientific|eurofins.com;Synlab|synlab.com;Illumina|illumina.com;Qiagen|qiagen.com;bioMérieux|biomerieux.com;Guardant Health|guardanthealth.com
+@pharmaceutical-biotechnology
+Pfizer|pfizer.com;AstraZeneca|astrazeneca.com;GSK|gsk.com;Sanofi|sanofi.com;Bayer|bayer.com;Novo Nordisk|novonordisk.com;Merck|merck.com;Eli Lilly|lilly.com;Sun Pharma|sunpharma.com;Cipla|cipla.com;Dr. Reddy's|drreddys.com;Lupin|lupin.com;Biocon|biocon.com;Serum Institute of India|seruminstitute.com;CSL|csl.com;Takeda|takeda.com;Moderna|modernatx.com;BioNTech|biontech.com;Amgen|amgen.com;Gilead Sciences|gilead.com;Teva|tevapharm.com;Hikma|hikma.com
+@healthcare-administration
+Epic Systems|epic.com;athenahealth|athenahealth.com;McKesson|mckesson.com;Cardinal Health|cardinalhealth.com;Elevance Health|elevancehealth.com;Cigna|thecignagroup.com;R1 RCM|r1rcm.com
+@mental-behavioral-health
+Headspace|headspace.com;Calm|calm.com;BetterHelp|betterhelp.com;Talkspace|talkspace.com;Lyra Health|lyrahealth.com;Spring Health|springhealth.com;Wysa|wysa.com;Modern Health|modernhealth.com;Priory|priorygroup.com
+@pharmacy-services
+CVS Health|cvshealth.com;PharmEasy|pharmeasy.in;Netmeds|netmeds.com;Boots|boots.com;DocMorris|docmorris.com;Chemist Warehouse|chemistwarehouse.com.au;GoodRx|goodrx.com;Tata 1mg|1mg.com
+@health-data-software
+IQVIA|iqvia.com;Flatiron Health|flatiron.com;Tempus|tempus.com;InterSystems|intersystems.com;Innovaccer|innovaccer.com;Health Catalyst|healthcatalyst.com;Komodo Health|komodohealth.com
+@online-marketplaces
+eBay|ebay.com;Alibaba Group|alibabagroup.com;Flipkart|flipkart.com;Meesho|meesho.com;Shopee|shopee.sg;Lazada|lazada.com;Allegro|allegro.eu;Rakuten|rakuten.com;Noon|noon.com;IndiaMART|indiamart.com;Faire|faire.com;Jumia|group.jumia.com;Tokopedia|tokopedia.com;OLX|olxgroup.com;Carousell|carousell.com;Leboncoin|leboncoin.fr;Adevinta|adevinta.com;Trendyol|trendyol.com;Coupang|aboutcoupang.com;Udaan|udaan.com;Snapdeal|snapdeal.com;Gumtree|gumtree.com;Kogan.com|kogan.com;Temple & Webster|templeandwebster.com.au;bol|bol.com;Not On The High Street|notonthehighstreet.com;ManoMano|manomano.com
+@ecommerce-platforms
+Shopify|shopify.com;BigCommerce|bigcommerce.com;WooCommerce|woocommerce.com;PrestaShop|prestashop.com;Shopware|shopware.com;VTEX|vtex.com;commercetools|commercetools.com;Dukaan|dukaan.com;Ecwid|ecwid.com;Salla|salla.com;Zid|zid.sa;Printful|printful.com;Spryker|spryker.com
+@online-retailers
+ASOS|asosplc.com;Boohoo|boohooplc.com;Nykaa|nykaa.com;Myntra|myntra.com;BigBasket|bigbasket.com;FirstCry|firstcry.com;Chewy|chewy.com;Wayfair|wayfair.com;JD.com|corporate.jd.com;Farfetch|farfetch.com;Zooplus|zooplus.com;THG|thg.com;AO World|ao.com;The Iconic|theiconic.com.au;Cdiscount|cdiscount.com;Otto|otto.de;Namshi|namshi.com;Lenskart|lenskart.com;Pepperfry|pepperfry.com;Musinsa|musinsa.com;Coolblue|coolblue.nl;Notino|notino.com;About You|aboutyou.com;Mytheresa|mytheresa.com;LOVEBONITO|lovebonito.com
+@omnichannel-retail
+Target|target.com;Carrefour|carrefour.com;Marks & Spencer|marksandspencer.com;Majid Al Futtaim|majidalfuttaim.com;Reliance Retail|relianceretail.com;Wesfarmers|wesfarmers.com.au;Myer|myer.com.au;El Corte Inglés|elcorteingles.es;John Lewis|johnlewis.com;Best Buy|bestbuy.com;Costco|costco.com;Landmark Group|landmarkgroup.com
+@direct-to-consumer-brands
+Warby Parker|warbyparker.com;Allbirds|allbirds.com;Gymshark|gymshark.com;Glossier|glossier.com;boAt|boat-lifestyle.com;Mamaearth|honasa.in;Casper|casper.com;Koala|koala.com;Sugar Cosmetics|sugarcosmetics.com;Wakefit|wakefit.co
+@grocery-food-retail
+Tesco|tescoplc.com;Sainsbury's|about.sainsburys.co.uk;Ahold Delhaize|aholddelhaize.com;Aldi|aldi.com;Lidl|lidl.com;Woolworths Group|woolworthsgroup.com.au;Coles Group|colesgroup.com.au;Kroger|thekrogerco.com;Instacart|instacart.com;Ocado Group|ocadogroup.com;DMart|dmartindia.com;FairPrice Group|fairpricegroup.com.sg;Lulu Group|luluretail.com;HelloFresh|hellofreshgroup.com;Getir|getir.com
+@specialty-retail
+Inditex|inditex.com;H&M Group|hmgroup.com;Sephora|sephora.com;Titan Company|titancompany.in;Decathlon|decathlon.com;Uniqlo|uniqlo.com;Kingfisher|kingfisher.com;Home Depot|homedepot.com;Ulta Beauty|ulta.com;JB Hi-Fi|jbhifi.com.au
+@resale-recommerce
+Vinted|vinted.com;ThredUp|thredup.com;The RealReal|therealreal.com;Back Market|backmarket.com;Cashify|cashify.in;Vestiaire Collective|vestiairecollective.com;Depop|depop.com;Poshmark|poshmark.com;StockX|stockx.com;Music Magpie|musicmagpie.co.uk;Refurbed|refurbed.com

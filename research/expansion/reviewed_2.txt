@@ -1,0 +1,326 @@
+accessibe|P|Web accessibility platform|BS|Combines AI, developer tools and expert services to improve web accessibility.
+userway|P|Web accessibility tools|BS|Provides web accessibility tools that help sites work toward WCAG conformance.
+siteimprove|P|Accessibility and content platform|BS|Provides software that combines accessibility, analytics, SEO and content strategy.
+landor|S|Brand consulting and design|BK|Brand specialists offering consulting, design and experience work.
+interbrand|S|Brand strategy and valuation|BK|Brand consultancy working in brand strategy, experience design and brand valuation.
+wolff-olins|S|Brand consultancy|BK|Global brand consultancy that works with ambitious clients.
+lippincott|S|Brand and experience consulting|BK|Brand, experience and marketing consultancy for marketing leaders.
+chermayeff-and-geismar-and-haviv|S|Brand identity design|BV|Independent New York design firm that creates brand identities.
+saffron-brand-consultants|S|Brand consulting|BK|Brand consultancy that helps businesses define and apply their identity.
+metadesign|S|Brand consulting and design|BK|Creative brand consultancy working with organisations since 1979.
+jkr|S|Brand design|BV|British branding and design agency.
+design-bridge|S|Brand design|BV|Brand design agency with expertise in strategy, identity, experience and effectiveness.
+99designs|P|Freelance design marketplace|M|Platform where customers hire designers or run contests for logos, websites and other design.
+adobe|P|Creative and document software|BCS|Provides software to create, deliver and optimise content and digital experiences.
+corel|P|Design and productivity software|BCP|Provides creative and productivity software, including CorelDRAW and PHOTO-PAINT.
+envato|P|Creative assets subscription|BCL|Provides creative assets and AI tools for professional and commercial use.
+designcrowd|P|Crowdsourced design marketplace|M|Marketplace for crowdsourced logo, graphic and web design.
+picsart|P|Photo and design editing app|BCS|Provides an app to create, edit and share videos, images and designs.
+vistaprint|P|Online printing and design|BCR|Provides online printing for marketing materials, business cards and signs.
+monotype|P|Fonts and font licensing|BP|Provides fonts, licensing and typography services.
+depositphotos|P|Stock images and video|BL|Provides royalty-free stock photos, vectors, video and music.
+visme|P|Visual content platform|BS|Web-based tool for presentations, reports and other branded documents.
+pantone|P|Colour standards and tools|BP|Provides colour systems, tools and trend insights for design.
+photoroom|P|AI photo editor|BCS|Provides an AI visual editor that turns product photos into listing images and videos.
+framestore|S|Visual effects|BV|British visual effects house for advertising, film and episodic content.
+the-mill|S|Visual effects and production|BV|Creative studio delivering visual effects and integrated production for brands, film and series.
+territory-studio|S|Creative and motion design|BV|Independent creative agency headquartered in London.
+frog|S|Experience design and consulting|BK|Design consultancy that creates transformative customer experiences.
+designit|S|Strategic design|BK|Design company that combines a human-centred approach with technology.
+huge|S|Digital design and technology|BV|Design and technology company that works with businesses on digital change.
+teague|S|Product and UX design|BV|Design consultancy that connects emerging technology with human experience.
+priestmangoode|S|Transport and product design|BV|Design consultancy for aviation, transport, products and environments.
+fuseproject|S|Product and brand design|BV|Design and innovation firm that has worked with brands such as Uber and PayPal.
+ammunition|S|Product design|BV|American design studio that brings products and services to market.
+italdesign|S|Automotive and industrial design|BV|Italian design and engineering company.
+bertone|S|Automotive design|BV|Italian automotive design house with a history going back to 1912.
+gk-design|S|Industrial and environmental design|BV|Japanese design group working across several design disciplines.
+metalab|S|Interface and product design|BV|Canadian firm that designs, builds and ships digital products.
+fantasy|S|Digital product design|BV|Independent design agency that builds digital products and brand experiences.
+kiska|S|Brand and product design|BV|International brand and design agency.
+cambridge-consultants|S|Product development and engineering|BK|Capgemini's deep-tech innovation and product development company.
+framer|P|Website builder|BS|Provides a website builder with design, hosting, CMS and analytics.
+webflow|P|Visual web development platform|BS|Provides a platform to design, build, host and optimise websites.
+penpot|P|Open source design platform|BP|Provides an open source design platform for teams building digital products.
+proto-io|P|Prototyping tool|BS|Provides a browser-based tool for interactive web and mobile prototypes.
+nielsen-norman-group|S|UX research and training|BK|Conducts user experience research, and trains and certifies UX practitioners.
+dovetail|P|Customer research platform|BS|Software that ingests, organises and analyses customer feedback.
+human-factors-international|S|User experience consulting|BK|User experience consultancy that designs digital experiences.
+contentsquare|P|Experience analytics platform|BS|Provides analytics that explain customer journeys on digital channels.
+hireright|S|Employment background checks|BV|Provides employment background checks, drug testing and employment verification.
+korn-ferry|S|Organisational consulting|BK|Organisational consulting firm that brings together strategy and talent.
+heidrick-and-struggles|S|Executive search|BK|Retained search firm for executive search and on-demand talent.
+spencer-stuart|S|Executive search|BK|Executive search and leadership consulting firm.
+russell-reynolds-associates|S|Executive search and leadership advisory|BK|Helps CEOs and boards with executive search and leadership advice.
+egon-zehnder|S|Leadership advisory|BK|Organisational consulting and leadership advisory firm.
+mercer|S|HR, health and retirement consulting|BK|Consulting firm working on employment, retirement, investment and health benefits.
+aon|S|Risk and human capital advisory|BK|British multinational providing advisory services for business decisions.
+gallup|S|Workplace advisory and analytics|BK|Provides workplace advisory services and global analytics.
+great-place-to-work|S|Workplace surveys and certification|BV|Helps organisations build better workplaces with employee surveys and insights.
+adp|P|Payroll and HR software|BS|Provides payroll, tax, HR and human capital management for businesses of every size.
+paychex|S|Payroll and HR services|BV|Provides HR and payroll solutions for businesses of any size.
+paycom|P|HR and payroll software|BS|Provides HR and payroll software covering the employee life cycle.
+trinet|S|HR outsourcing|BV|Provides payroll, benefits, risk management and compliance services for businesses.
+remote|P|Global employment platform|BS|Provides employer of record, global payroll and contractor management.
+edenred|P|Employee benefits and mobility|BP|French company providing employee benefits and mobility solutions in 44 countries.
+sodexo|S|Catering and facilities management|BV|Combines catering, facilities management and employee benefit services.
+adecco-group|S|Staffing and talent solutions|BV|Provides talent solutions and workforce advisory services.
+hays|S|Specialist recruitment|BV|Recruitment firm that connects professionals and employers.
+kelly|S|Staffing and workforce solutions|BV|Provides staffing, recruitment process outsourcing and managed workforce services.
+trueblue|S|Staffing and workforce solutions|BV|American provider of workforce and talent solutions.
+amn-healthcare|S|Healthcare staffing|BV|Provides healthcare staffing and talent solutions.
+allegis-group|S|Staffing and talent solutions|BV|Operates a network of specialised talent companies.
+aerotek|S|Staffing and recruiting|BV|Staffing and services provider in North America.
+teksystems|S|Technology and talent services|BV|Technology services provider that works on technology and business problems.
+info-edge|P|Online recruitment and classifieds|L|Indian company with online businesses in recruitment, real estate and matrimony.
+synergie|S|Temporary staffing and recruitment|BV|French group for recruitment, temporary work and HR development.
+sthree|S|STEM recruitment|BV|Connects specialists in life sciences, technology and engineering with employers.
+fiverr|P|Freelance services marketplace|M|Online marketplace for freelance services.
+freelancer|P|Freelance jobs marketplace|M|Online marketplace where employers hire freelancers.
+brunel|S|Project staffing|BV|Helps organisations solve workforce challenges and deliver projects.
+airswift|S|Technical recruitment and employer of record|BV|Provides recruitment, employer of record and workforce solutions to engineering and technology sectors.
+internshala|P|Internship and job platform|L|Indian career platform offering internships, jobs and online courses.
+dice|P|Technology jobs board|L|Job search site for technology professionals.
+workday|P|HR and finance software|BS|Provides an enterprise platform for HR, finance and IT.
+ukg|P|Workforce management software|BS|Provides HR, payroll and workforce management software.
+bamboohr|P|HR software|BS|Provides HR software covering people, payroll and benefits.
+hibob|P|HR software|BS|Provides HR, payroll and finance software.
+darwinbox|P|HR management software|BS|Provides an end-to-end human capital management platform for enterprises.
+keka|P|HR and payroll software|BS|Automates payroll, compliance, attendance and performance for growing companies.
+deputy|P|Employee scheduling software|BS|Provides employee scheduling, HR and payroll software.
+cornerstone-ondemand|P|Workforce learning platform|BS|Provides a platform for workforce readiness, skills and learning.
+lever|P|Recruiting software|BS|Provides recruiting software that combines applicant tracking and CRM.
+lattice|P|People management platform|BS|Provides HR and AI tools to manage people and performance.
+icims|P|Talent acquisition software|BS|Provides applicant tracking, candidate engagement and onboarding software.
+ramp|P|Spend management platform|BS|Combines corporate cards, travel, expenses and accounts payable.
+expensify|P|Expense management software|BS|Provides software for tracking receipts and managing expenses.
+bill|P|Financial operations platform|BS|Provides accounts payable, receivable and spend management for businesses.
+intuit|P|Financial software|BCS|American company specialising in financial software.
+freshbooks|P|Small business accounting software|BS|Provides cloud accounting and invoicing software for small businesses.
+blackline|P|Finance and accounting automation|BS|Automates record-to-report and invoice-to-cash for finance teams.
+nasdaq|P|Stock exchange and market technology|BL|Operates exchanges and provides market data, indexes and financial software.
+london-stock-exchange-group|P|Market infrastructure and data|BL|Provides financial markets infrastructure and data.
+euronext|P|Stock exchange and infrastructure|BL|Pan-European stock exchange and market infrastructure.
+deutsche-borse|P|Exchange and market infrastructure|BL|German financial exchange and market infrastructure group.
+cme-group|P|Derivatives marketplace|BL|Derivatives marketplace offering futures and options.
+sgx-group|P|Securities exchange|BL|Operates the Singapore Exchange and provides market data.
+asx|P|Securities exchange|BL|Operates the Australian Securities Exchange.
+bse|P|Stock exchange|BL|Operates an Indian stock exchange and publishes the SENSEX index.
+monzo|P|Online bank accounts|C|Online bank based in the United Kingdom.
+starling-bank|P|Digital bank accounts|BC|UK digital bank for personal and business accounts.
+bunq|P|Mobile bank accounts|C|Dutch mobile bank where customers open accounts online.
+qonto|P|Business accounts|B|French fintech offering business accounts with invoicing, bookkeeping and expense management.
+tide|P|Business finance app|B|British provider of business banking and credit in one app for small businesses.
+varo-bank|P|Online bank accounts|C|Provides fee-free checking, high-yield savings and cash advances.
+trust-bank|P|Digital bank accounts|C|Singapore digital bank backed by Standard Chartered and FairPrice Group.
+commonwealth-bank|P|Retail and business banking|BC|Australian bank offering personal, business and institutional banking.
+paypal|P|Online payments|BC|Enables people and businesses to send, request and manage payments online.
+adyen|P|Payments platform|B|Fintech platform for enterprise payments, data and financial products.
+block|P|Payment and financial technology|BC|American company made up of Square, Cash App, Afterpay, TIDAL and other brands.
+mastercard|P|Payment network|B|Technology company in the payments industry that connects consumers, businesses and governments.
+worldline|P|Payment processing|B|French payment service provider.
+nexi|P|Payment services|B|Italian company that provides digital payment technology in Europe.
+checkout-com|P|Payment processing platform|B|Provides payment services that improve acceptance and fight fraud.
+mollie|P|Payments platform|B|Platform to accept payments, manage money and access funding.
+gocardless|P|Bank payment processing|B|Collects and sends bank payments for businesses.
+moodys|P|Credit ratings and research|B|Provides credit ratings, research and data for capital markets.
+msci|P|Investment data and indexes|B|Provides data, analytics, indexes and technology for investors.
+factset|P|Financial data and analytics|BS|Provides financial data, analytics and AI-based insights.
+truelayer|P|Open banking payments|B|Operates an open banking payments network in Europe.
+axa|P|Insurance|BC|French insurance group present in 52 countries.
+root|P|Car insurance|C|Car insurer that bases rates mainly on how customers drive.
+wefox|P|Insurance platform|BL|European insurance platform combining distribution and MGA services.
+policybazaar|P|Insurance comparison|CL|Indian platform for comparing and buying insurance policies.
+acko|P|Online insurance|C|Indian insurer that sells car, bike, health, term and travel insurance online.
+swiss-re|P|Reinsurance|B|Swiss provider of reinsurance and insurance.
+munich-re|P|Reinsurance and insurance|B|German provider of reinsurance, primary insurance and insurance-related risk solutions.
+sofi|P|Online loans and banking|C|Provides banking, loans, investing, credit cards and mortgages.
+funding-circle|P|Small business loans|B|UK platform for small business loans and finance.
+bajaj-finserv|P|Loans and financial products|C|Indian financial company offering loans, cards, insurance, investments and payments.
+zopa|P|Loans and savings|C|Offers bank accounts, loans, credit cards and savings.
+prosper|P|Personal loans|C|Offers personal loans and credit cards online.
+experian|P|Credit reports and financial tools|BC|Provides credit reports, scores and financial tools.
+equifax|P|Credit reports and scores|BC|Provides credit reports and scores for businesses and consumers.
+complyadvantage|P|Fraud and AML risk detection|BS|Automates detection of fraud and money-laundering risk.
+chainalysis|P|Blockchain data platform|BS|Provides blockchain data for government agencies, crypto businesses and financial institutions.
+trulioo|P|Identity verification|BS|Provides identity verification and risk intelligence for people and businesses.
+blackrock|S|Investment management|BC|Invests on behalf of clients, from institutions to individuals.
+zerodha|P|Online brokerage|C|Online brokerage for stocks, futures, options, commodities and ETFs.
+etoro|P|Social trading and brokerage|C|Social trading and multi-asset brokerage company.
+betterment|P|Automated investing|C|Offers automated investing and saving with tailored portfolios.
+wealthfront|P|Automated investing|C|Offers automated portfolios and interest on uninvested cash.
+trade-republic|P|Mobile investing and banking|C|Offers investing, card and savings services to individuals.
+franklin-covey|S|Leadership training|BV|Provides leadership and performance programs to organisations.
+dale-carnegie|S|Professional development training|BV|Provides leadership training and professional development courses.
+bts|S|Strategy execution consulting|BK|Consultancy that uses experiential learning and leadership development to implement strategy.
+pa-consulting|S|Innovation and management consulting|BK|Management consultancy focused on innovation and transformation.
+bearingpoint|S|Management and technology consulting|BK|Independent management and technology consultancy with European roots.
+alixpartners|S|Management consulting|BK|Consulting firm that works on complex and critical business challenges.
+fti-consulting|S|Business advisory|BK|Business consulting firm providing expert advisory services.
+booz-allen-hamilton|S|Technology consulting for government|BK|Technology consultancy for civil, defence and national security missions.
+protiviti|S|Risk and business consulting|BK|Business consulting firm for IT, risk and compliance, and internal audit.
+west-monroe|S|Business and technology consulting|BK|Business and technology consulting firm.
+point-b|S|Management consulting|BK|Consulting firm that pairs business strategy with data, technology and AI.
+bdo|S|Audit, tax and advisory network|BK|International network of accounting and advisory firms.
+rsm|S|Assurance, tax and consulting|BK|Network of assurance, tax and consulting firms.
+crowe|S|Audit, tax and advisory|BK|Provides audit, tax, advisory and consulting services.
+guidehouse|S|Advisory and managed services|BK|Advisory firm serving commercial and public-sector clients with technology and managed services.
+capco|S|Financial services consulting|BK|Management and technology consultancy for financial services and energy.
+icf|S|Consulting and digital services|BK|Works with companies and governments to plan and implement projects.
+cra|S|Economic and strategic consulting|BK|Consulting firm offering economic, financial and strategic expertise.
+analysis-group|S|Economic consulting|BK|Provides economic, financial and strategy consulting to law firms, corporations and governments.
+compass-lexecon|S|Economic consulting|BK|Economic consulting firm for law firms, corporations and governments.
+frontier-economics|S|Economic consulting|BK|Economics consultancy operating in Europe.
+ipsos|S|Market research and polling|BV|Market research and public opinion specialist.
+kantar|S|Brand data and insights|BV|Provides data, insights and consulting for brand growth.
+yougov|S|Market research and data analytics|BV|Provides market research and data analytics services.
+euromonitor-international|P|Market research reports|BP|Provides research into markets, industries, economies and consumers.
+mintel|P|Market intelligence|BP|Provides consumer and market research, industry expertise and data insights.
+frost-and-sullivan|S|Growth consulting and research|BK|Consulting and research firm that identifies growth opportunities for companies.
+statista|P|Statistics platform|BCL|Platform for statistics, survey results and industry studies.
+roy-morgan|S|Market research|BV|Australian market research company with audience and consumer data products.
+westat|S|Research services|BV|Provides research services in health, education, social policy and transportation.
+circana|P|Consumer market data|BP|Provides market research, consumer data and industry insights.
+sedgwick|S|Claims management|BV|American provider of claims management, loss adjusting and benefits services.
+control-risks|S|Risk consulting|BK|Global risk consultancy for organisations in volatile environments.
+kroll|S|Financial and risk advisory|BK|Independent provider of financial and risk advisory services.
+marsh|S|Insurance broking and risk advice|BK|Professional services firm advising clients in 130 countries on risk and strategy.
+eurasia-group|S|Political risk consulting|BK|Political risk research and consulting firm.
+pinkerton|S|Security and risk management|BV|American security and risk management company.
+dnv|S|Assurance and risk management|BV|Provides assurance services that advance safety and sustainability.
+bureau-veritas|S|Testing, inspection and certification|BV|Laboratory testing, inspection and certification group created in 1828.
+sgs|S|Testing, inspection and certification|BV|Swiss company for testing, inspection and certification.
+intertek|S|Testing, inspection and certification|BV|British multinational for assurance, testing, inspection and certification.
+oliver-wyman|S|Management consulting|BK|International management consulting firm combining industry and specialist knowledge.
+roland-berger|S|Strategy consulting|BK|Global consultancy with offices in major markets.
+l-e-k-consulting|S|Strategy consulting|BK|Global strategy consulting firm.
+simon-kucher|S|Pricing and growth consulting|BK|Consultancy that specialises in commercial growth strategy.
+strategy-and|S|Strategy consulting|BK|PwC's global strategy consulting business.
+south-pole|S|Climate consulting and carbon projects|BK|Provides climate consulting, carbon credits and project development.
+ecovadis|P|Sustainability ratings|BS|Provides insights on sustainability and risk in supply chains.
+carbon-trust|S|Climate and sustainability consulting|BK|Advises businesses, governments and organisations on climate action.
+ricardo|S|Engineering consulting|BK|British automotive and energy engineering consultancy.|engineering-consulting
+avanade|S|Microsoft technology consulting|BK|Provides cloud and advisory services on the Microsoft ecosystem.
+genpact|S|Business process and AI services|BV|Transforms enterprise operations with AI and process expertise.
+exl|S|Data and operations services|BV|Provides data, enterprise AI and operations services to organisations.
+forrester|S|Technology market research|BV|Market research company that advises organisations on customer demand.
+idc|S|Technology market intelligence|BV|Provides intelligence and insights about the technology market.
+baker-tilly|S|Accounting and advisory network|BK|Global network of independent accounting and advisory firms.
+moore-global|S|Accounting and advisory network|BK|Global accounting, audit and advisory network of independent firms.
+nexia|S|Accounting and consulting network|BK|Global network of independent accounting and consulting firms.
+pkf-international|S|Accounting and advisory network|BK|Provides audit, tax and advisory services through independent member firms.
+tmf-group|S|Corporate and compliance services|BV|Provides fund, capital markets, corporate and compliance services.
+vistra|S|Fund and corporate services|BV|Fund administrator and corporate service provider.
+cbiz|S|Tax and advisory services|BK|Provides tax, advisory and technology services to businesses.
+allen-and-gledhill|S|Legal services|BV|Singapore law firm with a presence in South-east Asia.
+cooley|S|Legal services|BV|Law firm advising innovative companies and investors.
+khaitan-and-co|S|Legal services|BV|Indian law firm providing corporate and commercial legal advice.
+azb-and-partners|S|Legal services|BV|Full-service Indian law firm.
+kirkland-and-ellis|S|Legal services|BV|Law firm working in corporate transactions, litigation, restructuring and intellectual property.
+macfarlanes|S|Legal services|BV|Law firm serving clients in private capital, private wealth and M&A.
+norton-rose-fulbright|S|Legal services|BV|Global law firm with 50 offices.
+skadden|S|Legal services|BV|Law firm advising businesses on legal challenges.
+slaughter-and-may|S|Legal services|BV|International law firm, based in London, advising on complex matters.
+sullivan-and-cromwell|S|Legal services|BV|Law firm advising on corporate transactions, investigations and restructuring.
+white-and-case|S|Legal services|BV|International law firm for companies, governments and financial institutions.
+travers-smith|S|Legal services|BV|Commercial law firm advising listed and private companies and financial institutions.
+cms|S|Legal and tax services|BV|International law firm with law and tax experts in over 70 offices.
+bird-and-bird|S|Legal services|BV|International law firm with more than 1,600 lawyers in 33 offices.
+osborne-clarke|S|Legal services|BV|International legal practice.
+rajah-and-tann|S|Legal services|BV|Regional network of law firms across Asia.
+drew-and-napier|S|Legal services|BV|Full-service law firm in Singapore.
+allens|S|Legal services|BV|International commercial law firm with offices in Australia and Asia.
+clayton-utz|S|Legal services|BV|Australian law firm.
+minterellison|S|Legal and consulting services|BV|Independent Australian law firm with specialist consulting.
+gilbert-tobin|S|Legal services|BV|Australian corporate law firm.
+garrigues|S|Legal and tax services|BV|International legal and tax services firm for business law.
+uria-menendez|S|Legal services|BV|Law firm for business law with Spanish roots.
+cuatrecasas|S|Legal services|BV|Law firm operating in 11 countries, established in Spain, Portugal and Latin America.
+gide-loyrette-nouel|S|Legal services|BV|French business law firm founded in Paris in 1920.
+hengeler-mueller|S|Legal services|BV|Law firm advising on commercial law, transactions and disputes.
+littler|S|Employment law services|BV|Labour and employment law firm.
+fisher-phillips|S|Employment law services|BV|Law firm that advises employers on workplace matters.
+ogletree-deakins|S|Employment law services|BV|Labour and employment law firm with offices in the United States, Canada and Mexico.
+jackson-lewis|S|Employment law services|BV|Law firm that helps employers manage workplace law risk.
+seyfarth|S|Legal services|BV|Law firm with more than 1,000 lawyers across 19 offices.
+ius-laboris|S|Employment law network|BV|Alliance of employment law firms in more than 50 countries.
+fragomen|S|Immigration services|BV|Immigration services firm with more than 60 offices.
+henley-and-partners|S|Residence and citizenship planning|CV|Advises clients on residence and citizenship planning.
+boundless|S|Immigration services|BCV|Combines software and legal guidance for individuals, families and businesses.
+marks-and-clerk|S|Patent and trademark services|BV|Intellectual property firm for patents, trademarks, copyright and litigation.
+fish-and-richardson|S|Intellectual property law|BV|Intellectual property law firm.
+finnegan|S|Intellectual property law|BV|Law firm for patent, trademark, copyright and trade secret matters.
+clarivate|P|Research and IP information|BS|Provides data, analytics and workflow tools for research and intellectual property.
+mewburn-ellis|S|Patent and trademark services|BV|Intellectual property specialists for brands and technologies.
+quinn-emanuel|S|Litigation and arbitration|BV|Law firm devoted to business litigation and arbitration.
+boies-schiller-flexner|S|Litigation|BV|Law firm with offices in the United States, London and Milan.
+burford-capital|S|Legal finance|BV|Finance firm focused on law, listed on the NYSE and LSE.
+maurice-blackburn|S|Personal injury law|CV|Australian plaintiff law firm for injury and compensation claims.
+williams-and-connolly|S|Litigation|BV|Law firm that handles important and complex disputes.
+jams|S|Mediation and arbitration|BV|Provides mediation, arbitration and alternative dispute resolution.
+clyde-and-co|S|Legal services|BV|Global law firm providing legal services in its core sectors.
+relativity|P|Legal data software|BS|Legal data company whose platform analyses complex data.
+thomson-reuters|P|Professional information and software|BS|Provides technology and information for professionals.
+onetrust|P|Privacy and compliance software|BS|Helps companies manage privacy, consent and AI governance.
+axiom|S|On-demand legal talent|BV|Connects in-house legal teams with vetted lawyers.
+rocket-lawyer|P|Online legal documents|BCL|Provides online legal documents and legal advice.
+harvey|P|Legal AI platform|BS|Provides legal AI for law firms and corporate legal teams.
+airbus|P|Aircraft, helicopters and satellites|BF|Designs and manufactures commercial aircraft, helicopters, military transports and satellites.
+boeing|P|Commercial and defence aircraft|BF|Aerospace company that develops, manufactures and services commercial aircraft.
+rolls-royce|P|Aero engines and power systems|BF|Develops power technologies for aviation, marine and other sectors.
+embraer|P|Aircraft|BF|Aerospace company working in commercial and executive aviation, defence and services.
+hindustan-aeronautics|P|Aircraft and helicopters|BF|Indian public-sector aerospace company that builds aircraft and helicopters.
+spacex|P|Rockets and spacecraft|BF|Designs, manufactures and launches rockets and spacecraft; founded in 2002.
+st-engineering|P|Aerospace and defence engineering|BF|Singapore-based technology and engineering group.
+mercedes-benz-group|P|Passenger cars|CF|Supplier of high-end passenger cars under the Mercedes-Benz, Mercedes-AMG and Mercedes-Maybach brands.
+ford|P|Cars and trucks|CF|American maker of cars, SUVs, trucks and hybrid and electric vehicles.
+general-motors|P|Cars and trucks|CF|Automaker behind Chevrolet, Buick, GMC and Cadillac.
+honda|P|Cars, motorcycles and engines|CF|Japanese manufacturer of vehicles and engines.
+hyundai-motor|P|Passenger cars|CF|Car manufacturer offering SUVs, electric vehicles, sedans and hatchbacks.
+mahindra|P|Diversified products and services|BC|Federation of companies that provides a wide range of products and services.|diversified-holdings
+maruti-suzuki|P|Passenger cars|CF|Indian carmaker offering hatchbacks, sedans and SUVs.
+renault-group|P|Cars|CF|French automotive group.
+flex|S|Contract manufacturing|BF|Manufacturing partner offering end-to-end services from design to end of life.
+jabil|S|Contract manufacturing|BF|Provides engineering, supply chain and manufacturing solutions.
+sanmina|S|Electronics manufacturing services|BF|Designs and manufactures components and complex systems for demanding markets.
+intel|P|Processors and semiconductors|BF|American multinational technology company for data centre, IoT and PC products.
+tsmc|S|Semiconductor foundry|BF|Dedicated semiconductor foundry operating since 1987.
+asml|P|Lithography systems|BF|Supplies chipmakers with systems for mass-producing patterns on silicon.
+infineon|P|Semiconductors|BF|Makes microcontrollers, sensors and power management chips.
+stmicroelectronics|P|Semiconductors|BF|Global semiconductor company.
+nxp-semiconductors|P|Semiconductors|BF|Semiconductor company for automotive, IoT and industrial solutions.
+texas-instruments|P|Semiconductors|BF|Makes semiconductors that help engineers build efficient systems.
+qualcomm|P|Wireless chips and technology|BF|American company providing AI, low-power computing and connectivity technology.
+panasonic|P|Electronics and home appliances|CF|Offers televisions, home appliances and other electronics.
+rockwell-automation|P|Industrial automation|BF|American provider of industrial automation.
+keyence|P|Sensors and machine vision|BF|Supplies sensors, machine vision systems, measuring instruments and barcode readers.
+emerson|P|Automation technology|BF|American multinational providing automation solutions for industry.
+festo|P|Automation technology|BF|Provides automation technology and technical education to customers in over 40 industry segments.
+beckhoff|P|PC-based control technology|BF|German manufacturer of automation technology with PC-based control.
+caterpillar|P|Construction and mining equipment|BF|Manufactures construction and mining equipment, engines and turbines.
+john-deere|P|Agricultural and construction machinery|BF|American maker of agricultural, construction and forestry machinery.
+sandvik|P|Mining and metal-cutting equipment|BF|Swedish engineering group for mining, rock processing and metal cutting.
+alfa-laval|P|Heat transfer and fluid handling|BF|Supplies heat transfer, separation and fluid handling for energy, food, water and marine.
+gea|P|Process technology|BF|Supplies solutions and services for the food, beverage and pharmaceutical sectors.
+kuka|P|Industrial robots|BF|Supplier of robotics, plant and systems engineering.
+trumpf|P|Machine tools and lasers|BF|Provides machine tools, laser technology and electronics.
+larsen-and-toubro|S|Engineering and construction|BF|Indian group for construction, energy and hi-tech manufacturing.
+bharat-heavy-electricals|P|Power equipment|BF|Indian government-owned maker of power and industrial equipment.
+basf|P|Chemicals|BF|German chemical company.
+dow|P|Materials and chemicals|BF|Materials science company with a wide range of products.
+tata-steel|P|Steel|BF|Indian steel manufacturing company.
+hindalco|P|Aluminium and copper|BF|Aluminium and copper maker in the Aditya Birla Group.
+bhp|P|Metals and mining|BF|Australian multinational mining and metals company.
+rio-tinto|P|Minerals and metals|BF|Mining group that finds, mines and processes mineral resources.
+bluescope|P|Steel products|BF|Steel supplier and manufacturer for building and construction.
+thyssenkrupp|P|Steel and industrial technology|BF|German company developing technologies for industrial change.
+air-liquide|P|Industrial and medical gases|BF|Supplies gases, technologies and services to industry and health.
+medtronic|P|Medical devices|BF|Provides medical technology, services and solutions.
+stryker|P|Medical devices|BF|International medical technology company.
+b-braun|P|Medical equipment|BF|German company offering medical equipment and health care solutions.
+coloplast|P|Medical devices|BF|Danish medical products company.
+cochlear|P|Hearing implants|BF|Makes implantable hearing devices.
+amcor|P|Packaging|BF|Develops and produces packaging for food, beverage and pharmaceutical uses.
+tetra-pak|P|Food processing and packaging|BF|Provides food processing and packaging solutions.
+mondi|P|Packaging and paper|BF|Producer of sustainable packaging and paper.
+huhtamaki|P|Food packaging|BF|Global specialist in food packaging.

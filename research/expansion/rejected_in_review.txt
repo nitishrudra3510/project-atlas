@@ -1,0 +1,15 @@
+# slug | reason found while reading the retrieved evidence
+numa|The site now describes a management, leadership and sales training firm, not the startup incubator in the lead and in Wikidata (entity mismatch).
+marin-software|The homepage title says the company has been acquired by Zax Capital; not added as an independent current company.
+ueno|The homepage describes Ueno as a retired design agency; no longer operating.
+transformator-design|The domain now serves an unrelated Swedish blog signed "Bizmedia"; it is no longer the agency's website (false official website).
+smartlook|The homepage is a notice titled "The Future of Smartlook" behind a protected post; current operation is not established.
+fidelity-investments|The retrieved page is a usage agreement of Fidelity International, a different entity from Fidelity Investments (entity mismatch).
+robinhood|The retrieved page covers only the Robinhood Wallet product, so the company itself was not evidenced.
+webaim|An accessibility project, not a company.
+rakuten|The retrieved site is the U.S. cash-back service; it does not establish the Japanese Rakuten Group as a marketplace (entity mismatch).
+aldi|Wikidata describes ALDI as the shared brand of two separate companies (Nord and Süd), so one legal company cannot be identified.
+dpd|Wikidata describes the matched item as a former company, while the site says DPD is part of Geopost; the current entity is ambiguous.
+taj-hotels|Brand of The Indian Hotels Company Limited, whose page names it as owner; the parent company is recorded instead (same entity).
+sigfox|The site presents the Sigfox 0G technology, not an operating company of that name; current company not established.
+vacasa|Not added: the current owner and operating entity could not be established from the retrieved pages.

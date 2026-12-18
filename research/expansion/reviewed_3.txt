@@ -1,0 +1,339 @@
+ets|S|Educational assessments|BV|Education and talent solutions organisation that supports lifelong learners.
+cambridge-assessment|S|Assessment research and training|BV|Provides assessment research and professional development.
+act|S|College readiness testing|CV|Non-profit organisation known for the ACT test.
+hackerrank|P|Coding tests and interviews|BS|Provides coding tests and technical interview software for hiring developers.
+360learning|P|Collaborative learning platform|BS|Provides an enterprise learning management system built on collaborative learning.
+degreed|P|Upskilling platform|BS|Provides a learning and upskilling platform for organisations.
+bright-horizons|S|Child care and early education|BCV|Provides child care and early education for families and employers.
+goodstart-early-learning|S|Child care and kindergarten|CV|Not-for-profit provider of child care and kindergarten in Australia.
+g8-education|S|Early childhood education|CV|Australian operator of more than 350 early education centres.
+busy-bees|S|Nurseries and child care|CV|Childcare provider with nurseries in the UK.
+primrose-schools|S|Preschool and child care|CV|Provides preschool, infant care and kindergarten programs.
+brightwheel|P|Childcare management software|BS|Provides software for managing child care centres.
+2u|S|Online degree and course programs|BV|Partners with universities and companies to develop and deliver online education programs.
+laureate-education|S|University education|CV|Operates five higher education institutions in Mexico and Peru.
+chegg|P|Homework help and study tools|C|Provides textbook solutions, homework help and writing tools for students.
+navitas|S|University pathway programs|BCV|Australian education services company working with universities, industry and governments.
+idp-education|S|Study abroad services|CV|Helps students apply for international study.
+applyboard|P|Study abroad application platform|L|Connects students, recruitment partners and schools on one platform.
+minerva-project|S|Academic program design|BV|Partners with institutions to create new academic programs.
+top-hat|P|Interactive course platform|BS|Provides in-class polls, quizzes and discussions for university courses.
+gems-education|S|Private schools|CV|Operates schools for students aged 3 to 18 with British, American and IB curricula.
+byjus|P|Online learning programs|C|Indian provider of online programs for school students and entrance exams.
+cognita|S|Private schools|CV|Global group of private schools.
+kahoot|P|Game-based learning platform|BCS|Provides a platform for learning games at school, at work and at home.
+vedantu|P|Live online classes|C|Provides live online classes for school students and entrance exams in India.
+instructure|P|Learning management software|BS|Provides learning management and education software for schools, universities and businesses.
+seesaw|P|Elementary learning platform|BS|Provides a learning experience platform for elementary schools.
+inspired-education|S|Private schools|CV|Group of 125 premium private schools with more than 95,000 students.
+physics-wallah|P|Exam preparation courses|C|Indian education company offering live courses for entrance exams and school classes.
+toddle|P|Learning management for schools|BS|Provides curriculum planning, reports and family communication for K-12 schools.
+genially|P|Interactive content creation|BCS|Tool for creating interactive courses, quizzes, games and visual content.
+edpuzzle|P|Interactive video lessons|BS|Web platform for creating interactive video lessons and tracking student progress.
+remind|P|School communication platform|BS|Communication platform for teachers, schools and community organisations.
+newsela|P|Classroom content and assessment|BS|Provides standards-aligned reading content and assessment for classrooms.
+mcgraw-hill|P|Educational content and tools|BP|Provides learning materials and tools for instructors and students.
+navneet-education|P|School books and stationery|CP|Indian publisher of school books and stationery since 1959.
+berlitz|S|Language classes|BCV|Provides instructor-led language classes and self-paced training.
+busuu|P|Language learning app|C|Provides online language courses with a community of native speakers.
+rosetta-stone|P|Language learning software|BCS|Provides language learning software using an immersive method.
+memrise|P|Language learning app|C|Provides a language learning app.
+preply|P|Online language tutoring marketplace|CM|Platform for private online lessons with language tutors.
+wall-street-english|S|English language teaching|CV|Teaches English in centres around the world.
+udacity|P|Online technology courses|BC|Provides online courses in programming, data science and artificial intelligence.
+pluralsight|P|Technology skills platform|BS|Provides online technology learning for teams.
+codecademy|P|Online coding courses|C|Teaches coding and technical skills online.
+datacamp|P|Data science courses|BC|Teaches data science and AI online through videos and coding challenges.
+unacademy|P|Online exam preparation|C|Indian platform for exam preparation courses.
+kajabi|P|Course and creator platform|BS|Platform for experts to build and sell courses and digital products.
+brilliant|P|Interactive math and coding lessons|C|Provides interactive lessons in maths and coding.
+simplilearn|P|Online certification courses|BC|Offers online courses in AI, data science, cloud and business with certifications.
+general-assembly|S|Technology training|BCV|Provides technology courses in coding, data, AI and user experience.
+aptech|S|Vocational training|CV|Indian provider of vocational education and training.
+universal-technical-institute|S|Trade and technical training|CV|Provides hands-on training for skilled trades.
+emeritus|P|Professional education programs|BC|Provides online professional programs with universities.
+labcorp|S|Laboratory diagnostics|BV|Provides laboratory diagnostics and drug development services.
+quest-diagnostics|S|Diagnostic testing|BCV|American provider of medical diagnostic testing.
+dr-lal-pathlabs|S|Pathology and blood tests|CV|Indian diagnostic laboratory offering blood tests and pathology.
+eurofins-scientific|S|Laboratory testing|BV|Provides analytical testing services for health, safety and the environment.
+synlab|S|Medical laboratory diagnostics|BV|Provides medical laboratory diagnostics.
+illumina|P|DNA sequencing systems|BF|Provides sequencing and array technologies for genomics.
+qiagen|P|Molecular testing products|BF|Provides sample and assay solutions for molecular testing.
+biomerieux|P|In vitro diagnostics|BF|Provides diagnostic solutions that identify sources of disease and contamination.
+guardant-health|S|Cancer blood tests|BV|Precision medicine company focused on cancer care.
+kry|P|Online doctor consultations|C|Swedish provider of online consultations with nurses, doctors and psychologists.
+omada-health|P|Chronic care programs|BS|Virtual care provider for chronic disease management.
+hinge-health|P|Virtual physical therapy|BC|Provides virtual physical therapy for joint and muscle conditions.
+ada-health|P|Symptom assessment|BC|Provides a symptom assessment app and enterprise health solutions.
+healthifyme|P|Nutrition and fitness app|C|Provides personalised meal plans and workout plans with coaches.
+webmd|P|Health information website|C|Provides health and medical news and information.
+iqvia|S|Clinical research and health data|BV|Provides data, technology and research services to life sciences organisations.
+flatiron-health|P|Oncology data and software|BS|Uses real-world data and AI to support cancer research and care.
+epic-systems|P|Electronic health records|BP|Develops health software; founded in 1979.
+athenahealth|P|Ambulatory healthcare software|BS|Provides healthcare software and services for ambulatory care.
+cardinal-health|P|Medical supplies and distribution|BP|Provides healthcare solutions, logistics and supplies.
+elevance-health|P|Health insurance|BC|American health company, formerly Anthem.
+r1-rcm|S|Healthcare revenue management|BV|Manages revenue cycles for healthcare providers.
+fortis-healthcare|S|Hospitals|CV|Indian hospital operator.
+max-healthcare|S|Hospitals|CV|Operates multispeciality hospitals in India.
+manipal-hospitals|S|Hospitals|CV|Multispeciality hospital operator in India.
+tenet-healthcare|S|Hospitals and surgery centres|CV|Diversified American healthcare services company.
+kaiser-permanente|S|Integrated care and coverage|CV|Provides health care and health coverage.
+mayo-clinic|S|Hospital care and medical research|CV|Medical practice and research group with campuses in Arizona, Florida and Minnesota.
+cleveland-clinic|S|Hospital care|CV|Non-profit academic medical centre.
+ramsay-health-care|S|Hospitals and clinics|CV|Operates hospitals and clinics.
+fresenius|S|Hospitals and clinical nutrition|BV|German healthcare group that includes Fresenius Kabi and Fresenius Helios.
+siemens-healthineers|P|Medical imaging and diagnostics|BF|Develops medical technology for healthcare.
+ge-healthcare|P|Medical imaging and digital tools|BF|Provides medical technology, data analytics and decision support.
+abbott|P|Healthcare products|BCF|Global healthcare company that researches and manufactures health products.
+dexcom|P|Continuous glucose monitors|CF|Makes continuous glucose monitoring systems for diabetes.
+boston-scientific|P|Medical devices|BF|Develops medical devices that improve patient health.
+align-technology|P|Clear aligners|BF|Makes clear aligner treatment for teeth.
+fisher-and-paykel-healthcare|P|Respiratory care products|BF|Designs and makes products for respiratory care and related uses.
+elekta|P|Radiotherapy systems|BF|Provides radiotherapy systems for cancer and brain disorders.
+getinge|P|Hospital and life science equipment|BF|Medtech company serving healthcare and life science customers.
+headspace|P|Meditation and sleep app|BC|Provides a mental health app for meditation and sleep.
+calm|P|Sleep and meditation app|C|Provides an app for sleep, meditation and relaxation.
+betterhelp|P|Online therapy|C|Matches people with licensed therapists online.
+talkspace|P|Online therapy|BC|Matches people with licensed therapists for online therapy.
+lyra-health|S|Workforce mental health care|BV|Provides mental health care for employees.
+wysa|P|Mental health support app|BC|Provides anonymous mental health support through an app.
+priory|S|Mental health and addiction care|CV|Provides private mental health and addiction care in the UK.
+gsk|P|Medicines and vaccines|BF|British multinational pharmaceutical and biotechnology company.
+sanofi|P|Medicines|BF|Biopharmaceutical company driven by research and development.
+bayer|P|Pharmaceuticals and crop science|BF|German multinational working in health and agriculture.
+novo-nordisk|P|Medicines for chronic disease|BF|Pharmaceutical company with more than a century of scientific work.
+merck|P|Medicines and vaccines|BF|American pharmaceutical company.
+lupin|P|Medicines|BF|Global pharmaceutical company from India.
+serum-institute-of-india|P|Vaccines|BF|Indian manufacturer of vaccines and immuno-biologicals.
+takeda|P|Medicines|BF|Research-driven biopharmaceutical company.
+cvs-health|S|Pharmacy and health services|CV|American health company with pharmacy services and health plans.
+netmeds|P|Online pharmacy|CR|Indian online pharmacy.
+goodrx|P|Prescription price comparison|CL|Compares prescription drug prices and provides coupons.
+allbirds|P|Shoes and clothing|CR|Sells shoes and clothing made with natural materials.
+gymshark|P|Fitness clothing|CR|Sells clothing for gym and running.
+glossier|P|Beauty products|CR|Skincare and beauty brand.
+casper|P|Mattresses|CR|Sells mattresses and sleep products online.
+shopify|P|Commerce platform|BS|Provides commerce software for building and growing a business.
+prestashop|P|E-commerce software|BP|Provides software for creating and managing online stores.
+shopware|P|E-commerce platform|BS|Provides an e-commerce platform for building online stores.
+vtex|P|Commerce platform|BS|Provides a unified commerce suite for enterprises.
+printful|S|Print on demand|BV|Provides print-on-demand and dropshipping services for online sellers.
+tesco|P|Groceries and general merchandise|CR|Operates supermarkets and grocery retail.
+ahold-delhaize|P|Supermarkets and e-commerce|CR|Dutch retail group operating supermarkets and e-commerce.
+woolworths-group|P|Supermarkets|CR|Australian retail group.
+coles-group|P|Supermarkets|CR|Australian retailer.
+kroger|P|Groceries|CR|American food retailer.
+dmart|P|Hypermarkets|CR|Indian hypermarket chain.
+target|P|General merchandise|CR|Sells groceries, essentials, clothing and electronics online and in stores.
+majid-al-futtaim|S|Malls, retail and leisure|CR|Operates malls, hotels and lifestyle brands.
+reliance-retail|P|Retail stores|CR|Indian retailer.
+wesfarmers|P|Retail and industrial businesses|CR|Australian group with businesses in home improvement, merchandise, office and technology products.
+myer|P|Department stores|CR|Australian department store chain.
+el-corte-ingles|P|Department stores|CR|Department store selling fashion, electronics, books, sports and more.
+john-lewis|P|Department stores|CR|British retailer of homeware, fashion and electronics.
+best-buy|P|Consumer electronics|CR|Retailer of consumer electronics with sites in several countries.
+costco|P|Membership warehouses|CR|Sells merchandise at warehouse prices.
+landmark-group|P|Retail and hospitality|CR|Omnichannel retailer with brands in the Middle East.
+alibaba-group|P|Online commerce platforms|BCM|Operates platforms that help businesses market, sell and operate.
+flipkart|P|Online marketplace|CM|Indian online store for mobiles, fashion, electronics and home products.
+lazada|P|Online marketplace|CM|E-commerce platform in Southeast Asia.
+noon|P|Online marketplace|CM|Online shopping site in the UAE for electronics, fashion, beauty and groceries.
+indiamart|P|Business marketplace|BM|Indian online marketplace for manufacturers, suppliers and exporters.
+faire|P|Wholesale marketplace|BM|American online wholesale marketplace connecting brands and retailers.
+jumia|P|Online marketplace|CM|African e-commerce company.
+tokopedia|P|Online marketplace|CM|Indonesian online marketplace.
+olx|P|Classifieds marketplaces|CM|Operates online classified marketplaces.
+trendyol|P|Online marketplace|CM|Turkish online shopping platform.
+snapdeal|P|Online marketplace|CM|Indian online shopping site for fashion, home and lifestyle products.
+gumtree|P|Classified ads|CM|UK marketplace for local classified ads.
+myntra|P|Online fashion store|CR|Indian online store for fashion and lifestyle.
+wayfair|P|Furniture and home goods|CR|Online store for furniture, decor and home goods.
+lenskart|P|Eyewear|CR|Sells eyeglasses, sunglasses and contact lenses.
+about-you|P|Online fashion store|CR|German online fashion retailer.
+mytheresa|P|Luxury fashion|CR|Online luxury fashion retailer.
+vinted|P|Second-hand marketplace|CM|Online marketplace for second-hand clothes and accessories.
+the-realreal|P|Luxury resale|CM|Marketplace for authenticated designer goods.
+cashify|P|Used electronics|CR|Buys and sells used mobile phones and gadgets in India.
+poshmark|P|Social resale marketplace|CM|Social marketplace for fashion, home decor and beauty.
+inditex|P|Fashion retail|CR|Spanish fashion retail group.
+sephora|P|Beauty retail|CR|Retailer of makeup, skincare, hair and fragrance products.
+titan-company|P|Watches, jewellery and eyewear|CR|Indian lifestyle company.
+decathlon|P|Sports equipment|CR|Retailer of outdoor and sports gear.
+kingfisher|P|Home improvement stores|CR|International home improvement company with over 1,900 stores.
+home-depot|P|Home improvement stores|CR|American retailer of home improvement products.
+ulta-beauty|P|Beauty retail|CR|Retailer of makeup, skincare, fragrance and hair care.
+jb-hi-fi|P|Home entertainment retail|CR|Australian home entertainment retailer.
+americold|S|Cold storage and logistics|BV|Provides cold storage, logistics and processing services.
+fedex|S|Package delivery|BCV|American transportation and delivery company.
+royal-mail|S|Postal and parcel delivery|BCV|Provides letter and parcel delivery in the UK and abroad.
+australia-post|S|Postal and parcel delivery|BCV|Australia's national postal service.
+blue-dart|S|Express logistics|BCV|Indian express logistics company.
+dtdc|S|Courier and logistics|BCV|Indian courier delivery and logistics company.
+singapore-post|S|Postal and parcel delivery|BCV|Singapore postal service for mail and parcels.
+postnl|S|Mail and parcel delivery|BCV|Delivers mail and parcels for businesses and consumers.
+livingston-international|S|Customs brokerage|BV|North American customs broker and trade management provider.
+e2open|P|Supply chain software|BS|Provides connected supply chain software.
+xpo|S|Less-than-truckload freight|BV|Provides less-than-truckload freight transportation.
+j-b-hunt|S|Trucking and intermodal freight|BV|Provides freight shipping and logistics.
+ryder|S|Fleet leasing and logistics|BV|Provides fleet management, truck leasing and supply chain services.
+old-dominion-freight-line|S|Less-than-truckload freight|BV|Provides less-than-truckload freight shipping.
+schneider-national|S|Trucking and logistics|BV|Provides transportation and logistics services.
+samsara|P|Connected operations platform|BS|Provides a platform that improves the safety and efficiency of operations.
+geotab|P|Fleet tracking|BS|Provides GPS fleet tracking and management.
+linfox|S|Transport and warehousing|BV|Provides transport, freight, warehousing and distribution.
+dsv|S|Freight forwarding|BV|Danish transport and logistics company for road, air, sea and rail.
+expeditors|S|Freight forwarding|BV|Global logistics company based in Bellevue, Washington.
+flexport|P|Freight forwarding platform|BV|Provides freight forwarding by ocean, air and truck with a digital platform.
+geodis|S|Transport and logistics|BV|Worldwide transport and logistics company.
+hellmann-worldwide-logistics|S|Freight forwarding|BV|International logistics provider.
+dachser|S|Transport and warehousing|BV|Logistics company combining transport, warehousing and digital solutions.
+rhenus|S|Logistics services|BV|Logistics provider for transport, warehousing and port logistics.
+freightos|P|Freight marketplace|BM|Online marketplace for international freight.
+allcargo-logistics|S|Logistics services|BV|Logistics company.
+delhivery|S|Parcel delivery and logistics|BV|Indian logistics provider for parcels, freight and warehousing.
+ninja-van|S|Parcel delivery|BV|Logistics provider covering six countries in Southeast Asia.
+glovo|P|On-demand delivery|CL|Spanish on-demand delivery platform.
+gojek|P|Ride-hailing and delivery app|CL|Indonesian app for rides, food delivery, courier and payments.
+lalamove|P|On-demand courier platform|BL|Platform for same-day courier and bulky deliveries.
+postmates|P|Food and goods delivery|CL|Delivery platform for restaurants, grocers and retailers.
+starship-technologies|S|Robot delivery|BV|Operates autonomous delivery robots for last-mile logistics.
+wing|S|Drone delivery|BV|Provides drone delivery services.
+onfleet|P|Delivery management software|BS|Provides last-mile delivery software for dispatch and routing.
+maersk|S|Container shipping and logistics|BV|Integrated logistics company for shipments and cargo.
+msc|S|Container shipping|BV|Global container shipping company.
+ocean-network-express|S|Container shipping|BV|Provides global container shipping.
+zim|S|Container shipping|BV|Carrier in the container shipping industry.
+wallenius-wilhelmsen|S|Vehicle shipping|BV|Ships cars, trucks and rolling equipment worldwide.
+pacific-international-lines|S|Container shipping|BV|Container shipping line incorporated in 1967.
+dfds|S|Ferries and freight|BCV|Danish company operating ferries in Europe.
+stena-line|S|Ferry services|BCV|Swedish ferry operator.
+shipping-corporation-of-india|S|Shipping services|BV|Indian shipping company.
+li-and-fung|S|Supply chain management|BV|Supply chain company based in Hong Kong.
+blue-yonder|P|Supply chain software|BS|Provides a platform for planning, execution, commerce and returns.
+kinaxis|P|Supply chain planning software|BS|Provides supply chain management software.
+descartes|P|Logistics software|BS|Canadian provider of logistics and supply chain technology.
+brambles|S|Pallet and container pooling|BV|Provides reusable pallets, crates and containers.
+transport-corporation-of-india|S|Multimodal logistics|BV|Moves cargo in India by road, rail and sea.
+shipbob|S|E-commerce fulfilment|BV|Provides fulfilment, shipping and inventory services for e-commerce.
+lineage|S|Cold storage warehousing|BV|Provides temperature-controlled logistics.
+goodman-group|S|Logistics property|BV|Provides logistics properties and digital infrastructure.
+stord|S|Fulfilment and warehousing|BV|Provides fulfilment, warehousing, transportation and software.
+radial|S|E-commerce fulfilment|BV|Provides e-commerce fulfilment for brands.
+locus-robotics|P|Warehouse robots|BP|Provides warehouse automation with AI-driven robots.
+dematic|P|Warehouse automation|BP|Provides supply chain automation, material handling and warehouse software.
+manhattan-associates|P|Supply chain and retail software|BS|Provides cloud-based supply chain and retail software.
+holcim|P|Cement and building solutions|BF|Building materials company focused on sustainable construction.
+crh|P|Building materials|BF|Building materials provider operating in 28 countries.
+heidelberg-materials|P|Cement and aggregates|BF|Global building materials company.
+ultratech-cement|P|Cement|BF|Indian cement company.
+asian-paints|P|Paints and waterproofing|CF|Indian provider of paints and waterproofing.
+james-hardie|P|Fibre cement|BF|Makes fibre cement products for homes.
+kingspan|P|Insulation and building products|BF|Irish building products company.
+savills|S|Property advisory|BV|Property adviser with about 700 offices.
+knight-frank|S|Property consultancy|BV|Independent real estate consultancy.
+simon-property-group|S|Shopping centres|BV|Operates malls, outlets and shopping destinations.
+dexus|S|Real estate investment and funds|BV|Australian property investment and development company.
+scentre-group|S|Shopping centres|BV|Operates shopping centre destinations.
+vornado-realty-trust|S|Commercial property investment|BV|Integrated real estate investment trust.
+gecina|S|Office and residential property|BV|French company that develops and manages offices and homes in the Paris area.
+klepierre|S|Shopping centres|BV|European shopping centre company.
+vinci|S|Concessions and construction|BV|French concessions, energy and construction group.
+bouygues|S|Construction, energy and telecoms|BV|French diversified group.
+hochtief|S|Construction and infrastructure|BV|Engineering-led infrastructure group for construction, services and concessions.
+balfour-beatty|S|Construction and infrastructure|BV|International construction and infrastructure company.
+turner-construction|S|Construction services|BV|North American construction services company.
+bechtel|S|Engineering and construction|BV|Engineering, construction, procurement and project management company.
+shapoorji-pallonji|S|Construction and real estate|BV|Indian conglomerate working in infrastructure and real estate.
+ferrovial|S|Infrastructure development|BV|Infrastructure company for highways, airports and energy.
+acciona|S|Infrastructure and renewable energy|BV|Provides sustainable infrastructure, energy and water solutions.
+fluor|S|Engineering and construction|BV|Engineering, procurement and construction company.
+irb-infrastructure|S|Road construction|BV|Indian infrastructure developer.
+emaar-properties|P|Residential and commercial property|BC|Real estate developer in Dubai.
+nakheel|P|Master communities|BC|Dubai real estate developer.
+godrej-properties|P|Residential property|C|Indian real estate developer.
+prestige-group|P|Residential and commercial property|BC|Indian real estate developer.
+lendlease|S|Development and investment|BV|Global real estate group based in Sydney and founded in 1958.
+mirvac|S|Property development and management|BV|Australian property group for homes, retail, office and industrial space.
+capitaland|S|Real estate investment management|BV|Diversified real estate group based in Singapore.
+city-developments-limited|S|Property development|BV|Singapore-based global real estate company.
+firstservice-residential|S|Residential property management|BV|Property management company in North America.
+buildium|P|Property management software|BS|Provides software for property managers.
+realpage|P|Property management software|BS|Provides property management software and analytics.
+iss|S|Facility services|BV|Provides workplace and facility services.
+rentokil-initial|S|Pest control and hygiene services|BV|British business services company.
+rightmove|P|Property portal|L|UK property portal for sales and rentals.
+rea-group|P|Property portals|L|Digital advertising company that operates property websites in Australia and Asia.
+property-finder|P|Property portal|L|UAE property portal for sales and rentals.
+housing-com|P|Property portal|L|Indian portal for buying, selling and renting property.
+magicbricks|P|Property portal|L|Indian property site for buying, selling and renting.
+nobroker|P|Brokerage-free property platform|CL|Indian platform for renting, buying and selling homes without brokers.
+procore|P|Construction management software|BS|Provides construction project management software.
+compass|S|Real estate brokerage|CV|Helps people buy, sell and rent homes through its agents.
+engel-and-volkers|S|Luxury real estate brokerage|CV|Real estate brokerage with agents worldwide.
+coldwell-banker|S|Real estate brokerage|CV|Real estate brokerage brand for buying and selling homes.
+foxtons|S|Estate agency|CV|London estate agent for sales and lettings.
+lj-hooker|S|Real estate agency|CV|Australian real estate agency for sales, rentals and property management.
+strutt-and-parker|S|Estate agency|BCV|Estate agents and property consultants operating since 1885.
+allsopp-and-allsopp|S|Real estate agency|CV|Real estate agency in Dubai.
+grainger|S|Rental homes|CV|British residential landlord.
+greystar|S|Rental apartments|CV|Manages rental apartments.
+invitation-homes|S|Single-family home rentals|CV|American home leasing company.
+unite-group|S|Student accommodation|CV|Owner, manager and developer of student accommodation in the UK.
+stanza-living|S|Managed accommodation|CV|Indian provider of accommodation for students and working professionals.
+penguin-random-house|P|Books|CP|Book publisher that connects readers and authors.
+harpercollins|P|Books|CP|Book publisher working since 1817.
+hachette-livre|P|Books and collections|CP|French publisher of books, games and collections.
+wattpad|P|Online story platform|CL|Community of readers and writers around original stories.
+elsevier|P|Scientific information|BP|Provides scientific and health information and decision support.
+wiley|P|Research and learning content|BP|Publisher of research and learning content.
+patreon|P|Creator membership platform|L|Platform where creators build communities and earn from memberships.
+reddit|P|Online communities|CL|American company that operates the Reddit community platform.
+snap|P|Camera and messaging products|CL|American technology company focused on the camera and communication.
+twitch|P|Live streaming|CL|Live streaming service for gaming, entertainment, sports and music.
+vimeo|P|Video hosting|BCS|Platform for hosting, creating, editing and streaming video.
+dailymotion|P|Video sharing|L|Video streaming and sharing site.
+paramount|P|Film and television|C|American producer of film and television entertainment.
+a24|P|Films and television|C|American independent entertainment company.
+yash-raj-films|P|Films|C|Indian film production and distribution company.
+dharma-productions|P|Films|C|Film production company in India.
+banijay|S|Television production|BV|Content production group for television and multimedia.
+fremantle|S|Television production|BV|Creates, produces and distributes entertainment, drama, film and documentaries.
+aardman|S|Animation|BV|British animation studio behind Wallace & Gromit and Shaun the Sheep.
+eventbrite|P|Event ticketing|BCL|Platform for finding events and selling tickets.
+pvr-inox|S|Cinemas|CV|Indian multiplex cinema chain.
+cirque-du-soleil|S|Live shows|CV|Produces live shows in Las Vegas and on tour.
+merlin-entertainments|S|Visitor attractions|CV|British operator of leisure attractions.
+aeg|S|Sports and live entertainment|BCV|Sports and live entertainment company.
+informa|S|Events and research services|BV|Runs events, digital products and academic research services.
+universal-music-group|P|Recorded music and publishing|BC|Global music company.
+warner-music-group|P|Recorded music and publishing|BC|Global company in recorded music, publishing and artist services.
+bmg|S|Music publishing and recording|BV|Global music publishing and record company.
+believe|S|Digital music distribution|BV|Artist development company working with music makers and rights holders.
+t-series|P|Music and films|C|Indian music and film production company.
+saregama|P|Music and entertainment|C|Indian entertainment company with a large music catalogue.
+beggars-group|P|Recorded music|C|British record company.
+the-guardian|P|News|C|British daily newspaper and news website.
+the-economist-group|P|Business news and analysis|BC|Publishes analysis on international business and world affairs.
+news-corp|P|News and information|BC|American media company.
+axel-springer|P|News media|BC|German media company.
+schibsted|P|News media|C|Norwegian media house with Nordic news brands, founded in 1839.
+bertelsmann|P|Media, services and education|BC|German multinational in media, services and education.
+dream11|P|Fantasy sports|C|Indian fantasy sports platform.
+onefootball|P|Football news app|C|Provides football news, scores and statistics.
+wwe|S|Sports entertainment|CV|Produces sports entertainment shows and live events.
+fanatics|P|Licensed sports merchandise|CR|American retailer of sports fan merchandise.
+strava|P|Activity tracking app|C|App for tracking running, cycling and hiking.
+roku|P|Streaming players and platform|CP|Makes streaming media players for TV.
+soundcloud|P|Music streaming|CL|Music streaming service and artist community.
+jiosaavn|P|Music streaming|C|Indian music streaming service.
+mubi|P|Film streaming|C|Streams films from directors around the world.
+crunchyroll|P|Anime streaming|C|American video streaming service.
+stan|P|Video streaming|C|Australian streaming service for shows, movies and kids' entertainment.
+nintendo|P|Video games and consoles|CP|Video game company.
+electronic-arts|P|Video games|CP|Publisher of games for console, PC and mobile.
+ubisoft|P|Video games|CP|Creator of Assassin's Creed, Just Dance and other games.
+take-two-interactive|P|Video games|CP|Game publisher with several labels.
+roblox|P|Online gaming platform|CL|Platform where people create and share immersive experiences.
+cd-projekt|P|Video games|CP|Polish video game group.
+king|P|Mobile games|C|Publisher of mobile and online games.

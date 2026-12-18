@@ -1,0 +1,196 @@
+id,company_id,name,description,offering_type
+530b7c75-de57-5f89-9493-046c29572575,b2d4853c-fdb8-58fc-a3ab-dc03af00edd0,Startup accelerator program,Three-month founder program with partner advice and a startup-focused community.,service
+3a654168-949f-5fc5-815c-2373b1a91323,b2d4853c-fdb8-58fc-a3ab-dc03af00edd0,Startup School,Program listed in the official site navigation.,service
+a7e5d23b-111f-580b-a0af-cf4fe6b9eafc,b2d4853c-fdb8-58fc-a3ab-dc03af00edd0,Hacker News,Community site listed in the official site navigation.,service
+c11dc059-d3b8-56ba-8cdd-36398970f02e,40664259-6365-51c4-8a15-2a39419107d7,Founder and venture-building program,Partners with founders to launch and scale startups; the page lists offices in 27 cities.,service
+ab50b6c3-31f9-522a-b85a-1c51e93cfcbb,40664259-6365-51c4-8a15-2a39419107d7,Antler Elevate,Programme listed in the official site navigation.,service
+30e6ccb4-c48e-5a88-8a3a-48c7fccc5668,948d3ef8-f10b-59ff-9ea5-099ceb296dea,Entrepreneurship support,The official ethos page describes its entrepreneurship mission and global approach.,service
+0d9627fe-16b2-5672-bdfd-41e6a1a926fb,3f38bb6c-fa15-51fe-8146-1b04ea97ff24,Startup incubation and acceleration,Programs and network intended to activate entrepreneurship and build ventures.,service
+0d1efe17-d2d8-5384-a71b-18a11bb8470b,d69e42a0-b5b2-5d84-91d7-25e76d1a43d8,Startup-corporate innovation programs,Selects startups aligned with partner needs and provides innovation and networking programs.,service
+8834658b-6485-5bdd-b296-589691b49dd9,ce91d589-2d33-5bc2-8ecc-0f813f9e2e14,Technology and business services,"The official company page describes client value, change, and business services; detailed service fields need further source verification.",service
+9d739cdf-3e56-5c7e-8a14-f9d97159e1e9,ce91d589-2d33-5bc2-8ecc-0f813f9e2e14,Cloud,Service area listed under Services in the official site navigation.,service
+c9c0472a-e4f9-5c5e-a958-6d952e64ef34,ce91d589-2d33-5bc2-8ecc-0f813f9e2e14,Cybersecurity,Service area listed under Services in the official site navigation.,service
+50d7dac4-7e26-5fd8-a745-4f641e169dd5,ce91d589-2d33-5bc2-8ecc-0f813f9e2e14,Managed Services,Service area listed under Services in the official site navigation.,service
+abcfc9c0-2cce-5507-baa1-515d3158190d,2ddb671c-a3d2-5890-945d-a732159f5c82,Software and technology consulting,Technology consulting and software/data engineering capabilities.,service
+6de9ee1a-6f9c-5cec-ba7f-53df3b29ffcf,db36d0f7-a0c8-52ee-a17f-f2a78afaa1de,Enterprise AI and technology services,AI solution building and client technology services.,service
+56bbe780-98ce-5c5a-ab54-cfdfff20f00a,5f4526c2-74e5-538a-8524-49e44325a7c2,Digital engineering and consulting,"Software engineering, innovation consulting, and design capabilities for clients.",service
+47f98780-fa3b-5e75-8dc6-fc1abad56a4c,327ead3a-f92d-516b-b3ca-6ff7ee1082bc,Technology and digital transformation services,End-to-end technology capabilities and client transformation services.,service
+4ce0209e-c757-5db2-8d48-de86f876a8f3,327ead3a-f92d-516b-b3ca-6ff7ee1082bc,AI Services,Listed under Services in the official site navigation.,service
+5caa5507-3234-52e9-bb81-30c9b6e217cf,327ead3a-f92d-516b-b3ca-6ff7ee1082bc,Application Services,Listed under Services in the official site navigation.,service
+bb10ba15-d728-5111-8411-4e87608d83cf,327ead3a-f92d-516b-b3ca-6ff7ee1082bc,Business Process Services,Listed under Services in the official site navigation.,service
+3ed5f368-c97d-5624-97d0-17d6d6719472,8cf7d6b4-5606-575c-83a0-58ffeece2450,Freshservice and service software,The official page highlights IT service management and customer service products.,product
+3338f507-e692-5de4-9f1e-2ba2195ee937,caa21727-3ec3-5abc-bbd6-fef1ae07f028,Salesforce CRM platform,CRM and connected enterprise platform products.,product
+739e023d-e324-5cab-81f4-6cae13a52cc5,caa21727-3ec3-5abc-bbd6-fef1ae07f028,Agentforce,"AI agent product listed in the official site navigation (Explore Agentforce, Agentforce Builder, Agentforce Voice).",product
+e7eb2d38-b5ca-5514-942f-00e34d9e6801,fc60aa80-56cd-59aa-8df3-ddf4bc5e0c1b,Inbound marketing and customer platform,Software helping companies use inbound marketing and grow their businesses.,product
+ce1b5d9f-d1d9-5cbd-bb6f-39d320216f73,fc60aa80-56cd-59aa-8df3-ddf4bc5e0c1b,Free HubSpot CRM,Free CRM product listed in the official site navigation.,product
+62d1535c-db81-5686-9a9d-c867ccb6baf6,c3f23424-1ce1-52a8-bf52-e04ba224af0c,Team collaboration and work software,Software products for team collaboration and work.,product
+c0200ccc-5c41-56b4-9ec1-076017771a20,c3f23424-1ce1-52a8-bf52-e04ba224af0c,Jira,Listed as 'Jira – Flexible project management' in the official product navigation.,product
+7d562b8f-9737-5d5a-952c-0e4ddd26ce42,c3f23424-1ce1-52a8-bf52-e04ba224af0c,Confluence,"Listed as 'Confluence – Knowledge, all in one place' in the official product navigation.",product
+26845774-c70f-5007-9cfc-49f14b41bf0f,c3f23424-1ce1-52a8-bf52-e04ba224af0c,Trello,Listed as 'Trello – Capture and organize your tasks' in the official product navigation.,product
+54d7b103-214f-57e7-9f13-4acaa8938d9f,c3f23424-1ce1-52a8-bf52-e04ba224af0c,Loom,"Listed as 'Loom – Quick, async video updates' in the official product navigation.",product
+155a1e61-d073-5196-9fac-86a339b3d7be,df1c9e74-bba1-5c1f-8b68-60f48cef72b4,Cloud accounting and small-business platform,"Accounting, payroll, and payments tools for small businesses and their advisors.",product
+18c3e6ac-eea3-58d1-817e-15b15747cca9,df1c9e74-bba1-5c1f-8b68-60f48cef72b4,Payroll,Product feature listed in the official site navigation.,product
+4ace3076-eda4-56ec-a5ca-cf4d494ab45c,df1c9e74-bba1-5c1f-8b68-60f48cef72b4,"JAX, your AI finance partner",AI product listed in the official site navigation.,product
+a53fa1b0-bb9a-5a84-926b-23ee91e54481,158a3657-ab45-5e45-a053-b2235559ca43,Marketing and communications services,"Media, creative, production, marketing transformation, and strategic services.",service
+1b4213de-c2a5-5afa-b213-84a03156abdf,7e56b8a9-140d-50a0-ab9f-06aceb2de2ce,Advertising and brand services,"Advertising, PR and influence, relationship design, consulting, and health capabilities.",service
+ea478dd6-f159-598e-a3bc-99a36b4c54c4,7e56b8a9-140d-50a0-ab9f-06aceb2de2ce,PR & Influence,Capability listed on the official About page.,service
+f6a6867a-2683-5b40-8d38-a2ba78ca7056,7e56b8a9-140d-50a0-ab9f-06aceb2de2ce,Relationship Design,Capability listed on the official About page.,service
+f7727e8f-e5db-5830-982e-4f82c2ae8b59,7e56b8a9-140d-50a0-ab9f-06aceb2de2ce,Consulting,Capability listed on the official About page.,service
+bc579ddc-323a-5e15-ad16-e4f122a031e4,356a2199-2a4e-5766-8497-140f4e49b1de,Marketing and growth services,The accessed corporate homepage describes client growth partnership; detailed service scope requires a further source.,service
+098046df-9284-533e-ad54-d0706ce6280c,9a6797bf-9ce9-5c7c-a722-364f83bdac1d,"Creative, media, and brand services","Official site lists creative, media, brand consultancy and design, and business consultancy and transformation.",service
+39aefafb-d7fd-503d-90be-4d92fe6d7721,9a6797bf-9ce9-5c7c-a722-364f83bdac1d,Media,Service listed under 'Our services' in the official site navigation.,service
+3d554bb1-a082-5339-b709-6ae56db777dd,9a6797bf-9ce9-5c7c-a722-364f83bdac1d,Brand Consultancy & Design,Service listed under 'Our services' in the official site navigation.,service
+229de975-ffe4-568a-b66e-fc2e6bfa689c,9a6797bf-9ce9-5c7c-a722-364f83bdac1d,Health & Wellness,Service listed under 'Our services' in the official site navigation.,service
+dd701b38-cd31-5090-89b7-617b7da31afa,77745b6c-76b9-5e22-895d-cb6fa02f84c9,"Marketing, advertising, and sales services","Official site lists advertising, branding, commerce, media, production, and public relations.",service
+ecc01f11-d070-5dfa-a0c1-5d41086b51a3,06b71c2e-07ab-5210-8d47-5416223d59c6,Collaborative design and creative canvas,Online tools for collaborative design and product creation.,product
+ad3041e7-bbd5-5a3c-af1a-8559f4ee00c6,06b71c2e-07ab-5210-8d47-5416223d59c6,Dev Mode,Listed as 'Dev Mode – Translate designs into code' in the official navigation.,product
+a9125609-3041-556a-96a6-08b387147e5b,06b71c2e-07ab-5210-8d47-5416223d59c6,FigJam,Listed as 'FigJam – Collaborate with a digital whiteboard' in the official navigation.,product
+e9a93a8a-ff04-5cc1-ba88-c1108264044e,06b71c2e-07ab-5210-8d47-5416223d59c6,Figma Slides,Listed as 'Figma Slides – Co-create presentations' in the official navigation.,product
+acc8204d-8106-50e9-b6fd-8c4a02caac53,0b4e63ca-b243-5d3b-9c70-5d62d8a6c09a,Human-centered design and innovation,"Design and innovation services for products, services, and organizations.",service
+99be1515-2034-55cc-9915-e76026083730,0b4e63ca-b243-5d3b-9c70-5d62d8a6c09a,IDEO U,Learning offering listed in the official site navigation.,service
+81fe044b-6423-5ed5-807e-ac761763775a,da7d82af-6953-5e02-9ed3-469276bedf1f,Online design platform,A digital design and visual communication platform.,product
+b22bb45f-2ac6-58cc-bdab-cc1aa3c7ab74,da7d82af-6953-5e02-9ed3-469276bedf1f,Video editor,Product listed in the official site navigation.,product
+a5873a97-b866-52ef-a985-d48602ea5faa,da7d82af-6953-5e02-9ed3-469276bedf1f,Whiteboards,Product listed in the official site navigation.,product
+5d8bcb06-ecd3-5ae3-97d5-8428d29c3a78,da7d82af-6953-5e02-9ed3-469276bedf1f,Print products,'All print products' listed in the official site navigation.,product
+a854df9c-dfe6-55cb-a84d-58d87f5392c5,6a951265-35a4-5302-ac0e-779141aa4a77,Multidisciplinary design services,"Graphic identity, strategy, products, packaging, digital experiences, advertising, and communications.",service
+dd255e47-c7c5-58e2-b252-62efdb724bb2,601a9e6c-2dd7-58dc-890a-71d8a2e8cf36,"Brand, product, and experience design","Combines design and technology to build brands, products, and experiences.",service
+2c2d4d26-b17a-55ec-a342-87d52055800f,6bb31ea8-681e-5381-b17e-78c86644b75f,Global workforce management,Tools and services for managing globally distributed teams.,product
+4193a987-fa98-500e-b6e5-753f2520fe49,adea86d1-cfa9-5541-b36e-fa395fd17a9e,Online employment marketplace,Job marketplace services connecting job seekers and organizations.,product
+4177355e-8561-5963-8bf4-05683034601a,505f1411-0ed1-5205-adea-8e7dd2c3329a,Recruitment and HR services,Workforce and talent services for employers and workers.,service
+f987027c-6dab-5785-a7b4-2b8a0d99ae6d,3f99700a-00f6-5f07-8e93-0b7201c86c0c,Workforce solutions,"Contingent and permanent recruitment, workforce management, outsourcing, and talent development.",service
+63b314cf-4ddf-5c07-b357-0c02da712392,90f30bba-7e89-561c-8d7c-549e641e2036,Staffing and executive search,Contract and full-time staffing and retained executive search services.,service
+6978e869-07aa-5c61-af7f-04d3750e74bb,90f30bba-7e89-561c-8d7c-549e641e2036,Contract talent,Hiring service listed in the official site navigation.,service
+c78efd50-8e50-5100-8d95-55132bb35875,90f30bba-7e89-561c-8d7c-549e641e2036,Full-Time talent,Hiring service listed in the official site navigation.,service
+698a94b2-5c6d-57ce-9a60-86a8d51725ee,90f30bba-7e89-561c-8d7c-549e641e2036,Consulting solutions,'Explore consulting solutions' listed in the official site navigation.,service
+bdfd494b-1438-53a2-a537-70390734ef00,5c794884-c34e-523b-ae38-0892ab5ac696,Programmable financial infrastructure,Payments APIs and financial infrastructure for businesses.,product
+ce1ffc8f-b4e0-52d4-b335-b1a65ae1edc8,3527ef47-7e85-5efa-830f-6a8855979250,International transfers and multi-currency account,Money movement and money-management services across borders.,product
+b26b60ad-a50e-590f-aab5-9db0a904e7c4,3527ef47-7e85-5efa-830f-6a8855979250,Wise Travel card,'Get a Wise Travel card' listed in the official site navigation.,product
+b073eee5-1aed-5631-a126-7b67e45571a6,3527ef47-7e85-5efa-830f-6a8855979250,Wise Platform,'Platform' offering for banks and businesses listed in the official site navigation.,service
+7eeacfc2-cd0a-51d5-905b-d8bda6eed0ff,d46be7b5-971b-506f-bd53-73fbaa8ca2d6,Payments and business finance platform,"Payment acceptance and disbursement APIs, current accounts, and working-capital loans.",product
+ed894adb-fcac-5b62-ad97-d44ebee5da81,59f8fbe0-51f3-54be-a0e0-71d7f2c63b07,Digital financial services,Digital banking and multi-currency account products.,product
+fb7d486d-7a3c-5404-960a-c811d6d77788,6132c750-4c64-5097-b963-165d7b88dff1,Digital banking and financial app,"Spending, savings, investing, and global transfer services.",product
+e509400e-48c6-5fe0-8c56-1774055200c6,ac594c1e-040d-57f9-9175-6b22d14b51bb,Strategy and management consulting,"Strategic clarity, industry expertise, and applied AI transformation services.",service
+8a1b47ca-2f5d-52e7-9dd9-7f4ba9ebedfc,7071e06a-e147-5976-8687-2c64cf22ca3a,Strategy and business consulting,"Business strategy, transformation, and private-equity portfolio support.",service
+794060fb-2727-56c5-bd19-dac48c70b073,4f804556-bc59-5248-ae59-83c4c21a0389,Professional and business services,The official overview describes services for global and private businesses; specific service lines require additional field-level evidence.,service
+ba67b1b2-da3d-5b69-937f-e800aa669047,4f804556-bc59-5248-ae59-83c4c21a0389,Assurance,Service listed in the official site navigation.,service
+6ad7fcdc-24df-5207-8eb2-4e88786b31d5,4f804556-bc59-5248-ae59-83c4c21a0389,Cyber,Service listed in the official site navigation.,service
+6661c36e-1706-5ef7-8219-25dd310626c8,4f804556-bc59-5248-ae59-83c4c21a0389,Strategy & Transactions,Service listed in the official site navigation.,service
+736cb6f2-fcb5-5c71-a6d7-f2cdfaf6d5fc,e4cc828f-41df-520d-8c6d-c5dc4eda8f9a,Professional services,The official about page describes quality services and its role supporting capital-market and economic trust.,service
+5e85fc9f-6d14-5ada-b19c-c85ed168dbe5,e4cc828f-41df-520d-8c6d-c5dc4eda8f9a,Assurance Services,Listed under Services in the official site navigation.,service
+633c9aeb-f1f4-593a-9210-bedf18b03c03,e4cc828f-41df-520d-8c6d-c5dc4eda8f9a,Consulting,Listed under Services in the official site navigation.,service
+b313b0f4-668e-55c5-b3a4-03cf70496b72,e4cc828f-41df-520d-8c6d-c5dc4eda8f9a,Climate Change and Sustainability Services,Listed under Services in the official site navigation.,service
+378679a3-c872-54b6-b514-7488a8a1b957,f0913969-e8b0-5ade-9bf6-7368440a03be,"Audit, tax, and advisory services","Member firms provide professional advice, insight, and analysis.",service
+770374d1-446e-5cd0-92c7-9a0ef57c8e32,ad934d6c-d1c7-5f01-8969-f09f6fcbe8ff,International legal advice,"Corporate, finance, and contentious legal matters across major practice areas.",service
+ba00947e-78c5-591b-9203-cec7628c8914,14e1ae87-2315-5eae-8c2e-a0284a07cce0,Global legal advice,Legal and strategic advice for commercial clients and complex matters.,service
+e7b7609b-4efb-54c5-9f7a-72c0865a308a,e2094017-5aa9-5f20-870f-2953f2fe3ae0,Legal advice and representation,"Legal advice across commercial, financial, and dispute matters.",service
+2cd53a76-a6e8-53d6-90c9-d2f14c8dd2c2,bdf580f9-c231-5bdc-988e-821a290fdf6a,Business legal advice,Legal advice on complex business matters.,service
+e118b993-62f8-5220-9089-0d6e53b63ea8,e5e6a408-bcbc-547d-b049-8aa6d91cb704,Global legal services,Legal advice across global offices and practice areas.,service
+77409458-3a1a-5ae1-993f-4cc81fc39b39,3f42b266-cc0f-55da-a502-0b38e3a74ae1,Industrial and infrastructure technology,"Technology products and systems serving industry, infrastructure, transport, and healthcare.",product
+1ccdced0-9d00-54cf-86f5-c2bf15983cf5,c74a11e5-ca9d-59aa-b569-b97f1b25a492,Vehicles and mobility products,Automotive and mobility products.,product
+dd7c76fb-2903-5269-92df-cd888159ade4,edf93c1f-679c-50b4-93a5-b5f0067bf791,Technology products and services,Technology products and services across the Bosch Group.,product
+f9eacbc0-3c7f-5ab9-bb5a-f5181c93fc18,edf93c1f-679c-50b4-93a5-b5f0067bf791,Mobility,Business sector listed under 'Products and services' in the official navigation.,product
+3a1fb2f8-05e7-5c3f-92a1-3d5b9de632f8,edf93c1f-679c-50b4-93a5-b5f0067bf791,Industry and trades,Business sector listed under 'Products and services' in the official navigation.,product
+cefe38f2-ed78-5432-a855-174918b4f3e3,cee7dd41-b4fc-5b40-8bb9-ea26af2b2d0a,Energy management and automation technology,"Intelligent devices, software-defined systems, and automation for buildings, factories, infrastructure, and grids.",product
+4761e1fc-c4a8-565f-b1e4-02066363619c,f993850c-4a80-57c8-92d8-1e208f282e98,Automotive and mobility products,Vehicles and integrated mobility solutions.,product
+0d9f5400-0829-5a71-9213-6f6a5cd8daeb,7f2a3d85-1764-5d26-a114-08dc2d389a71,Language-learning app,Digital language-learning lessons delivered through a game-like product.,product
+d2d45b34-a529-52b4-a224-2995279376f8,1481140f-06f5-5937-b864-297a5a6f6715,Online courses and credentials,"Courses, hands-on projects, job-relevant certificates, and degree programs from institutional partners.",product
+47e15e22-c5c0-554e-9f54-3783ff223c27,1481140f-06f5-5937-b864-297a5a6f6715,Degrees,Degree programmes listed in the official site navigation.,service
+309f96cf-781f-54e2-9009-6c7b9a111e0c,8fc8aa9b-9fbd-5f56-b05e-10c73f2c4242,Online learning programs,Online courses and professional development across career disciplines.,product
+55cf41c7-c595-5bb5-b5b3-880cfc949241,3d64c7ad-efb8-51a8-b4d8-3b85b0c44792,Online courses and team learning,Individual learning and workplace training products.,product
+2f412de3-d45b-54e6-a51b-c651d9a5ae22,3baba58a-95de-52bc-b420-201fb8d550b1,Learning content and assessment,"Learning materials, assessments, and verification services.",service
+0c62a9cb-0bf3-5c48-a722-7871d4194df4,54e2bfc2-0f23-535d-8cdc-ab501180c001,Virtual care and health services,"24/7 care, primary care, mental health, and chronic-condition management.",service
+a3d6590b-41ba-5909-9083-243c10a3460a,54e2bfc2-0f23-535d-8cdc-ab501180c001,BetterHelp,Listed in the official site navigation.,service
+91f41033-b84f-5206-a853-f088967bd2ef,54e2bfc2-0f23-535d-8cdc-ab501180c001,Diabetes Management,Listed in the official site navigation.,service
+0bc6ec77-4bdc-56ac-810e-370be07e713f,54e2bfc2-0f23-535d-8cdc-ab501180c001,Primary Care,Listed in the official site navigation.,service
+316174e4-f8b5-594f-a2b5-3a60c7d52f59,2de84a9a-e288-57e5-adff-18a52464187d,Medicines and diagnostics,Pharmaceutical and diagnostic products and related digital solutions.,product
+e9fc5500-dfe0-5296-a0a7-06cffbbee003,3cceefee-7838-5a42-85cc-d64e2d12c335,Innovative medicines,Medicines addressing serious disease and health needs.,product
+a220405a-eaac-5a06-a076-8c96daac90fd,1186b57d-6ed0-5ddb-aebd-a5c8a2fbfe55,Health technology and care systems,Health technology products and innovations for care.,product
+728bf152-b215-509e-b08b-f4cb9cd9eb15,1186b57d-6ed0-5ddb-aebd-a5c8a2fbfe55,Sonicare Electric Toothbrushes,Consumer product line listed in the official site navigation.,product
+e78189c6-3117-5f9b-bcda-5a9773e0a4f9,1186b57d-6ed0-5ddb-aebd-a5c8a2fbfe55,Lumea IPL,Consumer product line listed in the official site navigation.,product
+e6a31775-f7cc-507f-a828-b0d46daefd36,d308b27f-4cd6-585d-9084-7c8c6a026d3a,Health solutions and care delivery,Healthcare and well-being services delivered through its operating businesses.,service
+20590e11-8e15-5acd-b3a6-91d7d8cd9c2f,d308b27f-4cd6-585d-9084-7c8c6a026d3a,Optum,Business listed in the official site navigation.,service
+77ecc920-3c35-53cd-8f5f-7239fcf529dd,d308b27f-4cd6-585d-9084-7c8c6a026d3a,UnitedHealthcare,Business listed in the official site navigation.,service
+bd88ff22-847c-5ac9-b8e1-cda467647379,69455cfb-4cb5-584a-84b5-0f84422beb43,Online marketplace,Marketplace for creative goods and vintage items.,product
+eb542c1a-fd8e-5973-92ef-136b2f3fa9a9,38cd31c7-e509-54bd-a02a-246f73aa5b6f,Online retail and digital services,Online shopping and a portfolio of technology and customer services.,product
+156d4af1-2db3-5cc0-8b25-cedacfe8ca5e,7b2b80c1-a6d2-5a29-82a2-393267505d07,Omnichannel retail,Retail shopping and services across store and online channels.,service
+82972c3b-90f1-5315-9005-834445238b3c,5ce71e3e-fe49-5444-bba7-39db9d6fd50f,Fashion and lifestyle commerce platform,Online fashion and lifestyle products and partner services.,product
+34e918ef-8c8a-55ae-a706-221fafadb89c,5ce71e3e-fe49-5444-bba7-39db9d6fd50f,Outlet by Zalando,Listed under 'What we do' in the official corporate navigation.,product
+910274c5-28ed-53b6-9ec3-be60a5d05fce,5ce71e3e-fe49-5444-bba7-39db9d6fd50f,Zalando Partner,Listed under 'What we do' in the official corporate navigation.,service
+00cc76be-900d-560c-971d-55aa6a3a00c8,588d4984-1384-52db-afd3-aae9e714ec70,Commerce and payments platform,"Online shopping, payments, and collection services.",product
+cef676e4-1e26-58ea-bd4d-cb90725b0094,93ec0c95-ac39-5ee2-a9f3-1b73346cd74f,Logistics and supply-chain services,"Parcel, express, freight, supply-chain management, and e-commerce logistics.",service
+9f98a3c2-0d2b-5d51-9422-a01ca4528b97,28c35b3b-6fd7-53a5-9181-b04f71d05f63,Trade logistics and supply-chain infrastructure,Logistics solutions and infrastructure supporting global trade.,service
+0bb587fe-dc48-5528-ad73-02394af009c3,4a546631-f294-5015-8821-99cea524fe54,Parcel and logistics services,Regional delivery and logistics services for businesses and consumers.,service
+91b5e443-c590-501e-abc3-4e6c7a66a752,af2e26b9-4196-5faa-ae9e-7dca7072e961,Contract logistics and supply-chain solutions,Logistics processes and solutions for B2B and B2C customers.,service
+c04f9b01-b512-56c9-9078-baf752192084,af2e26b9-4196-5faa-ae9e-7dca7072e961,Ecommerce fulfillment,Solution listed in the official site navigation.,service
+1fc656a4-48a2-5d20-b6ec-cfe0a406d3fe,af2e26b9-4196-5faa-ae9e-7dca7072e961,Reverse logistics,Solution listed in the official site navigation.,service
+fcd8b9a6-c4f9-5a6f-9514-f096c0d712f5,af2e26b9-4196-5faa-ae9e-7dca7072e961,Transportation solutions,Solution listed in the official site navigation.,service
+24b37c39-ac19-5a10-81f6-6a1994e2ddb5,2e03544b-19f3-5ba9-af39-b65368271fc0,Freight transportation and supply-chain services,"Truckload, less-than-truckload, ocean, and air freight solutions.",service
+91f4c5a3-7451-5530-b07d-2fbe7bdfb855,871761cc-4b6f-56a0-b4fe-137dbddc6f0a,Commercial real-estate services,"Real-estate advisory, investment, and related services.",service
+942bcbb7-f1a1-53bd-9c6d-307c878a7835,871761cc-4b6f-56a0-b4fe-137dbddc6f0a,"Invest, Finance & Value",Service line listed in the official site navigation.,service
+71a24529-ecb6-5124-b3d1-f88ecba0775b,871761cc-4b6f-56a0-b4fe-137dbddc6f0a,"Plan, Lease & Occupy",Service line listed in the official site navigation.,service
+068e421f-aeb6-5790-86d4-dbdc4d033c43,871761cc-4b6f-56a0-b4fe-137dbddc6f0a,Manage Properties & Portfolios,Service line listed in the official site navigation.,service
+53f7e30b-f20b-5873-9c02-951cdfbc5984,e295e72c-dcd5-52ae-9a3a-6aa0f60007f8,Real-estate and workplace services,Commercial property and workplace services described on the official regional homepage.,service
+975874f7-1ff4-5b8d-b327-fd855356b85b,e295e72c-dcd5-52ae-9a3a-6aa0f60007f8,Portfolio management,Service listed in the official site navigation.,service
+5fdbfa4e-fde1-5f58-9280-8f71b3f3b1a2,e295e72c-dcd5-52ae-9a3a-6aa0f60007f8,Find and lease space,Service listed in the official site navigation.,service
+e769b1c9-0682-5cac-a54d-750b3f784ba4,3e4253c8-ea40-5d0f-88e2-9257a5325346,Housing and real-estate platform,Digital products supporting home discovery and residential real-estate transactions.,product
+94ff525b-a6a2-5d3a-8195-57bac70cda18,d6e02152-43ae-5c71-93cc-1ab00b518a75,Real-estate development and management,"Property development, management, and investment.",service
+1249e133-3b18-57eb-89b1-f7be99901a55,d6e02152-43ae-5c71-93cc-1ab00b518a75,Homes,Residential business listed in the official site navigation.,product
+2b1b516f-2c03-5262-a33d-90b22c46c93c,d6e02152-43ae-5c71-93cc-1ab00b518a75,Offices,Office business listed in the official site navigation.,service
+b88ab02f-253c-50c5-adae-a9e486190c3d,49e78014-9db8-5f45-aec8-43b0c576c748,Commercial real-estate services,Global commercial real-estate advice and services.,service
+c743c1da-a891-5cfa-89f1-20a32d94d452,49e78014-9db8-5f45-aec8-43b0c576c748,Capital Markets,Service listed in the official site navigation.,service
+bc4199ef-8269-5d08-a367-9cbfe4983fe1,49e78014-9db8-5f45-aec8-43b0c576c748,Valuation & Advisory,Service listed in the official site navigation.,service
+c03690c2-1f4a-5be6-a1ef-2b5e148e3144,49e78014-9db8-5f45-aec8-43b0c576c748,Project & Development Services,Service listed in the official site navigation.,service
+85cc7f29-2335-58bf-9c25-ef6c7e990a21,de601216-b86a-51c0-b0f7-6348bb784127,Entertainment streaming service,On-demand entertainment content and games.,product
+329addda-5617-5ee9-85d8-055f5cc9e1a9,649bd640-81d8-51ee-83f8-3f8f179dcf64,Audio streaming,"Music, podcast, and audiobook discovery and streaming.",product
+3060b5b4-ba35-5383-8fb4-ff27c3e55d73,df0533a4-0122-5cf5-b515-14bff46730ec,Entertainment and storytelling,"Entertainment, information, and storytelling experiences.",service
+1510352f-8e8c-55c3-a9f1-024fbb7fbf62,616fd763-a177-537a-8e7d-fb0c5aadd18e,Public-service broadcasting,"Television, radio, and digital content services.",service
+8f015083-4182-5f76-8fc8-a562a22d67d4,6c37f35d-5e65-517b-af66-548aeb034bbb,Journalism and news publishing,Independent journalism and news publishing.,service
+c36e3c05-62ee-5954-b76e-8f7ae173f21d,6c37f35d-5e65-517b-af66-548aeb034bbb,The Athletic,Product listed in the official site navigation.,product
+37615b99-2917-5e66-b166-41ea1edef537,6c37f35d-5e65-517b-af66-548aeb034bbb,Wirecutter,Product listed in the official site navigation.,product
+362ce506-41bc-5a64-9e19-206baa702a5b,6c37f35d-5e65-517b-af66-548aeb034bbb,Cooking,Product listed in the official site navigation.,product
+51d63c3b-20a3-546f-a61d-d59b7f6edc9d,6c37f35d-5e65-517b-af66-548aeb034bbb,Games,Product listed in the official site navigation.,product
+9594b8d1-8f45-5661-a683-f3f648fa410b,5666c6c2-500d-5465-bce0-a6a606fa6689,"Stays, experiences, and services marketplace","Platform for booking accommodations, experiences, and services from hosts.",product
+1eb61c82-f831-58b0-9e76-f40933d2ea8a,15f78631-fe80-5cdd-b7c5-cd3d988325eb,Online travel booking services,"Travel booking through Booking.com, Priceline, Agoda, KAYAK, and other brands.",product
+288d300d-56a0-5874-b926-be999c6da06e,15f78631-fe80-5cdd-b7c5-cd3d988325eb,Priceline,Brand listed under 'Brands' in the official navigation.,product
+fc2f8bca-ef43-5267-8c6f-e5526adf4a14,15f78631-fe80-5cdd-b7c5-cd3d988325eb,agoda,Brand listed under 'Brands' in the official navigation.,product
+8fcc1cc2-a42e-5106-8b56-3ac95e205189,15f78631-fe80-5cdd-b7c5-cd3d988325eb,KAYAK,Brand listed under 'Brands' in the official navigation.,product
+48c5a913-1fcd-5058-ba04-dbd268ec59a2,15f78631-fe80-5cdd-b7c5-cd3d988325eb,OpenTable,Brand listed under 'Brands' in the official navigation.,product
+b21d5953-824b-513b-8d4a-47929e262c29,bfd27328-62b1-5622-8748-9ed95df525e5,Tour operations and hospitality,Tour-operator and hotel/resort services represented by TUI brands.,service
+58e11b26-7334-5c93-95c1-ca4c1e0ed698,54791b7b-9fb3-5e5a-b7dd-a044bb2fe2ca,Hotel and lodging services,Hotel brands and accommodation services across market segments.,service
+51648dee-5f9b-5eb7-8d44-bc86b62972a0,4c0a8c5f-b382-5057-8512-8f390571b435,Hotels and lodging,Accommodation and hospitality services through a multi-brand hotel portfolio.,service
+cc9e5bda-4800-5951-ae0f-95910a583fe9,f256104b-4a35-5813-bdcd-0a26dbd76396,Infrastructure consulting and design,Infrastructure and built-environment consulting and design services.,service
+1bfcbe8c-cad7-5fca-85dd-340b429263eb,884468c6-477a-5998-b629-c076a9c0727b,Built-environment engineering and advisory,"Technical, planning, design, and advisory services for the built environment.",service
+b515083b-2f65-58ad-a0c3-85bb9f5138f9,532e5d5d-92e9-5bdd-a86c-30d96ca2d746,Architecture and design services,"Design services for buildings, cities, and experiences.",service
+1f7da2dc-c0bc-5aac-b547-789332cde89d,0f8792fc-f4f5-5cc6-99c3-621dcb0ad425,Architecture and engineering consulting,"Architecture, engineering, and sustainability solutions for clients.",service
+aca18a40-c5fe-5940-813d-054502289f2d,0f8792fc-f4f5-5cc6-99c3-621dcb0ad425,Buildings and urban areas,Service area listed in the official site navigation.,service
+a4d8c784-1742-511a-a471-1c587c1865f7,0f8792fc-f4f5-5cc6-99c3-621dcb0ad425,"Water, energy and industry",Service area listed in the official site navigation.,service
+b6a230c9-49e5-5431-a487-e3acafe37a88,0f8792fc-f4f5-5cc6-99c3-621dcb0ad425,Transportation infrastructure,Service area listed in the official site navigation.,service
+3588c9bf-aef0-5c06-a6e4-f10a117a1d4b,4fdf0e8f-0b8e-5843-adfa-b9132729725e,"Architecture, engineering, and environmental services","Design and consulting in architecture, engineering, environmental, and construction fields.",service
+d9e893a6-b20a-578e-97f1-026a8fb0ccef,7af09f84-c9c9-5c17-950e-3a01b46b7ab9,Claude and frontier AI systems,"AI research and products for consumers, businesses, and organizations.",product
+0ada7e49-8814-5feb-9f38-fbd5acdfa485,5f749d4d-18d8-5c6b-9c83-dbc01b2a6ceb,AI models and products,AI research and deployed products and systems.,product
+2e355cc2-beba-57ba-bdec-8a408f40a134,5f749d4d-18d8-5c6b-9c83-dbc01b2a6ceb,ChatGPT,'Try ChatGPT' listed in the official site navigation.,product
+12403cca-589d-57d7-adb5-16f1d5d1c09c,67f3afa0-5815-5bca-a3d3-71311f578672,Enterprise AI models and solutions,Foundation models and AI products for enterprise teams.,product
+394642c7-d7ef-5bad-9dd3-92b087b1d511,67f3afa0-5815-5bca-a3d3-71311f578672,North,Listed as 'North – Enterprise-ready AI for business' in the official navigation.,product
+6cf76cf4-8feb-5f04-a1b0-666d0e3ed11c,67f3afa0-5815-5bca-a3d3-71311f578672,Embed,Listed as 'Embed – Semantic representation model' in the official navigation.,product
+bdb70a72-0db0-52be-9e0b-815731d3f116,67f3afa0-5815-5bca-a3d3-71311f578672,Rerank,Listed as 'Rerank – Retrieval optimization model' in the official navigation.,product
+d4b3707a-f846-50f3-ac65-2a3ee63e5c67,bc76cefb-0ce3-5348-b399-4a2d46aa8cff,AI research and systems development,Research and development of next-generation AI systems.,service
+7390c96b-dc64-59fe-b903-76128ba1f14b,bc76cefb-0ce3-5348-b399-4a2d46aa8cff,Gemini,Listed as 'Gemini – Build intelligent agents' in the official navigation.,product
+02cdba41-c48f-54ef-b9e8-c310d5cf2768,bc76cefb-0ce3-5348-b399-4a2d46aa8cff,Veo,Listed as 'Veo – Generate cinematic video with audio' in the official navigation.,product
+c856b05e-7738-5fac-90df-ab6633bb9440,bc76cefb-0ce3-5348-b399-4a2d46aa8cff,Lyria,Listed as 'Lyria – Generate high fidelity music and audio' in the official navigation.,product
+45bf7f30-ebcf-525d-a5b0-adb4b0db469a,524bc0d0-39fd-5be8-9713-2ab11aa53af5,AI models and enterprise tools,"Full-stack AI solutions including models, developer tools, applications, and compute.",product
+f68db21f-2372-53ad-a3cb-e492e3001312,524bc0d0-39fd-5be8-9713-2ab11aa53af5,Studio,Product listed in the official site navigation.,product
+b2c90471-558d-5376-a997-cf415e4f381d,524bc0d0-39fd-5be8-9713-2ab11aa53af5,Vibe,Product listed in the official site navigation ('Try Vibe').,product
+30891a0b-058a-59b0-b09f-c5ce9887dc64,b2aa57f8-e7a9-5fcc-8e1e-61a7e3d74b42,Telecommunications and connectivity,Connectivity and digital communications services.,service
+b2175c39-7149-5c6c-96d4-141cec42c597,b2aa57f8-e7a9-5fcc-8e1e-61a7e3d74b42,Vodafone Business,Business segment listed in the official site navigation.,service
+292754d2-d75a-5b19-9def-b13feaadc6bf,68f1d974-8418-5012-b998-ddc327d1e7b3,Wind turbines and energy solutions,"Wind-energy products and project development, installation, and services.",product
+6322162f-b249-5de3-8211-84c4288cd8b9,68f1d974-8418-5012-b998-ddc327d1e7b3,Onshore Wind Turbines,Product category listed in the official site navigation.,product
+74204d9c-fddb-5b92-bc0d-f63d44b2e908,68f1d974-8418-5012-b998-ddc327d1e7b3,Offshore Wind Turbines,Product category listed in the official site navigation.,product
+44749664-8c5b-59ee-a8f3-0f498a19a889,68f1d974-8418-5012-b998-ddc327d1e7b3,Service,"Maintenance, parts & repair and digital services listed under 'Service' in the official navigation.",service
+e3363899-d7e5-5566-99c6-fd7873228d2d,c97043df-f404-5413-9eeb-472832cd5731,Energy and power services,Electricity and sustainable energy solutions.,service
+7c3bbd0c-314a-56ec-ad0e-02b5c6c94426,c97043df-f404-5413-9eeb-472832cd5731,Enel Green Power,Group business listed in the official site navigation.,service
+19a13f1a-093c-544d-b153-a3f9c402a03d,52924784-850a-58c9-9c50-76f1978c5d08,Home furnishings,Home-furnishing products and related retail services.,product
+5371c8c4-4eb5-5434-ac81-4fd73576bd1a,1785fbe3-19b2-5ca3-81df-54dce75687d8,Investment and asset management,Investment management and ownership of operating businesses and assets.,service
+7d5726c7-23d3-54c5-b6d3-094605645799,1785fbe3-19b2-5ca3-81df-54dce75687d8,Infrastructure,Investment business listed in the official site navigation.,service
+4a233d6c-7d30-5e30-b818-173361f2aa30,1785fbe3-19b2-5ca3-81df-54dce75687d8,Private Equity,Investment business listed in the official site navigation.,service
+418c117b-a6a3-5cf4-8a6d-c4dc0af15cec,1785fbe3-19b2-5ca3-81df-54dce75687d8,Real Estate,Investment business listed in the official site navigation.,service
+3c37486a-2097-5cfe-8353-422901618a14,1785fbe3-19b2-5ca3-81df-54dce75687d8,Credit,Investment business listed in the official site navigation.,service

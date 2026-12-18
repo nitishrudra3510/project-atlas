@@ -1,0 +1,37 @@
+# Decisions made by reading the matched records one by one. Format: slug|what is refused|reason
+# item = the matched Wikidata item is not this company, so it gives no identity evidence
+# lei  = the matched GLEIF record is not (or not clearly) the company itself, so it is not used
+mattermost|item|Item is a Python library
+corel|item|Item is the CorelDRAW file format
+paypal|item|Item is the Belgium branch of PayPal
+kaiser-permanente|item|Item is one medical centre
+nintendo|item|Item is the North American subsidiary
+penguin-random-house|item|Item is a publisher's website and database
+axel-springer|item|Item is the French subsidiary
+truelayer|item|Item is the Irish subsidiary
+human-factors-international|item|Item is the Indian office
+designit|item|Item is the Norwegian office
+gk-design|item|Item is the European subsidiary
+biomerieux|item|Item is the United Kingdom subsidiary
+takeda|item|Item is the Singapore subsidiary
+novo-nordisk|item|Item is Novo, not Novo Nordisk
+kroll|item|Item is the former Kroll (1972-2018)
+paramount|item|Item is the film studio subsidiary, not the group
+pinkerton|item|Item is a different Pinkerton entity
+cambridge-assessment|item|Item is a former university department
+americana-restaurants|item|Item is Americana Group, a different company
+polygon-labs|item|Item is the blockchain network, not the company
+techstars|lei|Record is the affiliate Techstars Central LLC
+blackrock|lei|Record is BlackRock Finance, Inc., not clearly the listed parent
+webmd|lei|Record may be a former parent entity
+synlab|lei|Record is a holding vehicle
+flipkart|lei|Record is the Indian trading subsidiary
+cd-projekt|lei|Name on the record is not the current group name
+king|lei|Record is the affiliate King.com Limited
+mobileye|lei|Record is a subsidiary of the listed company
+telit-cinterion|lei|Record predates the Telit Cinterion combination
+ntt-data|lei|Record is NTT DATA Americas, Inc.
+hilton|lei|Record is Hilton Resorts Corporation, not Hilton Worldwide Holdings Inc.
+seesaw|item|Item is a former internet television service with the same name
+linklaters|item|Item is the Lisbon office
+walmart|item|Item is the UK subsidiary

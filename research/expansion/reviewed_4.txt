@@ -1,0 +1,233 @@
+cloudbeds|P|Hotel management system|BS|Provides hospitality management software for hotels.
+guesty|P|Vacation rental software|BS|Provides software for short-term rental operators.
+sevenrooms|P|Restaurant marketing and operations|BS|Provides a marketing and operations platform for hospitality businesses.
+wyndham-hotels-and-resorts|S|Hotels|CV|Hotel and resort chain.
+indian-hotels-company|S|Hotels|CV|Indian hotel company with the Taj, SeleQtions, Vivanta and Gateway brands.
+oberoi-hotels-and-resorts|S|Luxury hotels|CV|Operates five-star hotels in India, Egypt, Mauritius and Indonesia.
+lemon-tree-hotels|S|Hotels|CV|Indian hotel chain.
+oyo|P|Hotel booking and franchising|CL|Platform for booking standardised hotel rooms.
+jumeirah|S|Luxury hotels|CV|Operates luxury hotels in Europe, the Middle East and Asia.
+rotana|S|Hotels and resorts|CV|Operates hotels across the Middle East, Africa, Eastern Europe and Türkiye.
+mandarin-oriental|S|Luxury hotels|CV|Operates luxury hotels and resorts.
+scandic-hotels|S|Hotels|CV|Nordic hotel operator with a network of about 280 hotels.
+starbucks|S|Coffeehouses|CR|American multinational coffeehouse chain.
+restaurant-brands-international|S|Quick-service restaurant brands|BC|Owns and franchises quick-service restaurant brands.
+jubilant-foodworks|S|Quick-service restaurants|CV|Indian food service company.
+nandos|S|Casual dining restaurants|CV|International casual dining chain known for PERi-PERi chicken.
+haldirams|P|Sweets and snacks|CP|Indian maker of sweets, snacks and ready-to-eat meals.
+chipotle|S|Mexican fast-casual restaurants|CV|American restaurant chain serving tacos, burritos, salads and bowls.
+pret-a-manger|S|Sandwich and coffee shops|CV|Serves freshly prepared food and organic coffee.
+americana-restaurants|S|Restaurant operation|CV|Restaurant operator in the Middle East, North Africa and Kazakhstan.
+just-eat-takeaway-com|P|Food delivery marketplace|CM|Operates online food delivery marketplaces.
+elior-group|S|Contract catering|BV|Operator in contract catering and support services.
+thomas-cook-india|S|Holiday packages and forex|CV|Indian travel company offering tours, foreign exchange and flights.
+sotc|S|Tour packages|CV|Indian travel agency offering tours.
+intrepid-travel|S|Small group tours|CV|Runs small-group adventure tours.
+g-adventures|S|Small group tours|CV|Runs small-group tours in over 100 countries.
+contiki|S|Group travel for young adults|CV|Runs group trips around the world.
+trafalgar|S|Guided tours|CV|Runs guided tours in Europe, Australia and other regions.
+cox-and-kings|S|Group and tailor-made tours|CV|Offers group tours and tailor-made journeys.
+jet2holidays|S|Package holidays|CV|British provider of package holidays.
+royal-caribbean-group|S|Cruises|CV|Operates cruise vacation brands.
+carnival-corporation|S|Cruises|CV|Operates a portfolio of cruise lines.
+expedia-group|P|Online travel booking|CL|Travel technology company with several travel brands.
+trip-com|P|Online travel booking|CL|Platform for booking flights, hotels, car rentals and trains.
+yatra|P|Online travel booking|CL|Indian site for flights, hotels, trains, buses and holidays.
+cleartrip|P|Online travel booking|CL|Platform for booking flights and other travel.
+ixigo|P|Travel search and booking|CL|Indian platform for flights, trains, buses and hotels.
+easemytrip|P|Online travel booking|CL|Indian platform for flights, hotels, trains, buses and holidays.
+traveloka|P|Online travel booking|CL|Platform for flights, hotels and activities.
+trainline|P|Train ticket booking|CL|Platform for train tickets across Europe.
+hopper|P|Travel booking app|CL|App for booking hotels, homes, flights and car rentals.
+redbus|P|Bus ticket booking|CL|Platform for booking bus and train tickets.
+bcd-travel|S|Business travel management|BV|Manages corporate travel programs.
+cwt|S|Business travel management|BV|Provides business travel, meetings and events management.
+dnata|S|Air services|BV|Emirati provider of ground handling, cargo, travel and flight catering.
+corporate-travel-management|S|Business travel management|BV|Provides travel management with technology and expert support.
+navan|P|Travel and expense platform|BS|Provides software for business travel, events and expenses.
+indigo|S|Airline|CV|Indian airline with domestic and international flights.
+singapore-airlines|S|Airline|CV|Airline offering international flights.
+qantas|S|Airline|CV|Australian airline.
+hertz|S|Car rental|BCV|Rents cars, vans and trucks.
+awaze|S|Vacation rentals|CV|European managed vacation rentals group.
+onefinestay|S|Luxury vacation rentals|CV|Offers luxury villas, apartments and homes.
+plum-guide|P|Curated vacation rentals|CL|Selects and lists vacation homes.
+blueground|S|Furnished apartment rentals|BCV|Rents furnished apartments for monthly stays or longer.
+stayvista|S|Villa and holiday home rentals|CV|Indian provider of villa and holiday home stays.
+skidmore-owings-and-merrill|S|Architecture and engineering|BV|Practice of architects, designers, engineers and planners.
+perkins-and-will|S|Architecture and design|BV|American architecture firm.
+hok|S|Architecture, engineering and planning|BV|Global design, architecture, engineering and planning firm.
+snohetta|S|Architecture and design|BV|Transdisciplinary architecture and design practice.
+herzog-and-de-meuron|S|Architecture|BV|International architectural practice based in Basel, Switzerland.
+kpf|S|Architecture|BV|American architecture firm working on city projects.
+populous|S|Sports and event architecture|BV|Architectural firm that designs stadiums, arenas and event venues.
+henning-larsen|S|Architecture and urbanism|BV|Works across architecture, landscape and urbanism.
+mvrdv|S|Architecture|BV|Dutch architecture firm.
+autodesk|P|Design and engineering software|BS|Provides 3D design, engineering and entertainment software.
+bentley-systems|P|Infrastructure engineering software|BS|Provides software for architects, engineers, constructors and owner-operators.
+nemetschek|P|Software for architecture and construction|BP|Provides software for architecture, engineering, construction and media.
+graphisoft|P|BIM software|BP|Provides building information modelling software.
+revizto|P|BIM collaboration software|BS|Provides collaboration software for architects, engineers, contractors and owners.
+dassault-systemes|P|3D design and simulation software|BS|Provides virtual twin and collaborative design software.
+ptc|P|Product lifecycle software|BS|Provides product lifecycle management software.
+buro-happold|S|Engineering consulting|BV|Integrated consulting engineers and advisers.
+schlaich-bergermann-partner|S|Structural engineering|BV|Structural engineering practice with offices in Stuttgart, Berlin and New York.
+werner-sobek|S|Structural and facade engineering|BV|Engineering and design practice focused on sustainable structures.
+magnusson-klemencic-associates|S|Structural and civil engineering|BV|International structural and civil engineering firm in Seattle.
+ramboll|S|Engineering consulting|BV|Danish architecture, engineering and consultancy group.
+worley|S|Energy and resources engineering|BV|Delivers projects for energy, chemicals and resources customers.
+petrofac|S|Energy industry services|BV|British service provider to the energy industry.
+fichtner|S|Engineering and consulting|BV|German engineering and consulting company.
+cyient|S|Engineering services|BV|Indian engineering services company that helps industries design, build and maintain products.
+l-and-t-technology-services|S|Engineering R&D services|BV|Provides engineering research and development services.
+exponent|S|Scientific and engineering consulting|BK|Consulting firm for scientific and engineering questions.
+lloyds-register|S|Marine classification and advice|BV|Maritime classification, ship design and energy transition adviser.
+tetra-tech|S|Engineering and environmental consulting|BV|Provides technical and engineering services for water and the environment.
+arcadis|S|Design and consultancy|BV|Design and consultancy organisation for natural and built assets.
+stantec|S|Engineering and environmental consulting|BV|Provides engineering, architecture and environmental consulting.
+ghd|S|Engineering and professional services|BV|Multidisciplinary professional services network for engineering and construction.
+haskoning|S|Engineering consulting|BV|Consulting engineers for the natural and built environment.
+cdm-smith|S|Engineering and environmental services|BV|Provides engineering, approvals and environmental advisory services.
+brown-and-caldwell|S|Water and environmental engineering|BV|Engineering firm that works on water, infrastructure and habitats.
+jacobs|S|Engineering and consulting|BV|Provides engineering, design, consulting and infrastructure solutions.
+wsp|S|Engineering consulting|BV|Engineering consulting firm giving technical and strategic advice.
+mott-macdonald|S|Engineering and development consulting|BV|Engineering, management and development consultancy.
+atkins-realis|S|Engineering and nuclear services|BV|Engineering services and nuclear organisation.
+kbr|S|Engineering and government services|BV|American company delivering science, technology and engineering solutions.
+parsons|S|Infrastructure and security engineering|BV|American provider focused on national security and infrastructure.
+aurecon|S|Engineering and advisory services|BV|Asia Pacific engineering consultancy for advisory, design and asset management.
+beca|S|Engineering and consulting|BV|Engineering and consultancy services company.
+tylin|S|Infrastructure engineering|BV|Infrastructure engineering firm.
+yabu-pushelberg|S|Interior and product design|BV|Design firm working on interiors and spaces.
+sasaki|S|Planning, architecture and landscape|BV|Interdisciplinary design firm with offices in Boston, Denver and New York.
+olin|S|Landscape architecture|BV|Landscape architecture, urban design and planning studio.
+hoare-lea|S|Building services engineering|BV|Engineering consultancy for complex design challenges.
+burns-and-mcdonnell|S|Engineering and construction|BV|Employee-owned engineering and construction firm founded in 1898.
+black-and-veatch|S|Engineering and construction|BV|Engineering, procurement, consulting and construction company.
+afry|S|Engineering and advisory|BV|Provides engineering, project management and advisory services.
+fugro|S|Geo-data services|BV|Provides geo-data solutions for development and safety.
+trimble|P|Positioning and workflow technology|BP|Provides software and positioning hardware for construction and other industries.
+esri|P|GIS software|BP|Provides GIS software for mapping and spatial analytics.
+planet|P|Satellite imagery|BP|Provides daily satellite imagery and earth data analytics.
+genesys-international|P|Maps and 3D digital twins|BV|Indian company that builds 3D digital twins, HD maps and LiDAR products.
+here-technologies|P|Maps and location platform|BP|Provides live map data, routing and location APIs.
+tomtom|P|Maps and navigation|BP|Independent location, navigation and map technology company.
+uipath|P|Automation platform|BS|Provides a platform for business orchestration and automation.
+automation-anywhere|P|Process automation platform|BS|Provides agentic process automation software.
+zapier|P|Workflow automation|BS|Connects thousands of apps to build automated workflows and agents.
+moveworks|P|AI assistant for employees|BS|AI assistant platform that answers questions and automates tasks for employees.
+workato|P|Integration and automation platform|BS|Connects apps, data, workflows and AI agents for enterprises.
+cresta|P|AI for contact centres|BS|Provides AI software for customer experience teams.
+nvidia|P|GPUs and AI computing|BP|Inventor of the GPU; makes computing platforms for AI, gaming and vehicles.
+cerebras|P|AI processors and inference|BP|Makes wafer-scale chips and systems for AI inference.
+graphcore|P|AI processors|BP|Built a processor designed for machine intelligence.
+groq|P|AI inference cloud|BP|Provides an AI cloud built for fast inference.
+coreweave|P|AI cloud infrastructure|BS|Provides cloud infrastructure for AI workloads.
+coinbase|P|Cryptocurrency exchange|BCL|Platform for buying, selling, transferring and storing cryptocurrency.
+polygon-labs|P|Blockchain payment infrastructure|BP|Builds blockchain infrastructure for stablecoin payments.
+ripple|P|Blockchain payments|BP|Provides blockchain-based cross-border payments and digital asset custody.
+kraken|P|Cryptocurrency exchange|BCL|Platform for trading crypto and other assets.
+ledger|P|Crypto hardware wallets|CP|Makes wallets that secure crypto assets.
+sensetime|P|AI models and computer vision|BP|Builds multimodal AI models and AI cloud infrastructure.
+mobileye|P|Driver assistance technology|BP|Develops driver-assistance and autonomous driving technology.
+roboflow|P|Computer vision platform|BS|Vision AI platform for images, video and streams.
+megvii|P|Computer vision technology|BP|Chinese technology company working on computer vision.
+affectiva|P|Emotion recognition software|BP|American company providing emotion recognition software.
+palantir|P|Data integration software|BS|Builds software that integrates data, decisions and operations.
+dataiku|P|AI and data science platform|BS|Platform that unites people, orchestration and governance for AI.
+alteryx|P|Analytics automation|BS|Provides software for analytics and data automation.
+anaconda|P|Data science platform|BP|Provides open source tools for AI and data development.
+posit|P|Data science software|BP|Provides an enterprise data science platform for R and Python.
+stability-ai|P|Generative AI tools|BP|British company providing generative AI tools for creators and enterprises.
+hugging-face|P|AI model hub|BL|Open source AI community and platform.
+ai21-labs|P|Language models|BP|Trains specialised AI models for enterprise tasks.
+jasper|P|AI marketing software|BS|Provides AI agents for marketing workflows.
+synthesia|P|AI video platform|BS|AI video platform for business communication and training.
+elevenlabs|P|AI voice generation|BCS|Provides AI voice generation and voice agents.
+tuya|P|IoT platform|BL|Global platform connecting brands and developers for smart devices.
+semtech|P|Semiconductors and IoT systems|BP|Provides semiconductors, IoT systems and cloud connectivity.
+telit-cinterion|P|IoT modules and services|BP|Provides IoT modules, connectivity and custom solutions.
+u-blox|P|Positioning and wireless chips|BP|Swiss company providing positioning and wireless communication technology.
+databricks|P|Data and AI platform|BS|Provides a unified platform for data, analytics and AI.
+datarobot|P|AI platform|BS|Provides AI applications and a platform for enterprises.
+h2o-ai|P|AI platform|BP|Provides a predictive and generative AI platform that runs on customers' infrastructure.
+c3-ai|P|Enterprise AI software|BS|Enterprise AI software company.
+scale-ai|P|AI data and evaluation|BV|Provides data and evaluations to AI labs, governments and enterprises.
+replicate|P|Machine learning API|BS|Runs open source machine learning models through a cloud API.
+deepl|P|AI translation|BCS|Provides AI translation for speech, text and documents.
+grammarly|P|AI writing assistant|BCS|Provides AI writing assistance across apps and websites.
+deepgram|P|Speech recognition APIs|BS|Provides speech-to-text, text-to-speech and voice agent APIs.
+speechmatics|P|Speech recognition APIs|BS|Builds speech-to-text APIs.
+soundhound-ai|P|Conversational voice AI|BP|Provides voice AI agents for service and operations.
+yellow-ai|P|Conversational AI agents|BS|Provides AI agents that automate customer and employee experience.
+rigetti-computing|P|Quantum computers|BP|American company building quantum computers.
+d-wave|P|Quantum computing systems|BP|Develops annealing and gate-model quantum computing.
+quantinuum|P|Trapped-ion quantum computers|BP|Provides trapped-ion quantum computers and software.
+psiquantum|P|Quantum computer development|BP|Works toward a commercially useful quantum computer.
+pasqal|P|Quantum processors|BP|French quantum computing company.
+boston-dynamics|P|Mobile robots|BP|Builds practical robots for automation.
+universal-robots|P|Collaborative robots|BP|Makes collaborative robots for industrial automation.
+agility-robotics|P|Humanoid robots|BP|Makes humanoid robots for manufacturing, distribution and logistics.
+figure|P|Humanoid robots|BP|AI robotics company developing a general-purpose humanoid.
+dji|P|Drones and cameras|BCP|Chinese maker of consumer drones and related technology.
+irobot|P|Robot vacuums|CP|Makes robot vacuums and mops.
+corteva|P|Seeds and crop protection|BP|Publicly traded agriculture company that serves farmers.
+syngenta|P|Crop protection and seeds|BP|Swiss agricultural technology company.
+nutrien|P|Crop inputs and fertiliser|BP|Provider of crop inputs and services.
+yara|P|Crop nutrition|BP|Provides crop nutrition, ammonia and industrial solutions.
+cargill|P|Food ingredients and agricultural products|BP|Family company providing food, ingredients and agricultural solutions.
+olam|P|Agricultural commodities|BP|Singaporean company supplying food ingredients and agricultural commodities.
+upl|P|Crop protection|BP|Provides sustainable agriculture technology and crop solutions.
+aerofarms|P|Vertically farmed greens|CP|Vertical farming company.
+suez|S|Water and waste services|BV|French water and waste management company.
+waste-management|S|Waste collection and recycling|BCV|Provides waste collection, recycling and related services.
+climeworks|S|Carbon removal|BV|Carbon removal company that serves businesses.
+tomra|P|Recycling and sorting systems|BF|Provides reverse vending, recycling and sensor-based sorting.
+cleanaway|S|Waste management and recycling|BV|Australian waste management, recycling and industrial services company.
+biffa|S|Waste management|BV|British waste management company for businesses.
+xylem|P|Water technology|BF|Develops water solutions through smart technology.
+ecolab|P|Water, hygiene and infection prevention|BP|Provides water, hygiene and infection prevention solutions.
+unilever|P|Consumer goods|CP|Global consumer goods company.
+procter-and-gamble|P|Household and personal care products|CP|American multinational consumer goods company.
+loreal|P|Cosmetics and hair care|CP|Cosmetics, haircare and perfume group.
+danone|P|Food and beverages|CP|Food and beverage company present in over 120 countries.
+hindustan-unilever|P|Consumer goods|CP|Indian consumer goods company.
+dabur|P|Ayurvedic consumer products|CP|Indian Ayurvedic consumer goods company.
+marico|P|Consumer products|CP|Indian consumer goods company.
+britannia-industries|P|Biscuits and dairy|CP|Indian food company offering biscuits, dairy and snacks.
+tata-group|P|Diversified businesses|BC|Indian business group working since 1868.
+aditya-birla-group|P|Diversified businesses|BC|Indian conglomerate in textiles, metals, cement, finance and telecoms.
+adani-group|P|Infrastructure and energy businesses|BC|Indian conglomerate in infrastructure and development.
+reliance-industries|P|Energy, petrochemicals and other businesses|BC|Indian private-sector corporation with petroleum refining and other businesses.
+berkshire-hathaway|S|Insurance and investment holdings|BC|American holding company based in Omaha.
+temasek|S|Investment|BV|Investment company headquartered in Singapore.
+mubadala|S|Sovereign investment|BV|Sovereign investor managing assets in the United Arab Emirates and abroad.
+shell|P|Oil, gas and petrochemicals|BCP|Global group of energy and petrochemical companies.
+nextera-energy|P|Electricity generation|BC|American energy company.
+tata-power|P|Electricity|BC|Indian power company.
+adani-green-energy|P|Renewable electricity|BP|Develops wind, solar and hybrid power in India.
+renew|P|Renewable electricity|BP|Renewable energy company with wind and solar assets.
+masdar|P|Renewable energy projects|BP|Renewable energy company based in the UAE.
+agl|P|Electricity and gas|BC|Australian energy company offering electricity, gas and solar.
+engie|P|Energy and energy services|BC|French energy group working on the energy transition.
+uber|P|Ride-hailing|CL|Platform for rides and deliveries.
+lyft|P|Ride-hailing|CL|American transportation network company.
+grab|P|Deliveries, mobility and payments app|CL|Southeast Asian app for deliveries, mobility and financial services.
+bolt|P|Mobility and delivery app|CL|App for rides, food and grocery delivery, and car and scooter rental.
+ola|P|Ride-hailing|CL|Indian app for booking cabs.
+alstom|P|Trains and rail systems|BF|Develops and markets integrated rail systems.
+keolis|S|Public transport operation|BGV|Designs and operates shared mobility services.
+transdev|S|Public transport operation|BGV|Operates bus, train and tram networks in 19 countries.
+leonardo|P|Aerospace and defence systems|BF|Italian defence, security and aerospace company.
+saab|P|Defence and security systems|BF|Provides defence and security products to governments and organisations.
+lockheed-martin|P|Aerospace and defence systems|BF|American security, defence and aerospace contractor.
+securitas|S|Security services|BV|Security solutions partner founded in 1934.
+anduril|P|Autonomous defence systems|BF|Builds autonomous systems and defence technology.
+reliance-jio|S|Mobile and broadband|BCV|Indian telecom network.
+deutsche-telekom|S|Mobile and fixed telecoms|BCV|German telecommunications company.
+at-and-t|S|Wireless and internet|BCV|American provider of wireless and internet service.
+verizon|S|Wireless and internet|BCV|American provider of wireless, internet, TV and phone services.
+singtel|S|Mobile, broadband and TV|BCV|Asian communications group based in Singapore.
+telstra|S|Mobile and broadband|BCV|Australian telecommunications company.
+e-and|S|Telecoms and technology investment|BCV|Global technology and investment group, formerly Etisalat.
+ericsson|P|Telecom network equipment|BP|Provides networks and 5G technology to service providers and enterprises.

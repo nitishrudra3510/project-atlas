@@ -9,7 +9,10 @@
     "typecheck": "tsc --noEmit -p tsconfig.json",
     "start": "node dist/server.js",
     "test": "vitest run",
-    "db:migrate": "tsx src/db/migrate.ts"
+    "test:integration": "vitest run src/test/integration",
+    "db:migrate": "tsx src/db/migrate.ts",
+    "db:import": "tsx src/db/import-research.ts",
+    "admin:create": "tsx src/db/create-admin.ts"
   },
   "dependencies": {
     "cors": "^2.8.5",

@@ -1,0 +1,217 @@
+# slug | P(roduct)/S(ervice) | offering | business-type codes | description written from the retrieved evidence | optional subcategory
+acumen|S|Impact investing|V|Non-profit impact investor that backs entrepreneurs building routes out of poverty.
+ashoka|S|Social entrepreneur network|V|Non-profit that builds a community of social entrepreneurs and change leaders.
+nfte|S|Entrepreneurship education|V|Non-profit that brings entrepreneurship education to learners and educators.
+techstars|S|Startup accelerator programs|V|Venture capital firm and startup accelerator that invests early in founders.
+seedcamp|S|Early-stage venture funding|V|Venture capital firm that supports founders from the earliest stage.
+startupbootcamp|S|Startup accelerator programs|V|Accelerator that supports early-stage technology founders through an international partner network.
+station-f|S|Startup campus and programs|V|Operates a large startup campus and business incubator in Paris.
+sosv|S|Deep-tech startup investment and programs|V|Venture capital firm that invests in deep-tech startups at pre-seed for human and planetary health.
+1871|S|Innovation hub membership|V|Innovation hub for startup founders, leaders, innovators and investors.
+gener8tor|S|Accelerator and corporate programs|V|Connects founders, artists, investors, universities and corporations through accelerators and events.
+wayra|S|Corporate venture capital|V|Telefónica's corporate venture capital and open innovation platform for technology startups.
+h-farm|S|Innovation campus|V|Campus between Treviso and Venice for innovation, education, startups and digital consultancy.
+t-hub|S|Startup enablement programs|V|Startup enabler in Hyderabad that connects founders with corporates, investors, government and academia.
+endeavor|S|Entrepreneur network|V|International non-profit network of entrepreneurs who are scaling their businesses.
+idealab|S|Company creation and incubation|V|Business incubator that creates and builds new technology companies.|venture-studios
+hub71|S|Startup ecosystem programs|V|Technology ecosystem for startups in Abu Dhabi that brings together enablers and investors.
+startup-chile|S|Startup accelerator programs|VG|Chilean accelerator that runs staged support programs for founders.
+makers-row|P|Manufacturing marketplace|M|Marketplace that connects buyers with verified U.S. manufacturers and lets them compare quotes.|startup-operations-platforms
+betaworks|S|Seed-stage venture funding|V|Product-focused seed-stage venture capital fund and startup studio.|venture-studios
+creative-destruction-lab|S|Science and technology startup program|V|Runs mentoring streams for science and technology startups in fields such as AI and agrifood.
+communitech|S|Technology company support programs|V|Non-profit that supports technology companies with programs, events, membership and workspace.
+villgro|S|Social enterprise incubation|V|Indian incubator for social enterprises in healthcare, agriculture, climate action and gender inclusion.
+legalzoom|S|Online business formation and legal services|BCV|Offers online legal services, from business formation to legal documents and trademarks.
+zenbusiness|P|Business formation platform|BV|Platform that helps people form an LLC and run a small business.
+indiafilings|S|Business registration and compliance services|BV|Indian platform for company registration, GST, income tax and other compliance services.
+crunchbase|P|Private company data platform|BS|Provides data, funding insights and predictions about private companies.
+mercury|P|Business banking for startups|B|Offers online business banking for startups and small businesses.
+brex|P|Spend management platform|BS|Finance platform that combines company cards, banking and expense management.
+ourcrowd|P|Startup investment platform|L|Platform through which investors access startups, late-stage companies and funds.
+seedblink|P|Venture investment and equity platform|L|European platform for startup fundraising, equity management and liquidity.
+industrious|S|Coworking and private offices|BV|Operates coworking spaces, private offices and suites with full service.
+awfis|S|Coworking and shared offices|BV|Operates coworking and shared office spaces across India.
+impact-hub|S|Entrepreneur communities and programs|V|Global network of entrepreneur communities working on social and environmental challenges.
+talent-garden|S|Coworking and digital skills training|V|Combines coworking spaces with a digital skills academy and corporate programs.
+betahaus|S|Coworking and event spaces|V|Berlin coworking operator, founded in 2009, with offices, event venues and meeting rooms.
+servcorp|S|Serviced and virtual offices|BV|Provides serviced offices, coworking space, virtual offices and meeting rooms.
+the-office-group|S|Flexible workspace|BV|Develops and operates flexible workspace with serviced offices across London and the UK.
+workspace-group|S|Flexible business space|BV|Owns and runs about 50 buildings in London that offer flexible business space.
+liquidspace|P|Flexible office marketplace|BM|Platform for booking flexible office space and managing workplace portfolios.
+astrolabs|S|Business expansion support|BV|Operating partner that helps companies establish themselves in Saudi Arabia and the UAE.|startup-formation-services
+rocket-internet|S|Company building and investment|V|German company that incubates and invests in internet and technology companies.
+pioneer-square-labs|S|Startup studio and venture fund|V|Startup studio and early-stage venture capital fund in Seattle.
+flagship-pioneering|S|Biotechnology company creation|V|American venture company that creates and funds new ventures.
+team8|S|Company building and venture capital|V|Israeli venture-creation and venture-capital fund that builds and invests in companies.
+fractal-analytics|S|AI and analytics consulting|BK|Delivers enterprise AI solutions, analytics and strategy to large companies.
+mu-sigma|S|Decision sciences and analytics|BK|Decision sciences and data analytics company that supports enterprise decision-making.
+sisense|P|Embedded analytics platform|BS|Provides AI-powered embedded analytics with pro-code, low-code and no-code options.
+endava|S|Software engineering services|BV|British company that combines engineering, AI-based delivery and industry expertise for businesses.
+softserve|S|Software development and consulting|BV|Software development and consulting company working in engineering services, cloud and DevOps.
+eleks|S|Software engineering outsourcing|BV|Provides full-cycle software engineering outsourcing, from ideation to finished products.
+n-ix|S|Software development services|BV|Software development company that serves organisations around the world.
+ciklum|S|Product and data engineering|BV|Provides software engineers, data scientists and consultants to build digital products.
+luxoft|S|Technology modernisation services|BV|Offers enterprise technology services, from modernising legacy systems to digital transformation.
+persistent-systems|S|Digital engineering services|BV|Digital engineering and AI services company.
+andela|S|AI engineering talent and delivery|BV|Helps enterprises adopt and deliver AI with engineering skills and teams.
+toptal|S|Freelance talent matching|BV|Connects businesses with freelance experts and teams for end-to-end projects.
+stx-next|S|Data, AI and cloud software development|BV|Software development company for financial services, industrial and technology clients.
+softeq|S|Embedded and IoT engineering|BV|Engineering company that builds connected products, embedded systems, IoT and robotics.
+sciencesoft|S|Software development services|BV|Software development company with projects in healthcare, insurance and investment.
+itransition|S|Software engineering services|BV|Has built, modernised and scaled digital solutions for organisations since 1998.
+crowdstrike|P|Cloud-native security platform|BS|Cybersecurity company whose cloud-native platform protects endpoints, cloud workloads and identities.
+palo-alto-networks|P|Network and cloud security|BP|Provides cybersecurity for networks, cloud workloads and hybrid workforces.
+check-point|P|Cyber security solutions|BP|Provides cyber security solutions to enterprises and governments.
+trend-micro|P|Enterprise cybersecurity platform|BP|Provides a cybersecurity platform with layered protection and risk exposure management.
+sophos|P|Cyber defence platform|BP|Provides cyber defence software and services for organisations.
+darktrace|P|AI cybersecurity platform|BP|Uses AI to interrupt cyber-attacks, including ransomware, e-mail phishing and cloud threats.
+bitdefender|P|Cybersecurity software|BCP|Cybersecurity software company offering threat prevention, detection and response.
+eset|P|Antivirus and internet security|BCP|Provides antivirus and internet security for home and business devices.
+rapid7|P|Security operations platform|BS|Provides a unified endpoint-to-cloud security platform with managed detection and response.
+withsecure|P|Cybersecurity for service providers|BP|Finnish cybersecurity company that serves managed service providers and their clients.
+zscaler|P|Zero trust cloud security|BS|Cloud security provider that helps businesses adopt zero trust.
+tenable|P|Exposure management|BP|Provides exposure and vulnerability management across IT, OT, cloud and identity.
+red-hat|P|Enterprise open source software|BP|Provides enterprise open source software, including Linux, cloud and container technologies.
+suse|P|Enterprise Linux and cloud software|BP|Provides open source software for enterprise servers, cloud infrastructure and storage.
+canonical|P|Enterprise open source platform|BP|London-based company that provides supported enterprise open source software.
+puppet|P|Infrastructure automation|BP|Infrastructure automation platform for configuration management, compliance and DevSecOps.
+circleci|P|Continuous integration platform|BS|Helps software teams validate, test and ship changes through automation.
+infosys|S|Digital services and consulting|BK|Indian multinational providing digital services and consulting.
+wipro|S|Technology services and consulting|BK|Technology services company that combines consulting and AI across design, engineering and operations.
+tata-consultancy-services|S|IT services and consulting|BK|Technology services company that helps enterprises scale AI, infrastructure and intelligence.
+hcltech|S|IT and engineering services|BV|IT services company working in AI, engineering, cloud and software across 60 countries.
+mphasis|S|Applied technology services|BV|Provides applied technology services and IT consulting.
+capgemini|S|Consulting and technology services|BK|French multinational in consulting, technology services and digital transformation.
+cgi|S|IT and business consulting|BK|IT and business consulting services firm established in 1976.
+sopra-steria|S|Digital services and consulting|BK|European company in consulting, digital services and software development.
+reply|S|Digital services|BK|Italian company that designs and implements digital services, technology and consulting solutions.
+softcat|S|IT infrastructure services|BV|Helps customers find, buy and run IT infrastructure technology.
+ncs|S|Technology services|BV|Singapore-based technology services company working in AI and digital resilience.
+bechtle|S|IT services and solutions|BV|German IT services company operating in Europe.
+adesso|S|IT consulting and software development|BK|Independent IT services company in the German-speaking region for consulting and software development.
+kyndryl|S|IT infrastructure management|BV|Designs, builds, manages and modernises mission-critical technology systems.
+computacenter|S|IT services for large organisations|BV|Supplies and supports information technology for large organisations.
+cdw|P|IT hardware, software and services|BR|Sells information technology products, expertise and services to organisations.
+robosoft-technologies|S|Digital experience engineering|BV|Combines strategy, design, engineering and AI to create connected digital experiences.
+browserstack|P|App and browser testing platform|BS|Gives instant access to browsers and real mobile devices for testing apps and websites.
+sauce-labs|P|Test automation platform|BS|Platform for testing web and mobile apps on real devices, browsers and emulators.
+tricentis|P|Automated testing software|BP|Provides automated software testing tools for Agile and DevOps teams.
+applause|S|Managed software testing|BV|Provides managed testing services for apps, websites and AI experiences.
+smartbear|P|Software quality tools|BP|Provides testing and API quality tools across the software development lifecycle.
+acquia|P|Digital experience platform|BS|Provides a cloud platform for building, delivering and optimising digital experiences.
+automattic|P|Web publishing software|BCP|Company behind web publishing and commerce software, working to make the web a better place.
+evil-martians|S|Design and engineering for products|BV|Engineering and design team that puts AI features into production for software companies.
+servicenow|P|Workflow automation platform|BS|Provides an AI platform that streamlines enterprise workflows for customers and employees.
+zendesk|P|Customer service platform|BS|Provides customer and employee service software with AI agents.
+intercom|P|Customer service platform|BS|Provides a helpdesk with an integrated AI agent for customer service.
+box|P|Cloud content management|BS|Provides intelligent content management for collaboration, workflow automation and data protection.
+docusign|P|Electronic signature and agreements|BS|Provides electronic signature and agreement management on one platform.
+dropbox|P|Cloud storage and file sharing|BCS|Provides cloud storage, syncing, signing and sharing of files.
+zuora|P|Subscription management platform|BS|Provides quote-to-cash and subscription management covering billing, payments and revenue.
+chargebee|P|Subscription billing platform|BS|Provides billing, pricing and revenue operations for subscription businesses.
+veeva-systems|P|Life sciences cloud software|BS|Provides industry cloud applications, data and consulting for life sciences.
+surveymonkey|P|Online survey platform|BCS|Provides online surveys and forms for feedback, market research and event registration.
+cloudflare|P|Internet security and performance network|BS|American company that provides internet infrastructure and website security.
+digitalocean|P|Cloud computing platform|BS|Provides cloud infrastructure for building and running applications and AI products.
+snowflake|P|Cloud data platform|BS|Provides a cloud data platform for data, analytics and AI workloads.
+fastly|P|Edge cloud platform|BS|Provides an edge cloud platform with content delivery, video delivery and security.
+akamai|P|Content delivery and cloud security|BP|Cybersecurity and cloud computing company known for its content delivery network.
+hetzner|P|Dedicated and cloud servers|BCP|Provides dedicated servers, cloud servers and web hosting from data centres in Germany and Finland.
+nutanix|P|Hybrid cloud infrastructure software|BP|Provides a unified platform to run applications and data across clouds.
+slack|P|Team messaging platform|BS|Work platform for managing projects, automating workflows and connecting teams.
+zoom|P|Video communications platform|BCS|Provides video meetings, chat, phone, webinars and contact centre tools.
+airtable|P|Collaborative app platform|BS|Platform for building workflows and apps with real-time collaboration.
+mattermost|P|Secure collaboration platform|BP|Collaboration platform for national security, cybersecurity and engineering teams.
+nextcloud|P|Self-hosted content collaboration|BP|Provides an open source content collaboration platform.
+zoho|P|Cloud business software suite|BS|Provides a software suite covering business needs from sales and marketing onward.
+pipedrive|P|Sales CRM|BS|Provides CRM and pipeline management software for sales teams.
+creatio|P|CRM and workflow platform|BS|Provides a CRM and workflow automation platform with AI agents.
+github|P|Software development platform|BCS|Platform where developers and businesses build software together.
+jetbrains|P|Software development tools|BP|Software vendor that creates development tools, including IntelliJ IDEA.
+postman|P|API development platform|BS|Provides a platform for building, testing and managing APIs.
+datadog|P|Cloud monitoring platform|BS|Provides monitoring for applications and infrastructure as a service.
+new-relic|P|Observability platform|BS|Provides an observability platform that correlates telemetry to isolate root causes.
+twilio|P|Communications APIs|BS|Provides APIs for SMS, voice, e-mail and conversational AI.
+vercel|P|Web deployment platform|BS|San Francisco-based cloud computing company providing infrastructure for web apps and agents.
+netlify|P|Web development platform|BS|American cloud company that lets people create, share and run web apps.
+mongodb|P|Document database platform|BP|Provides a database and data platform that scales across clouds.
+odoo|P|Open source business applications|BS|Provides open source ERP, CRM, e-commerce and content management applications.
+infor|P|Industry cloud software|BS|Provides enterprise software built for specific industries with cloud applications.
+epicor|P|ERP software|BS|Provides ERP software tailored to the needs of specific industries.
+sage|P|Accounting and payroll software|BS|British multinational providing software for money, accounting and payroll.
+acumatica|P|Cloud ERP|BS|Provides a cloud and mobile ERP business management system.
+visma|P|Business software|BS|Owns and develops companies that provide mission-critical business software.
+ramco-systems|P|ERP, payroll and aviation software|BS|Provides cloud ERP, global payroll, logistics and aviation maintenance software.
+tally-solutions|P|Business management software|BP|Provides TallyPrime business software for small and medium businesses in India.
+mailchimp|P|E-mail marketing platform|BS|Provides an e-mail and SMS marketing platform.
+klaviyo|P|E-mail and SMS marketing platform|BS|Provides a customer platform for e-mail and SMS marketing.
+braze|P|Customer engagement platform|BS|Provides a platform for real-time interactions between consumers and brands.
+activecampaign|P|Marketing automation|BS|Provides autonomous marketing software that handles e-mail, SMS and other channels.
+brevo|P|Customer engagement platform|BS|Provides e-mail and SMS marketing, automation, CRM and live chat.
+moengage|P|Customer engagement platform|BS|Provides an insights-led platform for cross-channel marketing.
+campaign-monitor|P|E-mail marketing platform|BS|Provides e-mail campaign and customer journey software.
+hootsuite|P|Social media management|BS|Provides social media scheduling, analytics and listening in one tool.
+getresponse|P|E-mail marketing and automation|BS|Provides e-mail marketing, landing page and automation software.
+asana|P|Work management platform|BS|Provides a platform to plan projects, complete tasks and automate workflows.
+clickup|P|Productivity and project software|BS|Provides one app for tasks, documents, goals and chat.
+wrike|P|Work management software|BS|Provides a work delivery platform for enterprises.
+basecamp|P|Project management software|BS|Provides one organised place to manage projects and client work.
+linear|P|Product development system|BS|Provides a system for planning and building software products.
+planview|P|Portfolio and work management|BS|Provides software to prioritise and manage enterprise projects, products and services.
+awin|P|Affiliate marketing platform|BL|Runs a global affiliate marketing platform for publishers and advertisers.
+cj-affiliate|P|Affiliate marketing network|BL|Operates an affiliate marketing network.
+skimlinks|P|Commerce content monetisation|BL|Platform that turns publishers' product links into affiliate revenue.
+clickbank|P|Affiliate marketplace|M|Retailer and affiliate marketplace connecting digital content creators with affiliate marketers.
+outbrain|P|Content advertising platform|BL|Advertising platform that helps advertisers reach audiences and publishers earn from content.
+taboola|P|Performance advertising platform|BL|Provides performance advertising for advertisers and engagement tools for publishers.
+the-trade-desk|P|Programmatic advertising platform|BL|Provides an omnichannel platform for buying digital advertising.
+criteo|P|Commerce advertising platform|BL|Provides advertising powered by AI and commerce data.
+inmobi|P|Mobile advertising technology|BL|Indian technology company working on mobile advertising and consumer experiences.
+magnite|P|Sell-side advertising platform|BL|Independent sell-side advertising company that helps publishers earn across formats, including CTV.
+media-net|P|Sell-side advertising platform|BL|Helps brands and publishers use programmatic advertising across screens.
+jcdecaux|S|Outdoor advertising|BV|French outdoor advertising company active in cities, airports and transport.
+clear-channel-outdoor|S|Billboard advertising|BV|Provides billboard advertising that helps brands reach audiences at scale.
+lamar-advertising|S|Outdoor advertising|BV|Provides print and digital billboards, airport displays and transit advertising.
+applovin|P|App advertising platform|BL|American company whose advertising solutions reach users in mobile games.
+openx|P|Supply-side advertising platform|BL|Operates a supply-side platform for programmatic advertising.
+digital-turbine|P|Mobile growth and monetisation|BL|Provides a platform for mobile user acquisition and monetisation.
+ooh-media|S|Out-of-home advertising|BV|Out-of-home media company in Australia and New Zealand.
+equativ|P|Media and advertising platform|BL|Provides an end-to-end media platform combining technology, consumer research and data.
+rtb-house|P|Retargeting and performance advertising|BL|Polish advertising company that runs personalised campaigns powered by deep learning.
+publicis-groupe|S|Marketing and communications services|BV|French marketing and communications group.
+stagwell|S|Marketing services|BV|American marketing group.
+digitas|S|Digital marketing|BV|Marketing, technology and digital agency that uses data, design and creativity.
+r-ga|S|Brand design and innovation|BV|Independent creative innovation company that designs brand systems.
+akqa|S|Design and innovation services|BV|Digital agency working in design, innovation and AI.
+bbdo|S|Advertising|BV|International advertising agency.
+tbwa|S|Advertising|BV|International creative and advertising agency.
+mccann|S|Advertising|BV|International advertising agency.
+grey|S|Advertising|BV|Advertising agency offering creative, social, digital, commerce and health marketing.
+wieden-kennedy|S|Advertising|BV|Independent American advertising agency with offices worldwide.
+droga5|S|Advertising|BV|American advertising agency.
+cheil-worldwide|S|Advertising and marketing|BV|South Korean advertising and marketing agency.
+72andsunny|S|Creative advertising|BV|Creative company with offices in Los Angeles, Brooklyn, Amsterdam and Sydney.
+bartle-bogle-hegarty|S|Advertising|BV|British advertising agency that creates brand campaigns.
+jung-von-matt|S|Creative marketing communications|BV|Independent European creative company for marketing communications across channels.
+appsflyer|P|Mobile measurement platform|BS|Provides marketing measurement, deep linking and data collaboration across devices.
+comscore|P|Audience measurement|BP|Provides independent cross-platform audience measurement and analytics.
+integral-ad-science|P|Media measurement|BP|Measures and optimises digital media for advertisers.
+branch|P|Mobile linking and measurement|BS|Provides deep linking, attribution and mobile measurement.
+mixpanel|P|Product analytics|BS|Provides product analytics, session replay, experiments and feature flags.
+optimizely|P|Experimentation and content platform|BS|Provides software to create and optimise digital experiences.
+iprospect|S|Digital media marketing|BV|Digital marketing agency that uses culture, content, data and technology.
+brainlabs|S|Performance media|BV|Media agency founded in London that offers paid search, paid social and SEO.
+adroll|P|Multichannel advertising platform|BS|Runs multichannel advertising and account-based marketing campaigns from one dashboard.
+performics|S|Performance marketing|BV|Performance marketing agency using data, technology and content.
+semrush|P|Search visibility platform|BS|Provides tools to measure and grow brand visibility across search and social.
+ahrefs|P|SEO and marketing platform|BS|Provides search and marketing data for SEO, content and social.
+moz|P|SEO software|BS|Provides software for SEO, content marketing and local search.
+conductor|P|Enterprise SEO platform|BS|Provides search intelligence, content and website monitoring for enterprises.
+similarweb|P|Digital market intelligence|BS|Provides market intelligence, competitive insights and consumer trend data.
+sistrix|P|SEO toolbox|BS|Provides an SEO analysis toolbox for professionals.
+yext|P|Brand visibility platform|BS|Provides software that manages brand data and discovery across search.
+we-are-social|S|Social media marketing|BV|Socially led creative agency with 1,300 people in 19 offices.
+buffer|P|Social media management|BCS|Provides tools to create and publish social media content.
+vaynermedia|S|Creative and media services|BV|Agency offering creative, media, social and influencer marketing.
+emplifi|P|Social media management platform|BS|Provides social media management software for marketing, commerce and care.
+meltwater|P|Media intelligence|BS|Provides media monitoring and social listening software.
