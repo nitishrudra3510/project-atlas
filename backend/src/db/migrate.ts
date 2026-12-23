@@ -1,7 +1,7 @@
 import { readFile } from "node:fs/promises";
 import type { PoolClient } from "pg";
 import { logger } from "../logger.js";
-import { listMigrationFiles } from "./migration-status.js";
+import { listMigrationFiles, listMigrationHistorySchemas, migrationHistoryTableAction } from "./migration-status.js";
 import { pool } from "./pool.js";
 
 const MIGRATION_LOCK_NAMESPACE = 1_666_889_540;
@@ -29,18 +29,21 @@ try {
   lockAcquired = true;
   await client.query("SET statement_timeout = 0");
 
-  await client.query(`
-    CREATE TABLE IF NOT EXISTS atlas_migrations (
-      name text PRIMARY KEY,
-      applied_at timestamptz NOT NULL DEFAULT now()
-    )
-  `);
+  const historyAction = migrationHistoryTableAction(await listMigrationHistorySchemas(client));
+  if (historyAction === "create") {
+    await client.query(`
+      CREATE TABLE public.atlas_migrations (
+        name text PRIMARY KEY,
+        applied_at timestamptz NOT NULL DEFAULT now()
+      )
+    `);
+  }
 
   const files = await listMigrationFiles();
 
   for (const name of files) {
     const alreadyApplied = await client.query(
-      "SELECT 1 FROM atlas_migrations WHERE name = $1",
+      "SELECT 1 FROM public.atlas_migrations WHERE name = $1",
       [name],
     );
     if (alreadyApplied.rowCount) continue;
@@ -49,7 +52,7 @@ try {
     await client.query("BEGIN");
     try {
       await client.query(sql);
-      await client.query("INSERT INTO atlas_migrations (name) VALUES ($1)", [name]);
+      await client.query("INSERT INTO public.atlas_migrations (name) VALUES ($1)", [name]);
       await client.query("COMMIT");
       logger.info({ migration: name }, "Applied database migration");
     } catch (error) {

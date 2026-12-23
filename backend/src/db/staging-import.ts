@@ -713,7 +713,7 @@ export function classifyReadOnlyPlanMigrationState(
 async function assertMigrations(client: PgClient, expected?: string[]): Promise<void> {
   const expectedNames = expected ?? await requiredMigrationNames();
   const result = await client.query<{ name: string; count: number }>(
-    "SELECT name, count(*)::int AS count FROM atlas_migrations GROUP BY name",
+    "SELECT name, count(*)::int AS count FROM public.atlas_migrations GROUP BY name",
   );
   validateMigrationHistory(result.rows, expectedNames);
 }
@@ -723,7 +723,7 @@ async function assertReadOnlyPlanMigrationState(
 ): Promise<{ hasProvenanceMigration: boolean; verifiedRange: "001-015" | "001-016" }> {
   const expected = await requiredMigrationNames();
   const result = await client.query<{ name: string; count: number }>(
-    "SELECT name, count(*)::int AS count FROM atlas_migrations GROUP BY name",
+    "SELECT name, count(*)::int AS count FROM public.atlas_migrations GROUP BY name",
   );
   return classifyReadOnlyPlanMigrationState(result.rows, expected);
 }
@@ -742,7 +742,7 @@ async function applyProvenanceMigration(client: PgClient, target: StagingTarget)
 
   await assertStagingIdentity(client, target);
   const history = await client.query<{ name: string; count: number }>(
-    "SELECT name, count(*)::int AS count FROM atlas_migrations GROUP BY name",
+    "SELECT name, count(*)::int AS count FROM public.atlas_migrations GROUP BY name",
   );
   const alreadyApplied = history.rows.some((row) => row.name === PROVENANCE_MIGRATION);
   if (alreadyApplied) {
@@ -762,7 +762,7 @@ async function applyProvenanceMigration(client: PgClient, target: StagingTarget)
     await client.query(sql);
     await assertStagingIdentity(client, target);
     await assertMigrations(client, base);
-    await client.query("INSERT INTO atlas_migrations (name) VALUES ($1)", [PROVENANCE_MIGRATION]);
+    await client.query("INSERT INTO public.atlas_migrations (name) VALUES ($1)", [PROVENANCE_MIGRATION]);
     await assertWritePreconditions(client, target);
     await client.query("COMMIT");
     return true;

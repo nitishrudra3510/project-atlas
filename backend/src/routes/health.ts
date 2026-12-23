@@ -1,5 +1,9 @@
 import { Router } from "express";
-import { findPendingMigrations, listMigrationFiles } from "../db/migration-status.js";
+import {
+  inspectMigrationHistory,
+  listMigrationFiles,
+  type MigrationHistoryInspection,
+} from "../db/migration-status.js";
 import { pool } from "../db/pool.js";
 import { logger } from "../logger.js";
 
@@ -35,19 +39,67 @@ healthRouter.get("/ready", async (_request, response) => {
     return;
   }
 
-  let pending: string[];
+  let migrationHistory: MigrationHistoryInspection;
   try {
-    pending = await findPendingMigrations(pool, await migrationFiles());
+    migrationHistory = await inspectMigrationHistory(pool, await migrationFiles());
   } catch (error) {
     logger.warn({ err: error }, "Readiness check could not verify the migration history");
-    response.status(503).json({ status: "not_ready", database: "connected", migrations: "unverified" });
+    response.status(503).json({
+      status: "not_ready",
+      database: "connected",
+      migrations: "unverified",
+      migration_history: "unverified",
+    });
     return;
   }
 
-  if (pending.length > 0) {
-    logger.warn({ pendingMigrations: pending }, "Readiness check found pending database migrations");
-    response.status(503).json({ status: "not_ready", database: "connected", migrations: "pending", pending_migrations: pending.length });
+  const searchPathMismatch = Boolean(
+    migrationHistory.diagnostics.publicMigrationTable &&
+      !migrationHistory.diagnostics.resolvedMigrationTable,
+  );
+
+  if (migrationHistory.status === "not_found") {
+    logger.warn({ migrationHistory: migrationHistory.diagnostics }, "Readiness check could not find public.atlas_migrations");
+    response.status(503).json({
+      status: "not_ready",
+      database: "connected",
+      migrations: "unverified",
+      migration_history: "not_found",
+    });
     return;
   }
-  response.status(200).json({ status: "ready", database: "connected", migrations: "current" });
+
+  if (migrationHistory.status === "wrong_schema") {
+    logger.warn({
+      schemas: migrationHistory.schemas,
+      migrationHistory: migrationHistory.diagnostics,
+    }, "Readiness check found atlas_migrations outside the public schema");
+    response.status(503).json({
+      status: "not_ready",
+      database: "connected",
+      migrations: "unverified",
+      migration_history: "wrong_schema",
+    });
+    return;
+  }
+
+  if (migrationHistory.status === "pending") {
+    logger.warn({ pendingMigrations: migrationHistory.pendingMigrations }, "Readiness check found pending database migrations");
+    response.status(503).json({
+      status: "not_ready",
+      database: "connected",
+      migrations: "pending",
+      migration_history: "public",
+      search_path_mismatch: searchPathMismatch,
+      pending_migrations: migrationHistory.pendingMigrations.length,
+    });
+    return;
+  }
+  response.status(200).json({
+    status: "ready",
+    database: "connected",
+    migrations: "current",
+    migration_history: "public",
+    search_path_mismatch: searchPathMismatch,
+  });
 });

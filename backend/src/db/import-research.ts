@@ -64,7 +64,7 @@ async function assertTarget(client: PoolClient, expected: string) {
     throw new Error(`Connected to database '${actual}', expected '${expected}'. Nothing was changed.`);
   }
   const applied = await client.query<{ name: string }>(
-    "SELECT name FROM atlas_migrations WHERE name = ANY($1::text[])",
+    "SELECT name FROM public.atlas_migrations WHERE name = ANY($1::text[])",
     [REQUIRED_MIGRATIONS],
   ).catch(() => ({ rows: [] as { name: string }[] }));
   const missing = REQUIRED_MIGRATIONS.filter((name) => !applied.rows.some((row) => row.name === name));

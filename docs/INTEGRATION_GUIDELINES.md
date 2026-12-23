@@ -95,12 +95,12 @@ Store it in your secret manager. Do not commit `.env`; `.gitignore` excludes it.
 
 **Migrations.**
 
-- **Files:** `database/migrations/001_…sql` to `015_…sql` in the current repository. They are applied in file-name order, and each runs in its own transaction with a row added to `atlas_migrations`.
+- **Files:** `database/migrations/001_…sql` to `016_…sql` in the current repository. They are applied in file-name order, and each runs in its own transaction with a row added to `public.atlas_migrations`.
 - **Locking:** `npm run db:migrate --workspace backend -- --database <expected-database-name>` holds a PostgreSQL advisory lock, so two runners cannot overlap. The runner compares the expected name with `current_database()` before writing.
 - **What it applies:** every pending file. It has no "up to" or dry-run option, so review new files before running it.
 - **Applied files:** never edit or delete one; add a new numbered file instead.
 
-**Run migrations before routing traffic.** The API does not apply migrations or reject startup when they are pending. `GET /api/health/ready` checks database connectivity and compares the files shipped with the running code to `atlas_migrations`. It returns `503` with `"migrations": "pending"` when files are missing from the history, or `"migrations": "unverified"` if it cannot read the history. It never applies migrations and does not compare checksums of already-recorded files. Two earlier outages were caused by missing migrations:
+**Run migrations before routing traffic.** The API does not apply migrations or reject startup when they are pending. `GET /api/health/ready` checks database connectivity and compares the files shipped with the running code to `public.atlas_migrations`, independent of `search_path`. It returns `503` with `"migrations": "pending"` when files are missing from the public history, `"migration_history": "not_found"` when no table exists, or `"migration_history": "wrong_schema"` when the table exists outside (or alongside) public. It never applies migrations or creates a history table and does not compare checksums of already-recorded files. Two earlier outages were caused by missing migrations:
 
 | Database state | Symptom |
 |---|---|
@@ -113,7 +113,7 @@ Use `/api/health/ready` as the deployment readiness probe; pending migration fil
 # Lists migration files not recorded in the database (and the reverse). No output = in sync.
 comm -3 <(ls database/migrations | grep -E '^[0-9]+_.+\.sql$' | sort) \
         <(psql --no-psqlrc --tuples-only --no-align --dbname="service=atlas" \
-            --command="SELECT name FROM atlas_migrations ORDER BY name" | sort)
+            --command="SELECT name FROM public.atlas_migrations ORDER BY name" | sort)
 ```
 
 Use a libpq service file or passfile rather than a password on the command line. A read-only role is enough for this check.
@@ -224,7 +224,8 @@ Neither endpoint checks authentication configuration; no runtime CSV path is req
 |---|---|---|
 | API exits at start with `Invalid environment configuration` | Missing or invalid variable (for example `AUTH_TOKEN_SECRET` in production, `TRUST_PROXY=true` without CIDRs) | Read the message; it names the variable, not its value |
 | `/api/health/ready` returns 503 with `"database": "unavailable"` | Database unreachable, wrong URL, TLS mismatch | `psql --dbname="service=atlas" -c "select 1"`; check `DATABASE_SSL` |
-| `/api/health/ready` returns 503 with `"migrations": "pending"` or `"unverified"` | Migrations not applied (company list, filters or login would fail with 500) | Server log lists the missing files; verify the target, back it up, then run `npm run db:migrate --workspace backend -- --database <expected-database-name>` |
+| `/api/health/ready` returns 503 with `"migrations": "pending"` | Migrations not applied | Server log lists the missing files; verify the target, back it up, then run `npm run db:migrate --workspace backend -- --database <expected-database-name>` |
+| `/api/health/ready` returns `"migration_history": "not_found"` or `"wrong_schema"` | No public history table, or history is outside/duplicated across schemas | Inspect `current_schema()`, `search_path`, `to_regclass('atlas_migrations')`, `to_regclass('public.atlas_migrations')`, and `pg_tables`. Do not rerun or recreate migration history until its location is confirmed. |
 | Login returns 503 `AUTH_NOT_CONFIGURED` | No `AUTH_TOKEN_SECRET` | Set it and restart |
 | Login 401 with correct password | Account inactive, wrong database, or password changed | Confirm `DATABASE_URL` points at the database where the account was created; accounts do not carry over between databases |
 | Login 429 | Rate limit reached | Wait for `Retry-After`. Behind a proxy without `TRUSTED_PROXY_CIDRS`, every user shares the proxy's IP counter |
@@ -240,7 +241,7 @@ Never paste `.env` contents, connection strings or tokens into tickets or logs.
 - [ ] `.env` (or process environment) sets `DATABASE_URL`, `AUTH_TOKEN_SECRET` (32+ characters) and `NODE_ENV`; no secret appears in the repository, the frontend bundle or `VITE_` variables.
 - [ ] A backup exists and has been restored into a separate database successfully.
 - [ ] `npm run db:migrate --workspace backend -- --database <expected-database-name>` completed after a read-only identity check and backup.
-- [ ] `GET /api/health` → 200 and `GET /api/health/ready` → 200 `{"status":"ready","database":"connected","migrations":"current"}`.
+- [ ] `GET /api/health` → 200 and `GET /api/health/ready` → 200 with `"migrations":"current"` and `"migration_history":"public"`.
 - [ ] `GET /api/companies` returns the expected `pagination.total`; this equals `SELECT count(*) FROM companies`.
 - [ ] A search (`?q=`), a filter (`?industry=` and `?country=` together), a sort and the last page return results consistent with the database.
 - [ ] `GET /api/companies/<id>` returns a full profile; an unknown ID returns 404.

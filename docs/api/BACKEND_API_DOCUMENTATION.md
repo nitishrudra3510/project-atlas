@@ -259,16 +259,18 @@ Liveness only; it does not query PostgreSQL. Returns `200` with `{ "status": "ok
 
 #### `GET /api/health/ready`
 
-Read-only. Runs `SELECT 1`, then compares the migration files shipped with the code (`database/migrations/`) with `atlas_migrations`. It never applies migrations.
+Read-only. Runs `SELECT 1`, inspects the active PostgreSQL schema/search path and every schema containing `atlas_migrations`, then compares the migration files shipped with the code (`database/migrations/`) with `public.atlas_migrations`. It never applies migrations or creates migration history.
 
 | Situation | Status | Body |
 |---|---|---|
-| Connected, every shipped migration recorded | `200` | `{ "status": "ready", "database": "connected", "migrations": "current" }` |
-| Connected, migrations missing | `503` | `{ "status": "not_ready", "database": "connected", "migrations": "pending", "pending_migrations": <count> }` |
-| Connected, migration history cannot be read (for example no `atlas_migrations` table) | `503` | `{ "status": "not_ready", "database": "connected", "migrations": "unverified" }` |
+| Connected, public history table found and every shipped migration recorded | `200` | `{ "status": "ready", "database": "connected", "migrations": "current", "migration_history": "public", "search_path_mismatch": <boolean> }` |
+| Connected, public history table found but migrations are missing | `503` | `{ "status": "not_ready", "database": "connected", "migrations": "pending", "migration_history": "public", "search_path_mismatch": <boolean>, "pending_migrations": <count> }` |
+| Connected, no migration history table exists | `503` | `{ "status": "not_ready", "database": "connected", "migrations": "unverified", "migration_history": "not_found" }` |
+| Connected, history exists only outside `public` or in multiple schemas | `503` | `{ "status": "not_ready", "database": "connected", "migrations": "unverified", "migration_history": "wrong_schema" }` |
+| Connected, migration history query failed | `503` | `{ "status": "not_ready", "database": "connected", "migrations": "unverified", "migration_history": "unverified" }` |
 | PostgreSQL unavailable | `503` | `{ "status": "not_ready", "database": "unavailable" }` |
 
-The names of missing migrations are written to the server log, not returned. A database with migrations newer than the code is reported ready. This route has a direct response shape rather than the common `data`/`error` envelope.
+The names of missing migrations and schema diagnostics are written to the server log, not returned. `search_path_mismatch` reports that `public.atlas_migrations` exists but an unqualified lookup would not resolve it. A database with migrations newer than the code is reported ready. This route has a direct response shape rather than the common `data`/`error` envelope.
 
 ## 4. Administrator and company-management endpoints
 

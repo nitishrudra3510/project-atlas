@@ -1,111 +1,28 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-23T08:41:43.731Z",
-  "status": "planned",
+  "generated_at": "2026-12-23T09:36:24.637Z",
+  "status": "blocked",
   "target": {
     "database": "neondb",
     "hostname": "ep-lucky-hall-bookhsq4.c-11.us-east-2.aws.neon.tech"
   },
   "database": {
-    "connected": true,
-    "identity_verified": true,
-    "tls_verified": true,
-    "migrations_verified": true,
-    "migration_state": "001-015",
-    "public_table_count": 20,
-    "provenance_exception_table_exists": false,
-    "counts": {
-      "industries": 0,
-      "subcategories": 0,
-      "research_sources": 0,
-      "companies": 0,
-      "company_subcategories": 0,
-      "company_profiles": 0,
-      "company_business_types": 0,
-      "company_locations": 0,
-      "products_services": 0,
-      "company_contacts": 0,
-      "company_source_evidence": 0,
-      "company_field_evidence": 0,
-      "company_verifications": 0,
-      "admin_users": 0,
-      "admin_company_drafts": 0,
-      "admin_company_imports": 0,
-      "admin_company_import_rows": 0
-    },
-    "integrity_checks": [
-      {
-        "name": "companies_without_profile",
-        "violations": 0
-      },
-      {
-        "name": "companies_without_exactly_one_primary_classification",
-        "violations": 0
-      },
-      {
-        "name": "classification_industry_mismatch",
-        "violations": 0
-      },
-      {
-        "name": "classification_evidence_without_same_company_source_evidence",
-        "violations": 0
-      },
-      {
-        "name": "sources_without_company_evidence",
-        "violations": 0
-      },
-      {
-        "name": "sources_linked_to_multiple_companies",
-        "violations": 0
-      },
-      {
-        "name": "field_evidence_without_same_company_source_evidence",
-        "violations": 0
-      },
-      {
-        "name": "verification_without_same_company_source_evidence",
-        "violations": 0
-      },
-      {
-        "name": "verified_verification_without_timestamp",
-        "violations": 0
-      },
-      {
-        "name": "verified_company_without_verified_history",
-        "violations": 0
-      },
-      {
-        "name": "verified_identity_without_accessed_evidence",
-        "violations": 0
-      },
-      {
-        "name": "locations_without_field_evidence",
-        "violations": 0
-      },
-      {
-        "name": "offerings_without_field_evidence",
-        "violations": 0
-      },
-      {
-        "name": "contacts_without_field_evidence",
-        "violations": 0
-      },
-      {
-        "name": "verified_field_evidence_without_audit",
-        "violations": 0
-      },
-      {
-        "name": "unvalidated_foreign_keys",
-        "violations": 0
-      }
-    ]
+    "connected": false,
+    "identity_verified": false,
+    "tls_verified": false,
+    "migrations_verified": false,
+    "migration_state": "unverified",
+    "public_table_count": null,
+    "provenance_exception_table_exists": null,
+    "counts": null,
+    "integrity_checks": []
   },
   "import_readiness": {
-    "status": "migration_016_required",
+    "status": "unverified",
     "can_apply": false,
-    "message": "Migration 016 is not applied and is required before import. 5 provenance exception records are awaiting their dedicated table; they are not stored.",
-    "migration_016_applied": false,
-    "exception_table_exists": false,
+    "message": null,
+    "migration_016_applied": null,
+    "exception_table_exists": null,
     "pending_exception_records": 5
   },
   "prior_user_confirmed_preflight": null,
@@ -180,9 +97,9 @@
     {
       "table": "industries",
       "source_rows": 20,
-      "existing_rows": 0,
+      "existing_rows": null,
       "identical_rows": 0,
-      "proposed_inserts": 20,
+      "proposed_inserts": null,
       "inserted_rows": null,
       "final_rows": null,
       "conflicting_rows": 0
@@ -190,9 +107,9 @@
     {
       "table": "subcategories",
       "source_rows": 178,
-      "existing_rows": 0,
+      "existing_rows": null,
       "identical_rows": 0,
-      "proposed_inserts": 178,
+      "proposed_inserts": null,
       "inserted_rows": null,
       "final_rows": null,
       "conflicting_rows": 0
@@ -200,9 +117,9 @@
     {
       "table": "research_sources",
       "source_rows": 3578,
-      "existing_rows": 0,
+      "existing_rows": null,
       "identical_rows": 0,
-      "proposed_inserts": 3578,
+      "proposed_inserts": null,
       "inserted_rows": null,
       "final_rows": null,
       "conflicting_rows": 0
@@ -210,9 +127,9 @@
     {
       "table": "companies",
       "source_rows": 1001,
-      "existing_rows": 0,
+      "existing_rows": null,
       "identical_rows": 0,
-      "proposed_inserts": 1001,
+      "proposed_inserts": null,
       "inserted_rows": null,
       "final_rows": null,
       "conflicting_rows": 0
@@ -220,9 +137,9 @@
     {
       "table": "company_subcategories",
       "source_rows": 1003,
-      "existing_rows": 0,
+      "existing_rows": null,
       "identical_rows": 0,
-      "proposed_inserts": 1003,
+      "proposed_inserts": null,
       "inserted_rows": null,
       "final_rows": null,
       "conflicting_rows": 0
@@ -230,9 +147,9 @@
     {
       "table": "company_profiles",
       "source_rows": 1001,
-      "existing_rows": 0,
+      "existing_rows": null,
       "identical_rows": 0,
-      "proposed_inserts": 1001,
+      "proposed_inserts": null,
       "inserted_rows": null,
       "final_rows": null,
       "conflicting_rows": 0
@@ -240,9 +157,9 @@
     {
       "table": "company_business_types",
       "source_rows": 1977,
-      "existing_rows": 0,
+      "existing_rows": null,
       "identical_rows": 0,
-      "proposed_inserts": 1977,
+      "proposed_inserts": null,
       "inserted_rows": null,
       "final_rows": null,
       "conflicting_rows": 0
@@ -250,9 +167,9 @@
     {
       "table": "company_locations",
       "source_rows": 1112,
-      "existing_rows": 0,
+      "existing_rows": null,
       "identical_rows": 0,
-      "proposed_inserts": 1112,
+      "proposed_inserts": null,
       "inserted_rows": null,
       "final_rows": null,
       "conflicting_rows": 0
@@ -260,9 +177,9 @@
     {
       "table": "products_services",
       "source_rows": 1098,
-      "existing_rows": 0,
+      "existing_rows": null,
       "identical_rows": 0,
-      "proposed_inserts": 1098,
+      "proposed_inserts": null,
       "inserted_rows": null,
       "final_rows": null,
       "conflicting_rows": 0
@@ -270,9 +187,9 @@
     {
       "table": "company_contacts",
       "source_rows": 268,
-      "existing_rows": 0,
+      "existing_rows": null,
       "identical_rows": 0,
-      "proposed_inserts": 268,
+      "proposed_inserts": null,
       "inserted_rows": null,
       "final_rows": null,
       "conflicting_rows": 0
@@ -280,9 +197,9 @@
     {
       "table": "company_source_evidence",
       "source_rows": 5187,
-      "existing_rows": 0,
+      "existing_rows": null,
       "identical_rows": 0,
-      "proposed_inserts": 5187,
+      "proposed_inserts": null,
       "inserted_rows": null,
       "final_rows": null,
       "conflicting_rows": 0
@@ -290,19 +207,9 @@
     {
       "table": "company_field_evidence",
       "source_rows": 8894,
-      "existing_rows": 0,
+      "existing_rows": null,
       "identical_rows": 0,
-      "proposed_inserts": 8894,
-      "inserted_rows": null,
-      "final_rows": null,
-      "conflicting_rows": 0
-    },
-    {
-      "table": "company_verifications",
-      "source_rows": 3578,
-      "existing_rows": 0,
-      "identical_rows": 0,
-      "proposed_inserts": 3578,
+      "proposed_inserts": null,
       "inserted_rows": null,
       "final_rows": null,
       "conflicting_rows": 0
@@ -310,6 +217,16 @@
     {
       "table": "company_field_evidence_provenance_exceptions",
       "source_rows": 5,
+      "existing_rows": null,
+      "identical_rows": 0,
+      "proposed_inserts": null,
+      "inserted_rows": null,
+      "final_rows": null,
+      "conflicting_rows": 0
+    },
+    {
+      "table": "company_verifications",
+      "source_rows": 3578,
       "existing_rows": null,
       "identical_rows": 0,
       "proposed_inserts": null,
@@ -329,5 +246,5 @@
   },
   "conflicts": [],
   "row_failures": [],
-  "blocker": "Migration 016 is not applied and is required before import. 5 provenance exception records are awaiting their dedicated table; they are not stored."
+  "blocker": "Staging PostgreSQL connection failed (ENOTFOUND); credentials suppressed."
 }

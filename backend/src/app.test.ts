@@ -4,7 +4,7 @@ import request from "supertest";
 import { app } from "./app.js";
 import { issueAccessToken } from "./auth/token.js";
 import { config } from "./config.js";
-import { listMigrationFiles } from "./db/migration-status.js";
+import { listMigrationFiles, MIGRATION_HISTORY_DIAGNOSTICS_QUERY } from "./db/migration-status.js";
 import { pool } from "./db/pool.js";
 import { adminRouter } from "./routes/admin.js";
 import { authRouter } from "./routes/auth.js";
@@ -63,13 +63,39 @@ describe("API foundation", () => {
   });
 
   describe("readiness", () => {
-    /** Answers `SELECT 1` and the migration history; records every statement sent. */
-    const database = (history: () => string[]) => {
+    /** Answers the connection, migration-table catalog, and public history queries. */
+    const database = (
+      history: () => string[],
+      schemas: () => string[] = () => ["public"],
+      currentSchema: () => string | null = () => "public",
+      searchPath: () => string = () => '"$user", public',
+    ) => {
       const statements: string[] = [];
       vi.spyOn(pool, "query").mockImplementation((async (text: string) => {
         statements.push(text);
         if (text === "SELECT 1") return result([{ "?column?": 1 }]);
-        return result(history().map((name) => ({ name })));
+        if (text === MIGRATION_HISTORY_DIAGNOSTICS_QUERY) {
+          const foundSchemas = schemas();
+          const visibleSchemas = new Set(searchPath().split(",").map((schema) => schema.trim().replaceAll('"', "")));
+          const resolvedSchema = foundSchemas.find((schema) => visibleSchemas.has(schema));
+          return result([{
+            database_name: "atlas_test",
+            database_user: "test",
+            current_schema: currentSchema(),
+            search_path: searchPath(),
+            resolved_migration_table: resolvedSchema
+              ? resolvedSchema === "public" ? "atlas_migrations" : `${resolvedSchema}.atlas_migrations`
+              : null,
+            public_migration_table: foundSchemas.includes("public")
+              ? visibleSchemas.has("public") ? "atlas_migrations" : "public.atlas_migrations"
+              : null,
+            schemas: foundSchemas,
+          }]);
+        }
+        if (text === "SELECT name FROM public.atlas_migrations") {
+          return result(history().map((name) => ({ name })));
+        }
+        throw new Error(`Unexpected readiness query: ${text}`);
       }) as never);
       return statements;
     };
@@ -80,8 +106,32 @@ describe("API foundation", () => {
       const statements = database(() => shipped);
       const response = await request(app).get("/api/health/ready");
       expect(response.status).toBe(200);
-      expect(response.body).toEqual({ status: "ready", database: "connected", migrations: "current" });
-      expect(statements).toEqual(["SELECT 1", "SELECT name FROM atlas_migrations"]);
+      expect(response.body).toEqual({
+        status: "ready",
+        database: "connected",
+        migrations: "current",
+        migration_history: "public",
+        search_path_mismatch: false,
+      });
+      expect(statements).toEqual([
+        "SELECT 1",
+        MIGRATION_HISTORY_DIAGNOSTICS_QUERY,
+        "SELECT name FROM public.atlas_migrations",
+      ]);
+    });
+
+    it("uses public history when the current search_path excludes public", async () => {
+      const shipped = await listMigrationFiles();
+      database(() => shipped, () => ["public"], () => "tenant", () => "tenant");
+      const response = await request(app).get("/api/health/ready");
+      expect(response.status).toBe(200);
+      expect(response.body).toEqual({
+        status: "ready",
+        database: "connected",
+        migrations: "current",
+        migration_history: "public",
+        search_path_mismatch: true,
+      });
     });
 
     it("is not ready while a shipped migration is missing from the history", async () => {
@@ -89,17 +139,40 @@ describe("API foundation", () => {
       database(() => shipped.slice(0, -1));
       const response = await request(app).get("/api/health/ready");
       expect(response.status).toBe(503);
-      expect(response.body).toEqual({ status: "not_ready", database: "connected", migrations: "pending", pending_migrations: 1 });
+      expect(response.body).toEqual({
+        status: "not_ready",
+        database: "connected",
+        migrations: "pending",
+        migration_history: "public",
+        search_path_mismatch: false,
+        pending_migrations: 1,
+      });
       expect(JSON.stringify(response.body)).not.toContain(".sql");
     });
 
-    it("is not ready when the migration history cannot be read", async () => {
-      database(() => {
-        throw Object.assign(new Error('relation "atlas_migrations" does not exist'), { code: "42P01" });
-      });
+    it("distinguishes a missing migration history table", async () => {
+      database(() => [], () => []);
       const response = await request(app).get("/api/health/ready");
       expect(response.status).toBe(503);
-      expect(response.body).toEqual({ status: "not_ready", database: "connected", migrations: "unverified" });
+      expect(response.body).toEqual({
+        status: "not_ready",
+        database: "connected",
+        migrations: "unverified",
+        migration_history: "not_found",
+      });
+    });
+
+    it("refuses to treat a history table in another schema as applied", async () => {
+      const statements = database(() => [], () => ["atlas"]);
+      const response = await request(app).get("/api/health/ready");
+      expect(response.status).toBe(503);
+      expect(response.body).toEqual({
+        status: "not_ready",
+        database: "connected",
+        migrations: "unverified",
+        migration_history: "wrong_schema",
+      });
+      expect(statements).toHaveLength(2);
     });
 
     it("still reports an unavailable database without checking migrations", async () => {

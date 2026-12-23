@@ -310,9 +310,11 @@ The meaning of each level is in the [verification methodology](../../research/re
 ## Migration and data policy
 
 Run `npm run db:migrate --workspace backend -- --database <expected-database-name>` after setting `DATABASE_URL`. The runner refuses to run without the expected database name and independently compares it with `SELECT current_database()` before acquiring its migration lock or writing anything. It:
-- creates `atlas_migrations`;
+- creates `public.atlas_migrations` only when no history table exists in any schema;
 - applies each ordered SQL file in its own transaction;
 - records each successful migration.
+
+The runner and readiness check always use `public.atlas_migrations`, independent of `search_path`. If a history table exists only in another schema, or duplicate history tables exist across schemas, the runner refuses to create or use a second history table; resolve that state explicitly. The readiness check never creates migration history.
 
 Add new numbered migrations rather than editing migrations already applied to shared environments.
 
