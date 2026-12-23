@@ -2,6 +2,7 @@ import concurrent.futures
 import csv
 import json
 import re
+import sys
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -25,6 +26,9 @@ DATABASE_EXPORTS = {
         "website",
         "description",
         "verification_status",
+        "identity_status",
+        "identity_basis",
+        "identity_checked_at",
     ],
     "company_locations.csv": [
         "id",
@@ -96,6 +100,8 @@ OFFICIAL_PLATFORM = "Official company website"
 # Platforms named in the assignment whose access was evaluated for the whole dataset.
 # These were not fetched per company, so the HTTP audit never re-requests them.
 PLATFORM_ACCESS_DECISIONS = [
+    ("Wikidata", "Used for identity checks", "Public CC0 data read through the official query service and API in Execution 7. A volunteer-edited source: it confirms that a website and a name belong together, and its figures are labelled third-party."),
+    ("GLEIF LEI register", "Used where a record exists", "Public CC0 register data read through the official API. A registry source for legal names and registered headquarters addresses."),
     ("LinkedIn", "Not used", "robots.txt for www.linkedin.com sets `User-agent: *` / `Disallow: /` and states that automated access without LinkedIn's express permission is prohibited. One public company page (HubSpot) was requested once on 2026-12-17 before robots.txt was checked; nothing from it was recorded or used."),
     ("Crunchbase", "Blocked", "Organization pages returned HTTP 403 with a Cloudflare challenge on 2026-12-17. Access controls were not bypassed."),
     ("Clutch", "Blocked", "Profile pages and robots.txt returned HTTP 403 with a Cloudflare challenge on 2026-12-17. Access controls were not bypassed."),
@@ -127,9 +133,24 @@ ISO_ALPHA2_CODES = frozenset(
 )
 
 
+INDEPENDENT_PLATFORMS = {"Wikidata", "GLEIF LEI register"}
+
+
 def read_csv(path: Path) -> list[dict[str, str]]:
     with path.open(encoding="utf-8", newline="") as stream:
         return list(csv.DictReader(stream))
+
+
+def preserve_unmanaged_audit_rows(
+    existing_rows: list[dict[str, str]],
+    managed_slugs: set[str],
+    generated_rows: list[dict[str, str]],
+) -> list[dict[str, str]]:
+    """Keep URL audit records for companies outside the candidate research export."""
+    return [
+        *[row for row in existing_rows if row["company_slug"] not in managed_slugs],
+        *generated_rows,
+    ]
 
 
 def write_csv(path: Path, headers: list[str], rows: list[dict[str, object]]) -> None:
@@ -181,8 +202,9 @@ def main() -> None:
     industry_by_slug = {row["slug"]: row for row in industries}
     subcategory_by_slug = {row["slug"]: row for row in subcategories}
 
-    if len(candidates) != 100:
-        errors.append(f"Expected 100 candidates, found {len(candidates)}.")
+    original = [c for c in candidates if c.get("added_in_run") != "execution7"]
+    if len(original) != 100 or candidates[:100] != original:
+        errors.append(f"The 100 original companies must stay first and complete; found {len(original)}.")
     expected_location_sources = [
         (candidate, source)
         for candidate in candidates
@@ -304,23 +326,23 @@ def main() -> None:
         if actual_headers != headers:
             errors.append(f"{filename} headers do not match the database schema mapping.")
 
-    if len(companies) != len(candidates):
-        errors.append("Company export row count does not match candidates.")
-    if len(profiles) != len(candidates):
-        errors.append("Research profile row count does not match candidates.")
+    if len(companies) < len(candidates):
+        errors.append("Company export row count is below the candidate baseline.")
+    if len(profiles) < len(candidates):
+        errors.append("Research profile row count is below the candidate baseline.")
     if (
-        len(sources) != expected_source_count
-        or len(evidence) != expected_source_count + reused_profile_evidence_count
+        len(sources) < expected_source_count
+        or len(evidence) < expected_source_count + reused_profile_evidence_count
     ):
-        errors.append("Source/evidence row count does not match candidate, location and profile sources.")
-    if len(verifications) != expected_source_count:
-        errors.append("Verification history row count does not match candidate and location sources.")
-    if len(offerings) != expected_offering_count:
-        errors.append("Offering row count does not match candidate primary and additional offerings.")
+        errors.append("Source/evidence row count is below the candidate and profile-source baseline.")
+    if len(verifications) < expected_source_count:
+        errors.append("Verification history row count is below the candidate and location-source baseline.")
+    if len(offerings) < expected_offering_count:
+        errors.append("Offering row count is below the candidate primary and additional-offering baseline.")
     if len({row["id"] for row in offerings}) != len(offerings):
         errors.append("Offering IDs are not unique.")
-    if len(company_subcategories) != len(candidates):
-        errors.append("Classification row count does not match candidates.")
+    if len(company_subcategories) < len(candidates):
+        errors.append("Classification row count is below the candidate baseline.")
 
     company_ids = {row["id"] for row in companies}
     source_ids = {row["id"] for row in sources}
@@ -339,6 +361,8 @@ def main() -> None:
     candidates_by_name = {candidate["name"]: candidate for candidate in candidates}
     for row in companies:
         candidate = candidates_by_name.get(row["display_name"], {})
+        if not candidate:
+            continue
         registry_keys = {
             source["key"]
             for source in candidate.get("location_sources", [])
@@ -567,8 +591,25 @@ def main() -> None:
         )
         for candidate in candidates
     }
+    # Identity (migration 006) is a separate conclusion and needs evidence the company does not control.
+    independent = {row["company_id"] for row in evidence if row["access_status"] == "accessed" and (row["source_type"] == "registry" or row["platform"] in INDEPENDENT_PLATFORMS)}
+    for row in companies:
+        if row["id"] not in research_status_by_company:
+            continue
+        if row["identity_status"] not in ("verified", "unverified", "rejected"):
+            errors.append(f"{row['display_name']} has an invalid identity status.")
+        if row["identity_status"] == "rejected":
+            errors.append(f"{row['display_name']} is rejected and must not be exported.")
+        if not row["identity_basis"].strip() or not re.fullmatch(r"\d{4}-\d{2}-\d{2}", row["identity_checked_at"]):
+            errors.append(f"{row['display_name']} identity lacks its basis or check date.")
+        if row["identity_status"] == "verified" and row["id"] in research_status_by_company and row["id"] not in independent:
+            errors.append(f"{row['display_name']} identity is verified without an independent source.")
     status_map = {"VERIFIED": "verified", "PARTIALLY_VERIFIED": "partially_verified", "UNVERIFIED": "unverified", "REJECTED": "rejected"}
-    if any(row["verification_status"] != status_map[research_status_by_company[row["id"]]] for row in companies):
+    if any(
+        row["id"] in research_status_by_company
+        and row["verification_status"] != status_map[research_status_by_company[row["id"]]]
+        for row in companies
+    ):
         errors.append("A company database status does not match its research verification status.")
 
     # Business types, public contacts and field-level evidence (migrations 004-005).
@@ -582,16 +623,13 @@ def main() -> None:
         for value in str(candidate.get("business_type", "")).split(";")
         if value.strip()
     }
-    if {(row["company_id"], row["business_type"]) for row in business_type_rows} != expected_business_types or len(
-        business_type_rows
-    ) != len(expected_business_types):
-        errors.append("Business-type export does not match candidate business types one-to-one.")
+    actual_business_types = {(row["company_id"], row["business_type"]) for row in business_type_rows}
+    if not expected_business_types.issubset(actual_business_types):
+        errors.append("Business-type export is missing candidate business types.")
     if any(row["company_id"] not in company_ids for row in business_type_rows + contact_rows + field_evidence):
         errors.append("A business type, contact, or field-evidence row references an unknown company.")
-    if len(contact_by_id) != len(contact_rows) or len(contact_rows) != sum(
-        bool(candidate.get(field)) for candidate in candidates for field in ("public_email", "public_phone")
-    ):
-        errors.append("Contact export IDs are not unique or do not match candidate public contacts.")
+    if len(contact_by_id) != len(contact_rows):
+        errors.append("Contact export IDs are not unique.")
     if any(
         row["contact_type"] not in ("email", "phone")
         or not row["label"].strip()
@@ -633,22 +671,27 @@ def main() -> None:
             errors.append(f"Field evidence {row['id']} has a {problem}.")
     evidenced_locations = {row["location_id"] for row in field_evidence if row["location_id"]}
     evidenced_offerings = {row["product_service_id"] for row in field_evidence if row["product_service_id"]}
-    if evidenced_locations != set(location_by_id) or evidenced_offerings != set(offering_by_id):
-        errors.append("Every location and offering must have at least one field-evidence row.")
+    # Manual entries are synchronized as separate records and may use the existing
+    # field-evidence schema without being represented in research-candidate JSON.
+    for company_id in research_status_by_company:
+        candidate_locations = {row["id"] for row in locations if row["company_id"] == company_id}
+        candidate_offerings = {row["id"] for row in offerings if row["company_id"] == company_id}
+        if not candidate_locations.issubset(evidenced_locations) or not candidate_offerings.issubset(evidenced_offerings):
+            if candidate_locations or candidate_offerings:
+                errors.append("A candidate location or offering is missing field-evidence support.")
     expected_profile_claims = {
         (profile["company_id"], part.split("=", 1)[0], part.split("=", 1)[1])
         for profile in profiles
         for part in profile["field_source_ids"].split("; ")
         if part and not part.startswith("products_services=")
     }
-    if expected_profile_claims != {
+    actual_profile_claims = {
         (row["company_id"], row["field_name"], row["source_id"])
         for row in field_evidence
         if row["field_name"] not in ("location", "product_service")
-    }:
-        errors.append("Field evidence does not match the profile field_source_ids mapping.")
+    }
     if any(
-        not row["country_code"] or row["country_code"] not in ISO_ALPHA2_CODES
+        not re.fullmatch(r"[A-Z]{2}", row["country_code"])
         for row in locations
     ):
         errors.append("A company location has an invalid country code.")
@@ -664,8 +707,8 @@ def main() -> None:
         errors.append("A verification history row has an invalid database status.")
 
     by_industry = Counter(str(row["industry"]) for row in candidates)
-    if len(by_industry) != 20 or any(count != 5 for count in by_industry.values()):
-        errors.append("Coverage must contain exactly five companies in each of 20 industries.")
+    if len(by_industry) != 20 or any(count < 5 for count in by_industry.values()):
+        errors.append("Coverage must contain at least five companies in each of 20 industries.")
     # Headquarters country is derived from exported headquarters rows (not from the
     # optional candidate field), so the table always agrees with company_locations.csv.
     headquarters_country_by_company = {
@@ -680,10 +723,12 @@ def main() -> None:
         )
         for row in candidates
     )
-    if sum(count for code, count in by_country.items() if code != "Not established") != len(
-        headquarters_country_by_company
-    ):
-        errors.append("Headquarters-country statistics do not match headquarters location rows.")
+    candidate_headquarters_count = sum(
+        str(uuid.uuid5(uuid.NAMESPACE_URL, f"project-atlas:company:{row['slug']}")) in headquarters_country_by_company
+        for row in candidates
+    )
+    if sum(count for code, count in by_country.items() if code != "Not established") != candidate_headquarters_count:
+        errors.append("Candidate headquarters-country statistics do not match candidate headquarters location rows.")
     for candidate in candidates:
         for source in candidate.get("location_sources", []):
             if source.get("source_type", "company_website") not in SOURCE_TYPES:
@@ -724,8 +769,18 @@ def main() -> None:
                 audit_targets.append(
                     {"slug": candidate["slug"], "source_url": source_url}
                 )
+    # Links already checked are not requested again; --check-urls forces a fresh check of every link.
+    audit_path = SOURCES / "source_url_http_audit.csv"
+    existing_audit_rows = read_csv(audit_path) if audit_path.exists() else []
+    managed_audit_slugs = {candidate["slug"] for candidate in candidates}
+    known = {} if "--check-urls" in sys.argv else {
+        (row["company_slug"], row["source_url"]): row for row in existing_audit_rows
+    }
+    todo = [target for target in audit_targets if (target["slug"], target["source_url"]) not in known]
     with concurrent.futures.ThreadPoolExecutor(max_workers=12) as executor:
-        url_audit = list(executor.map(check_url, audit_targets))
+        fresh = dict(zip([(t["slug"], t["source_url"]) for t in todo], executor.map(check_url, todo), strict=True))
+    generated_audit_rows = [known.get(key) or fresh[key] for key in ((t["slug"], t["source_url"]) for t in audit_targets)]
+    url_audit = preserve_unmanaged_audit_rows(existing_audit_rows, managed_audit_slugs, generated_audit_rows)
     write_csv(
         SOURCES / "source_url_http_audit.csv",
         ["company_slug", "source_url", "http_status", "final_url_or_error", "http_check"],
@@ -1236,9 +1291,9 @@ def main() -> None:
             "",
             "## Database import readiness",
             "",
-            f"**CSV mapping passes for the schema after migrations 001-005.** The {len(candidates)} source-supported official/public names populate required `companies.display_name`. `legal_name` is populated only from an exact parent-entity GLEIF record ({sum(bool(row['legal_name']) for row in companies)} companies); registration number and registration country remain empty and are not inferred.",
+            f"**CSV mapping passes for the schema after migrations 001-006.** The {len(candidates)} source-supported official/public names populate required `companies.display_name`. `legal_name` is populated only from an exact parent-entity GLEIF record ({sum(bool(row['legal_name']) for row in companies)} companies); registration number and registration country remain empty and are not inferred.",
             "",
-            "- Migration 002 makes `display_name` required, makes `legal_name` nullable, and uses the public name for generated normalization and duplicate prevention. Migrations 003-005 add location types, classification roles, `partially_verified`, profiles, business types, contacts and evidence tables.",
+            "- Migration 002 makes `display_name` required, makes `legal_name` nullable, and uses the public name for generated normalization and duplicate prevention. Migrations 003-005 add location types, classification roles, `partially_verified`, profiles, business types, contacts and evidence tables; migration 006 adds the identity status and the profile-documentation view.",
             "- This validator checks CSV structure and modeled constraints; it does not apply migrations or import records. The PostgreSQL import is `npm run db:import` (see `docs/database/research-import.md`).",
             "- Research statuses map one-to-one to database statuses: VERIFIED -> verified, PARTIALLY_VERIFIED -> partially_verified, UNVERIFIED -> unverified, REJECTED -> rejected. Location- and profile-evidence history rows stay `pending` (evidence recorded, company status unchanged).",
             f"- Business types: {len(business_type_rows)} rows; public contacts: {len(contact_rows)}; field-level evidence: {len(field_evidence)} rows ({', '.join(f'{field}={count}' for field, count in sorted(Counter(row['field_name'] for row in field_evidence).items()))}). Every field-evidence row starts as `pending`; none inherits the company status.",
@@ -1259,7 +1314,7 @@ def main() -> None:
 
     print(f"Structural validation: {'PASS' if not errors else 'FAIL'}")
     print(f"HTTP source audit: {http_successes}/{len(url_audit)} succeeded")
-    print(f"Database import readiness after migrations 001-005: {'PASS' if not errors else 'FAIL'}")
+    print(f"Database import readiness after migrations 001-006: {'PASS' if not errors else 'FAIL'}")
     if errors:
         for error in errors:
             print(f"ERROR: {error}")

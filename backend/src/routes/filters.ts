@@ -12,44 +12,45 @@ filtersRouter.get("/", async (_request, response) => {
   const [countries, businessTypes, employeeRanges, statuses, identity, documentation, founded] = await Promise.all([
     pool.query(
       `SELECT country_code::text AS value, count(DISTINCT company_id)::int AS company_count
-         FROM company_locations GROUP BY country_code ORDER BY country_code`,
+         FROM company_locations l JOIN companies c ON c.id = l.company_id AND c.archived_at IS NULL
+        GROUP BY country_code ORDER BY country_code`,
     ),
     pool.query(
       `SELECT v.value, count(DISTINCT bt.company_id)::int AS company_count
          FROM unnest($1::text[]) WITH ORDINALITY AS v(value, position)
-         LEFT JOIN company_business_types bt ON bt.business_type = v.value
+         LEFT JOIN (company_business_types bt JOIN companies c ON c.id = bt.company_id AND c.archived_at IS NULL) ON bt.business_type = v.value
         GROUP BY v.value, v.position ORDER BY v.position`,
       [BUSINESS_TYPES],
     ),
     pool.query(
       `SELECT v.value, count(p.company_id)::int AS company_count
          FROM unnest($1::text[]) WITH ORDINALITY AS v(value, position)
-         LEFT JOIN company_profiles p ON p.employee_range = v.value
+         LEFT JOIN (company_profiles p JOIN companies c ON c.id = p.company_id AND c.archived_at IS NULL) ON p.employee_range = v.value
         GROUP BY v.value, v.position ORDER BY v.position`,
       [EMPLOYEE_RANGES],
     ),
     pool.query(
       `SELECT v.value, count(c.id)::int AS company_count
          FROM unnest($1::text[]) WITH ORDINALITY AS v(value, position)
-         LEFT JOIN companies c ON c.verification_status = v.value
+         LEFT JOIN companies c ON c.verification_status = v.value AND c.archived_at IS NULL
         GROUP BY v.value, v.position ORDER BY v.position`,
       [VERIFICATION_STATUSES],
     ),
     pool.query(
       `SELECT v.value, count(c.id)::int AS company_count
          FROM unnest($1::text[]) WITH ORDINALITY AS v(value, position)
-         LEFT JOIN companies c ON c.identity_status = v.value
+         LEFT JOIN companies c ON c.identity_status = v.value AND c.archived_at IS NULL
         GROUP BY v.value, v.position ORDER BY v.position`,
       [IDENTITY_STATUSES],
     ),
     pool.query(
       `SELECT v.value, count(d.company_id)::int AS company_count
          FROM unnest($1::text[]) WITH ORDINALITY AS v(value, position)
-         LEFT JOIN company_profile_documentation d ON d.documentation_status = v.value
+         LEFT JOIN (company_profile_documentation d JOIN companies c ON c.id = d.company_id AND c.archived_at IS NULL) ON d.documentation_status = v.value
         GROUP BY v.value, v.position ORDER BY v.position`,
       [DOCUMENTATION_STATUSES],
     ),
-    pool.query(`SELECT min(founded_year)::int AS min, max(founded_year)::int AS max FROM company_profiles`),
+    pool.query(`SELECT min(p.founded_year)::int AS min, max(p.founded_year)::int AS max FROM company_profiles p JOIN companies c ON c.id = p.company_id AND c.archived_at IS NULL`),
   ]);
   response.json({
     data: {

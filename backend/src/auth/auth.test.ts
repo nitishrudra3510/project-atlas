@@ -1,8 +1,8 @@
 import { describe, expect, it } from "vitest";
-import { FailureRateLimiter } from "../middleware/rate-limit.js";
 import { buildCompanyFilter, buildOrderBy, companyListQuerySchema, likePattern } from "../services/company-discovery.js";
 import { hashPassword, verifyPassword } from "./password.js";
 import { issueAccessToken, verifyAccessToken } from "./token.js";
+import { parseConfig } from "../config.js";
 
 const SECRET = "unit-test-secret-that-is-at-least-32-characters";
 
@@ -37,19 +37,14 @@ describe("access tokens", () => {
   });
 });
 
-describe("login rate limiter", () => {
-  it("blocks a key after the configured failures until the window ends", () => {
-    const limiter = new FailureRateLimiter(2, 60_000);
-    const keys = ["ip:1", "email:a@example.com"];
-    limiter.recordFailure(keys, 0);
-    expect(limiter.retryAfterSeconds(keys, 1)).toBe(0);
-    limiter.recordFailure(keys, 2);
-    expect(limiter.retryAfterSeconds(["ip:1"], 3)).toBe(60);
-    expect(limiter.retryAfterSeconds(["ip:2"], 3)).toBe(0);
-    expect(limiter.retryAfterSeconds(keys, 60_001)).toBe(0);
-    limiter.recordFailure(keys, 60_002);
-    limiter.reset(keys);
-    expect(limiter.retryAfterSeconds(keys, 60_003)).toBe(0);
+describe("environment timeout and trusted-proxy validation", () => {
+  it("rejects out-of-range database timeouts and unbounded proxy trust", () => {
+    const base = { DATABASE_URL: "postgresql://localhost/project_atlas_test" };
+    expect(() => parseConfig({ ...base, DATABASE_STATEMENT_TIMEOUT_MS: "0" })).toThrow(/DATABASE_STATEMENT_TIMEOUT_MS/);
+    expect(() => parseConfig({ ...base, DATABASE_CONNECTION_TIMEOUT_MS: "121000" })).toThrow(/DATABASE_CONNECTION_TIMEOUT_MS/);
+    expect(() => parseConfig({ ...base, TRUST_PROXY: "true" })).toThrow(/TRUST_PROXY=true is unsafe/);
+    expect(() => parseConfig({ ...base, TRUSTED_PROXY_CIDRS: "not-an-ip" })).toThrow(/Invalid trusted proxy CIDR/);
+    expect(() => parseConfig({ ...base, TRUSTED_PROXY_CIDRS: "0.0.0.0/0" })).toThrow(/Invalid trusted proxy CIDR/);
   });
 });
 

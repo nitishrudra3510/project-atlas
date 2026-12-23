@@ -35,3 +35,52 @@ hilton|lei|Record is Hilton Resorts Corporation, not Hilton Worldwide Holdings I
 seesaw|item|Item is a former internet television service with the same name
 linklaters|item|Item is the Lisbon office
 walmart|item|Item is the UK subsidiary
+bmg|item|Item has no description and places the company in Nashville; not clearly BMG Rights Management
+samsara|lei|Record is an unrelated Maltese entity
+jacobs|lei|Record is the subsidiary Jacobs Engineering Group Inc.
+expedia-group|lei|Record is the subsidiary Expedia, Inc.
+warner-music-group|lei|Record is the subsidiary Warner Music Inc.
+harpercollins|lei|Record is one US publishing subsidiary
+d-wave|lei|Record is an operating subsidiary
+burns-and-mcdonnell|lei|Record is not clearly the group parent
+monotype|lei|Record does not give a full legal name
+# hq / founded = that fact is refused for this company
+descartes|hq|Belgian address; the company is Canadian
+aurecon|hq|Wikidata value not supported elsewhere
+datacamp|hq|Wikidata value not supported elsewhere
+wolff-olins|hq|Wikidata names the Dubai office
+contiki|hq|Wikidata names a regional office
+dream11|founded|Wikidata gives 2020, later than the company's own history
+royal-mail|founded|Wikidata gives 2001, the date of one legal entity
+shell|founded|Wikidata gives the date of one predecessor only
+schibsted|founded|Wikidata gives 2010, the date of a later entity
+leonardo|founded|Wikidata gives 2016, the year of renaming
+bhp|founded|Wikidata gives 2001, the year of a merger
+allens|founded|Wikidata gives 2001, not the founding of the firm
+digital-turbine|hq|Wikidata gives the Delaware place of incorporation
+userway|hq|Wikidata gives the Delaware place of incorporation
+burns-and-mcdonnell|hq|Wikidata names Topeka without support from the company's pages
+# logo = the address published by the company does not return an image
+ourcrowd|logo|Published address checked on 2026-12-18: 404
+softeq|logo|Published address checked on 2026-12-18: 404
+mu-sigma|logo|Published address checked on 2026-12-18: returns a web page
+chargebee|logo|Published address checked on 2026-12-18: 404
+emplifi|logo|Published address checked on 2026-12-18: 404
+pantone|logo|Published address checked on 2026-12-18: 404
+userway|logo|Published address checked on 2026-12-18: 404
+roland-berger|logo|Published address checked on 2026-12-18: 404
+alixpartners|logo|Published address checked on 2026-12-18: 404
+forrester|logo|Published address checked on 2026-12-18: 404
+azb-and-partners|logo|Published address checked on 2026-12-18: 404
+white-and-case|logo|Published address checked on 2026-12-18: 404
+quinn-emanuel|logo|Published address checked on 2026-12-18: 404
+instructure|logo|Published address checked on 2026-12-18: 404
+dexcom|logo|Published address checked on 2026-12-18: 404
+gymshark|logo|Published address checked on 2026-12-18: 400
+lj-hooker|logo|Published address checked on 2026-12-18: URLError
+schibsted|logo|Published address checked on 2026-12-18: returns a web page
+dream11|logo|Published address checked on 2026-12-18: returns a web page
+royal-caribbean-group|logo|Published address checked on 2026-12-18: returns a web page
+trimble|logo|Published address checked on 2026-12-18: 404
+planet|logo|Published address checked on 2026-12-18: 404
+dataiku|logo|Published address checked on 2026-12-18: 404

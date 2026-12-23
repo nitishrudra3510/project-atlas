@@ -7,7 +7,7 @@ export default defineConfig(({ mode }) => {
   const proxy = { "/api": { target: env.API_PROXY_TARGET || "http://localhost:3001", changeOrigin: true } };
   return {
     plugins: [react()],
-    server: { port: 5173, strictPort: true, proxy },
+    server: { port: 5173, strictPort: true, allowedHosts: [".trycloudflare.com"], proxy },
     preview: { proxy },
   };
 });

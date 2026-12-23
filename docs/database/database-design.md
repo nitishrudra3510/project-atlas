@@ -9,6 +9,18 @@ The PostgreSQL schema is defined by the ordered migrations in [`database/migrati
 | [`003_status_classification_location_types.sql`](../../database/migrations/003_status_classification_location_types.sql) | `partially_verified` status, primary/secondary classification, location types, source platform, duplicate-prevention indexes, `updated_at` triggers. |
 | [`004_company_profiles_and_contacts.sql`](../../database/migrations/004_company_profiles_and_contacts.sql) | `company_profiles`, `company_business_types`, `company_contacts`. |
 | [`005_source_and_field_evidence.sql`](../../database/migrations/005_source_and_field_evidence.sql) | `company_source_evidence` (company-to-source claims) and `company_field_evidence` (field-level evidence). |
+| [`006_identity_and_profile_documentation.sql`](../../database/migrations/006_identity_and_profile_documentation.sql) | Identity status on `companies`, and the `company_profile_documentation` view. |
+| [`007_manual_company_entry_fields.sql`](../../database/migrations/007_manual_company_entry_fields.sql) | Additional company and profile fields used by administrator entry. |
+| [`008_manual_company_csv_sync.sql`](../../database/migrations/008_manual_company_csv_sync.sql) | Legacy per-company synchronization state; retained for historical reference. |
+| [`009_company_csv_sync_outbox.sql`](../../database/migrations/009_company_csv_sync_outbox.sql) | Legacy synchronization generations and triggers; retired by migration 015. |
+| [`010_api_write_csv_sync_scope.sql`](../../database/migrations/010_api_write_csv_sync_scope.sql) | Legacy write-transaction sync scope; retired by migration 015. |
+| [`011_admin_company_drafts.sql`](../../database/migrations/011_admin_company_drafts.sql) | Administrator-owned PostgreSQL storage for unfinished company-entry drafts. |
+| [`012_shared_login_rate_limits.sql`](../../database/migrations/012_shared_login_rate_limits.sql) | HMAC-keyed shared login failure windows; no raw e-mail or IP address is stored. |
+| [`013_company_archive.sql`](../../database/migrations/013_company_archive.sql) | Company archive (soft deletion): `archived_at`, `archived_by`, `archive_reason` with a consistency check, and a trigger that refuses `DELETE FROM companies` unless explicitly overridden. |
+| [`014_admin_company_imports.sql`](../../database/migrations/014_admin_company_imports.sql) | Administrator-owned import runs and per-row validation/outcome history; it stores parsed staging data, not uploaded file bytes, and retains runs for up to 30 days. |
+| [`015_retire_csv_sync.sql`](../../database/migrations/015_retire_csv_sync.sql) | Drops runtime CSV enqueue triggers/functions/index and preserves the legacy sync table and its historical rows. |
+
+Migration 015 is additive/decommissioning DDL and does not delete or rewrite company data or historical synchronization rows. It has no automatic down migration; restoring the retired trigger behavior would require a separately reviewed migration that reinstates the definitions from migrations 009–010. The application must not depend on the retained legacy table.
 
 The migrations define structures only. They do not seed company, industry or administrator records.
 
@@ -37,6 +49,11 @@ erDiagram
   COMPANIES ||--o{ COMPANY_VERIFICATIONS : reviewed_through
   RESEARCH_SOURCES o|--o{ COMPANY_VERIFICATIONS : evidences
   ADMIN_USERS o|--o{ COMPANY_VERIFICATIONS : reviews
+  ADMIN_USERS ||--o| ADMIN_COMPANY_DRAFTS : owns
+  ADMIN_USERS o|--o{ ADMIN_COMPANY_IMPORTS : uploads
+  ADMIN_COMPANY_IMPORTS ||--o{ ADMIN_COMPANY_IMPORT_ROWS : contains
+  COMPANIES o|--o{ ADMIN_COMPANY_IMPORT_ROWS : matches
+  COMPANIES o|--o{ ADMIN_COMPANY_IMPORT_ROWS : creates
 
   COMPANIES {
     uuid id PK
@@ -123,11 +140,52 @@ erDiagram
     date accessed_at
     timestamptz verified_at
   }
+  ADMIN_USERS {
+    uuid id PK
+    text email
+    text password_hash
+    boolean is_active
+  }
+  ADMIN_COMPANY_DRAFTS {
+    uuid admin_user_id PK,FK
+    jsonb draft
+    timestamptz created_at
+    timestamptz updated_at
+  }
+  ADMIN_COMPANY_IMPORTS {
+    uuid id PK
+    uuid admin_user_id FK
+    text original_filename
+    char file_sha256
+    text file_format
+    text status
+    jsonb headers
+    jsonb mapping
+    integer total_rows
+    integer created_count
+    timestamptz created_at
+    timestamptz expires_at
+  }
+  ADMIN_COMPANY_IMPORT_ROWS {
+    uuid import_id PK,FK
+    integer row_number PK
+    jsonb source_data
+    jsonb normalized_payload
+    text status
+    uuid matched_company_id FK
+    uuid created_company_id FK
+    jsonb issues
+  }
 ```
 
 All tables have `created_at`. Every table except `company_business_types` has `updated_at`.
 
 ## Tables and constraints
+
+**Administrator imports**
+- `admin_company_imports` is keyed by a UUID, records the authenticated uploader, sanitized filename, content hash, format, mapping, counts and lifecycle timestamps. A partial unique index prevents the same administrator from staging the same exact file twice while a run is active.
+- `admin_company_import_rows` stores one bounded JSON source row per data-row number, optional normalized company payload, validation issues, duplicate links and the created company ID. Successful source and normalized payloads are cleared after completion; failed and skipped rows remain available for reports during the 30-day retention window.
+- Original file bytes, credentials and bearer tokens are not stored. Expired non-processing runs are deleted when an administrator next opens history or uploads another file.
 
 **Companies**
 - `companies` stays the core record, with its IDs unchanged.
@@ -180,6 +238,7 @@ All tables have `created_at`. Every table except `company_business_types` has `u
   - It now also accepts `unverified` and `partially_verified`.
   - A `verified` row must have a `verified_at`.
 - `admin_users` stores unique lowercase email addresses and password hashes. It does not implement login, password handling or authorization.
+- `admin_company_drafts` stores at most one unfinished company-entry draft per administrator. It is not included in company discovery or CSV exports; a successful company creation deletes the creator's draft in the same transaction. The administrator foreign key cascades draft removal when that account is removed.
 
 **Keys, indexes and timestamps**
 - All tables use UUID or composite primary keys.
@@ -227,6 +286,14 @@ The research profile's `field_source_ids` column maps to `company_field_evidence
 | `public_email`, `public_phone` | One row each, referencing the matching `company_contacts` row. |
 | `products_services` | One `product_service` row per profile-added offering. |
 
+## Identity and profile documentation
+
+- **Identity** is stored on `companies`: `identity_status` (`verified`, `unverified`, `rejected`), `identity_basis` and `identity_checked_at`. A conclusion needs a basis and a date. Existing rows start as `unverified`.
+- **Documentation** is never stored. The view `company_profile_documentation` counts twelve profile fields and returns the level and the missing fields.
+- **`verification_status`** keeps the original research status and is not changed by migration 006.
+
+The meaning of each level is in the [verification methodology](../../research/reports/verification_methodology.md).
+
 ## Locations and multiple headquarters
 
 `location_type` records what a location is. `is_headquarters` now means *the single primary headquarters*:
@@ -242,14 +309,14 @@ The research profile's `field_source_ids` column maps to `company_field_evidence
 
 ## Migration and data policy
 
-Run `npm run db:migrate --workspace backend` after setting `DATABASE_URL`. The runner:
+Run `npm run db:migrate --workspace backend -- --database <expected-database-name>` after setting `DATABASE_URL`. The runner refuses to run without the expected database name and independently compares it with `SELECT current_database()` before acquiring its migration lock or writing anything. It:
 - creates `atlas_migrations`;
 - applies each ordered SQL file in its own transaction;
 - records each successful migration.
 
 Add new numbered migrations rather than editing migrations already applied to shared environments.
 
-Migrations 002–005 change no IDs and drop no data-holding table or column.
+Migrations 002–006 change no IDs and drop no data-holding table or column.
 - Migration 002 backfills missing public names from legal names before making `display_name` required. A collision on public name and registration country rolls the migration back for manual review.
 - Migration 003 creates new unique indexes: source URL, offering name, and one primary classification. Existing rows that would violate one make the migration fail and roll back, without changing any data.
 - Classification backfill:
@@ -259,10 +326,11 @@ Migrations 002–005 change no IDs and drop no data-holding table or column.
 
 ### Rollback considerations
 
-The runner has no down-migrations. A failed migration rolls back its own transaction automatically. To reverse an applied migration, restore from a backup taken beforehand, or run a reviewed reverse script in a transaction and then delete that migration's row from `atlas_migrations`.
+The runner has no down-migrations. A failed migration rolls back its own transaction automatically. For an applied migration, prefer a separately reviewed forward migration; restoring from a verified backup is a recovery operation, not a routine rollback. Never delete an `atlas_migrations` history row without an explicit, reviewed recovery procedure. Migration 015 preserves the old sync table/rows, but reinstating its triggers requires a new reviewed migration.
 
 | Migration | Reverse script |
 | --- | --- |
+| 006 | `DROP VIEW company_profile_documentation;`, then drop the three `identity_*` columns of `companies`. This loses identity conclusions, so export them first. |
 | 005 | `DROP TABLE company_field_evidence, company_source_evidence;` This loses evidence rows. |
 | 004 | `DROP TABLE company_contacts, company_business_types, company_profiles;` This loses profile data, so export it first. |
 | 003, step 1 | Drop the added indexes and constraints, the triggers and `atlas_set_updated_at()`. |
@@ -273,4 +341,4 @@ The runner has no down-migrations. A failed migration rolls back its own transac
 
 The CSV-to-table mapping is in [`research/data-dictionary/company_data_dictionary.md`](../../research/data-dictionary/company_data_dictionary.md). The import procedure is in [Research import](research-import.md).
 
-The full dataset has been imported and verified only in the isolated database `project_atlas_import_verify`.
+The current local snapshot contains 1,001 companies in `project_atlas_1000_verify`; the latest read-only connection and integrity verification are recorded in the [Phase 03 PostgreSQL integration report](../../PHASE_03_POSTGRESQL_INTEGRATION_AND_FINAL_VERIFICATION_REPORT.md). The earlier [import report](../../research/reports/postgresql_import_report.md) documents the original 1,000-company import.

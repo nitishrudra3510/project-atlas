@@ -146,7 +146,7 @@ function FormField({ id, field, value, error, disabled, onChange }: FormFieldPro
   if (field.type === "checkbox") {
     return (
       <div className="field field-wide">
-        <label className="check"><input id={id} type="checkbox" checked={value === true} disabled={disabled} aria-describedby={describedBy} onChange={(event) => onChange(event.target.checked)} /> {field.label}</label>
+        <label className="check"><input id={id} name={field.name} type="checkbox" checked={value === true} disabled={disabled} aria-describedby={describedBy} onChange={(event) => onChange(event.target.checked)} /> {field.label}</label>
         {help}{message}
       </div>
     );
@@ -161,6 +161,7 @@ function FormField({ id, field, value, error, disabled, onChange }: FormFieldPro
             <label className="check" key={option.value}>
               <input
                 id={index === 0 ? id : undefined}
+                name={field.name}
                 type="checkbox"
                 disabled={disabled}
                 checked={selected.includes(option.value)}
@@ -178,6 +179,7 @@ function FormField({ id, field, value, error, disabled, onChange }: FormFieldPro
 
   const common = {
     id,
+    name: field.name,
     disabled,
     required: field.required,
     value: value as string,

@@ -13,3 +13,9 @@ dpd|Wikidata describes the matched item as a former company, while the site says
 taj-hotels|Brand of The Indian Hotels Company Limited, whose page names it as owner; the parent company is recorded instead (same entity).
 sigfox|The site presents the Sigfox 0G technology, not an operating company of that name; current company not established.
 vacasa|Not added: the current owner and operating entity could not be established from the retrieved pages.
+boundless|The matched Wikidata item is a textbook company; the website is an immigration service with the same name (entity mismatch).
+act|The matched Wikidata item is the ACT test, not the organisation; no independent source for the organisation was found.
+postmates|Acquired by Uber; not added as an independent current company.
+affectiva|Acquired by Smart Eye; not added as an independent current company.
+banijay|The retrieved evidence mixes the group and a 2026 entity; the current company could not be pinned down.
+cox-and-kings|The Cox & Kings name is used by separate businesses; the current operator of the website was not established.

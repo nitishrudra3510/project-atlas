@@ -28,6 +28,8 @@ export interface CompanySummary {
   documentation_status: DocumentationStatus;
   missing_fields: string[];
   verification_status: VerificationStatus;
+  /** Set only for archived companies, which only the admin list returns. */
+  archived_at?: string | null;
   founded_year: number | null;
   employee_range: string | null;
   industry: TaxonomyRef | null;
@@ -138,8 +140,19 @@ export interface CompanyProfile {
   id: string;
   display_name: string;
   legal_name: string | null;
+  alternative_names: string[];
   website: string | null;
   description: string | null;
+  detailed_description: string | null;
+  mission_vision: string | null;
+  main_business_activities: string[];
+  target_customers: string[];
+  specializations: string[];
+  ownership_type: string | null;
+  careers_page_url: string | null;
+  product_website_url: string | null;
+  official_social_profiles: Record<string, string>;
+  parent_company: { id: string; display_name: string } | null;
   registration_number: string | null;
   registration_country_code: string | null;
   logo: { url: string; source_url: string | null } | null;
@@ -154,6 +167,8 @@ export interface CompanyProfile {
   documentation: { status: DocumentationStatus; documented_fields: number; total_fields: number; missing_fields: string[] };
   /** Original research conclusion, kept for audit. */
   verification_status: VerificationStatus;
+  /** Archive details; null for active companies. Archived companies are returned by the admin API only. */
+  archive?: { archived_at: string; archived_by: { id: string; display_name: string } | null; reason: string } | null;
   research_limitations: string | null;
   classifications: Classification[];
   products_services: Offering[];

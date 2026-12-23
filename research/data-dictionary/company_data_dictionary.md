@@ -1,12 +1,12 @@
 # Company and research data dictionary
 
-The PostgreSQL contract is defined by migrations 001–005 in [`database/migrations/`](../../database/migrations/); see [Database design](../../docs/database/database-design.md). The following import CSVs map to tables; generated columns and timestamp defaults are omitted. `npm run db:import` loads them; see [Research import](../../docs/database/research-import.md).
+The PostgreSQL contract is defined by the ordered migrations in [`database/migrations/`](../../database/migrations/); see [Database design](../../docs/database/database-design.md). PostgreSQL is the operational source of truth. The following research CSVs are explicit import/export transport; generated columns and timestamp defaults are omitted. `npm run db:import` loads reviewed imports through a guarded workflow; see [Research import](../../docs/database/research-import.md). Normal application reads and writes never use these files.
 
 ## Database-compatible exports
 
 | CSV | PostgreSQL table | Columns |
 | --- | --- | --- |
-| `companies.csv` | `companies` | `id, legal_name, display_name, registration_number, registration_country_code, website, description, verification_status` |
+| `companies.csv` | `companies` | `id, legal_name, display_name, registration_number, registration_country_code, website, description, verification_status, identity_status, identity_basis, identity_checked_at` |
 | `company_classifications.csv` | `company_subcategories` | `company_id, industry_id, subcategory_id, classification_role, evidence_source_id` |
 | `company_research_profiles.csv` | `company_profiles` | `company_id, founded_year, founded_year_basis, employee_range, employee_range_basis, employee_count_as_stated, official_linkedin_url, official_logo_url, official_logo_source_url, public_contact_url, limitations` |
 | `company_business_types.csv` | `company_business_types` | `company_id, business_type` |
@@ -18,6 +18,17 @@ The PostgreSQL contract is defined by migrations 001–005 in [`database/migrati
 | `company_source_evidence.csv` | `company_source_evidence` | `company_id, source_id, information_supported, evidence_notes, source_quality, access_status, accessed_at` |
 | `company_field_evidence.csv` | `company_field_evidence` | `id, company_id, field_name, field_value, source_id, location_id, product_service_id, contact_id, basis, evidence_notes, verification_status, accessed_at` |
 | `verification_history.csv` | `company_verifications` | `id, company_id, source_id, reviewed_by, status, notes, verified_at` |
+
+Other runtime exchange files and non-table artifacts:
+
+| CSV / data | PostgreSQL representation or handling |
+| --- | --- |
+| `research/archive/archived_companies.csv` | Historical archive report; current archive state is stored in `companies.archived_at`, `companies.archived_by`, and `companies.archive_reason`. It is not an application read/write store. |
+| `sources/source_url_http_audit.csv` | Research-only URL-check audit; it is not imported or used by the API. |
+| Admin Import Center uploads and reports | Uploaded CSV/XLSX/JSON bytes are parsed in memory; run and row outcomes are stored in `admin_company_imports` and `admin_company_import_rows`. Error/summary CSVs are generated downloads. |
+| Export Center CSV/XLSX/JSON/ZIP | Generated from PostgreSQL on request; outputs are not persisted by the application. |
+
+Research candidate/evidence JSON, taxonomy source JSON, correction ledgers, generated research reports, and checked-in CSV snapshots remain research workflow artifacts. They are not loaded at application startup or read by the API. The legacy `manual_company_csv_sync` table is retained only as historical database state after migration 015; it is not a runtime dataset.
 
 Notes on the mapping:
 
@@ -74,6 +85,18 @@ Values and statuses:
   - an official company website or filing → `official_disclosure`
   - anything else → `third_party`
 - `verification_status` is `pending` for every row. Each claim is sourced but not individually reviewed, and the status is never copied from the company status.
+
+#### Identity and documentation
+
+| Column or field | Meaning |
+| --- | --- |
+| `companies.identity_status` | `verified`, `unverified` or `rejected`: whether the company itself is established |
+| `companies.identity_basis` | The evidence behind the conclusion, in words |
+| `companies.identity_checked_at` | Date of the conclusion |
+| `companies.verification_status` | Original research status, kept for audit |
+| `company_profile_documentation` (view, not exported) | `documentation_status`, `documented_fields`, `total_fields` (12), `missing_fields` |
+
+Rules are in the [verification methodology](../reports/verification_methodology.md).
 
 #### Verification status mapping
 
@@ -132,7 +155,7 @@ Keep unsupported fields empty; do not use estimates, placeholders, or personal c
 
 ### Source provenance fields
 
-`research_sources.source_type` uses the database enum: `company_website` for official company pages, `filing` for official regulatory filings hosted by the company, `registry` for the GLEIF LEI register, and `other` for third-party platforms (Wellfound, Y Combinator directory). `company_source_evidence.csv` adds a `platform` column naming the platform each source came from (for example `Official company website`, `GLEIF LEI register`, `Wellfound`). In the candidate JSON, location sources may carry optional `source_type`, `platform`, `publisher` and `accessed_at` values; when absent, the official-website defaults apply, which reproduces the earlier exports exactly. Profile research adds `profile_sources` (one entry per cited page with `fields`, `notes`, `accessed_at`, and either a new `key` with `source_type`/`platform`/`source_quality` or a `reuse_source_key` pointing at an existing source), `profile_field_sources`, `profile_field_notes`, `additional_offerings` (`added_in_run`), and the basis, label, and conflict fields described above. A reused source gains an extra `company_source_evidence.csv` row (so evidence rows may exceed source rows) instead of having its existing notes rewritten. Candidates may also carry `location_research_attempts[].platform` for failed or empty platform fetches, `platform_checks` for registry look-ups that found no usable match, and `headquarters_region`. Location records carry `added_in_run` or `corrected_in_run` with a `correction_note`, so each run's additions and corrections are traceable.
+`research_sources.source_type` uses the database enum: `company_website` for official company pages, `filing` for official regulatory filings hosted by the company, `registry` for the GLEIF LEI register, and `other` for third-party platforms (Wikidata, Wellfound, Y Combinator directory). `company_source_evidence.csv` adds a `platform` column naming the platform each source came from (for example `Official company website`, `GLEIF LEI register`, `Wellfound`). In the candidate JSON, location sources may carry optional `source_type`, `platform`, `publisher` and `accessed_at` values; when absent, the official-website defaults apply, which reproduces the earlier exports exactly. Profile research adds `profile_sources` (one entry per cited page with `fields`, `notes`, `accessed_at`, and either a new `key` with `source_type`/`platform`/`source_quality` or a `reuse_source_key` pointing at an existing source), `profile_field_sources`, `profile_field_notes`, `additional_offerings` (`added_in_run`), and the basis, label, and conflict fields described above. A reused source gains an extra `company_source_evidence.csv` row (so evidence rows may exceed source rows) instead of having its existing notes rewritten. Candidates may also carry `location_research_attempts[].platform` for failed or empty platform fetches, `platform_checks` for registry look-ups that found no usable match, and `headquarters_region`. Location records carry `added_in_run` or `corrected_in_run` with a `correction_note`, so each run's additions and corrections are traceable.
 
 `company_classifications.csv` supplements `company_subcategories.csv` with `classification_role` and an evidence source; it is not part of the current schema. `company_source_evidence.csv` preserves the company-to-source relationship and evidence notes. `source_url_http_audit.csv` records the automated URL check and final redirect/error for each URL; automated HTTP failures may reflect bot or regional restrictions and require manual review.
 
@@ -165,4 +188,4 @@ Keep unsupported fields empty; do not use estimates, placeholders, or personal c
 10. **Resolved by migration 005:** field-level profile evidence is stored in `company_field_evidence`. Each row has its own verification status, independent of the company's status.
 11. **Resolved by migration 004:** a `company_profiles` table keyed by `company_id` holds the profile fields. The `companies` table is unchanged.
 
-Research statuses map one-to-one to database statuses; see [Verification status mapping](#verification-status-mapping). Migrations 001–005 and the full research import have been verified in the isolated database `project_atlas_import_verify`. They have not been applied to a configured project database.
+Research statuses map one-to-one to database statuses; see [Verification status mapping](#verification-status-mapping). Migrations 001–006 and the 1,000-company import have been verified in the isolated database `project_atlas_1000_verify`.

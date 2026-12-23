@@ -63,7 +63,7 @@ class Evidence:
     def load(self, lead):
         pages = json.loads((self.work / "official" / f"{lead['slug']}.json").read_text())
         home = pages["pages"].get("home", {}); ok = home.get("status") == 200
-        result = {"slug": lead["slug"], "name": lead["name"], "pages": pages["pages"], "accessed_at": pages["accessed_at"], "problems": []}
+        result = {"slug": lead["slug"], "name": lead["name"], "pages": pages["pages"], "accessed_at": pages["accessed_at"], "problems": [], "no_hq": (lead["slug"], "hq") in self.refused, "no_logo": (lead["slug"], "logo") in self.refused, "no_founded": (lead["slug"], "founded") in self.refused}
         final = host_of(home.get("final_url", "")) if ok else lead["domain"]; result["host"] = final
         text = ""
         if ok:

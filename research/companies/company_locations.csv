@@ -286,3 +286,828 @@ fdfc1b29-cb4b-59d3-a433-994374f598a6,1785fbe3-19b2-5ca3-81df-54dce75687d8,Brookf
 2e2e8721-c43a-5a05-82b4-68bb2156d042,1785fbe3-19b2-5ca3-81df-54dce75687d8,Brookfield main office,"Unit 1, 4th Floor, Godrej BKC",,Mumbai,,400 051,IN,false,operating_office
 ae8117bd-9f0f-5db7-a3e1-a616bb2c2668,1785fbe3-19b2-5ca3-81df-54dce75687d8,Brookfield main office,"Unit 01, 11F, Tower C, One East","No. 768 South Zhongshan 1st Road, Huangpu District",Shanghai,,200023,CN,false,operating_office
 1d4ae7e0-ff32-5d54-92ee-42d608fb55fc,1785fbe3-19b2-5ca3-81df-54dce75687d8,Brookfield main office,Roppongi Hills Mori Tower 17F,"6-10-1 Roppongi, Minato-ku",Tokyo,,106-6117,JP,false,operating_office
+ed7b0204-bb24-579e-8070-6234d76b31f4,38571578-8a5f-51bb-9b70-2042071c4403,Headquarters,,,Boulder,,,US,true,headquarters
+b5bc7408-0a0f-5ed4-8702-0916fcb76c5d,7df73d4c-761b-5e55-bc28-a9931775b5be,Headquarters,,,London,,,GB,true,headquarters
+717eb689-c1a6-5a67-a68b-96767254523b,2430ec95-a3dd-52e4-882c-9503d100d356,Headquarters,,,London,,,GB,true,headquarters
+a9cc06ff-9bcc-5aae-94bb-35f16b703511,f9b5fd66-3152-5ffc-80e1-8aa87ca72260,Headquarters,,,Paris,,,FR,true,headquarters
+b39b19fd-ca30-5b25-97c7-6da182babb98,1c1d275f-8ab3-5058-a313-07472eba24e8,Headquarters,,,Madison,,,US,true,headquarters
+43f94ca5-9a2c-5f78-bb04-b1f91a245330,3a36db40-e9c1-59b6-968d-8bd023441781,Headquarters,,,Madrid,,,ES,true,headquarters
+e9eafeb2-dc11-520f-9f17-4bdd1c4006d9,f0faad7a-155f-5a2c-81a8-97e42d9e33c4,Headquarters,,,Hyderabad,,,IN,true,headquarters
+afd5d692-56a6-500b-9849-4d23238bf39f,e88e6c7c-7366-552e-98e7-47a60f20ca9f,Headquarters,,,New York City,,,US,true,headquarters
+05d39920-cc07-58e7-820a-d37fd8765fa6,d24ba8bf-589b-5121-9bfe-d7ec5425f16d,Headquarters,,,Pasadena,,,US,true,headquarters
+2fd731f3-319e-5ae8-b560-45ff5b66c115,c2278dc2-2cd1-5200-8508-9b635ab524c8,Headquarters,,,New York City,,,US,true,headquarters
+e2d44f5f-6cbc-5282-a1ed-66c3aecb93a9,fbe71d8d-25d7-5c37-9cfb-eb68a91361ab,Headquarters,Charlottenstrasse 4,,Berlin,BE,10969,DE,true,headquarters
+c44d4f82-06b2-546c-9c00-691e06f5f1f5,4f1c1473-21cb-507e-9689-05ddadf03107,Headquarters,,,Seattle,,,US,true,headquarters
+3f717301-a80d-5e96-91b2-ce5a5d136a4e,4433a1f1-02ed-5450-a0d0-bf38fcb24013,Headquarters,,,Cambridge,,,US,true,headquarters
+8e2e2dbe-7605-5ea9-a257-3e182f2b44c8,9911c1f5-54c0-5ee0-8d49-a54ea8ad6421,Headquarters,,,Tel Aviv,,,IL,true,headquarters
+9df97231-a548-5897-89ba-b5502d43bb47,9970b665-e8fa-5bcc-b9ce-a5fbb9fa6d79,Headquarters,,,Los Angeles,,,US,true,headquarters
+f40c0385-09f6-59cf-9abf-adfa7a00ebe4,02dfb0d2-9bcd-5690-bbca-e45fb5b6367d,Headquarters,,,Austin,,,US,true,headquarters
+cfc35897-e57b-5143-9243-8e10ac60fdff,fd957e57-d572-5406-89aa-27627aa4d3cf,Headquarters,,,Chennai,,,IN,true,headquarters
+4c05483a-6fbc-51a6-b697-be19710457dc,9f90b3a3-9605-5176-97b0-9ddf889e06b2,Headquarters,,,Delhi,,,IN,true,headquarters
+c9b6931d-a38a-5f45-9c5b-1d1cc0a00807,ed1c1853-eb2a-553a-8c3d-e498843a2c2e,Headquarters,,,Kreuzberg,,,DE,true,headquarters
+efcc3181-4eb5-554e-9225-04c9c7d9c22d,6894839b-77bb-5e54-9216-b33f6bf80381,Headquarters,,,Sydney,,,AU,true,headquarters
+e62bc60f-5137-5343-a7ea-4ba9c83479d1,c1b7ee09-06f1-5264-88d2-6b0382b2531e,Headquarters,,,London,,,GB,true,headquarters
+053a85af-7d0b-550d-b65f-7383bb1d3d56,0c21e93a-2ff2-52e4-abab-f1f07b910dd8,Headquarters,,,London,,,GB,true,headquarters
+c0b41205-e14f-5143-8f0b-8f45ba373df9,5400edd3-2fb3-5d19-b88b-d021ad640c40,Headquarters,,,Palo Alto,,,US,true,headquarters
+ded5194a-8bc6-53e1-8e44-4a23ddd9f077,b28699b7-43fe-56fc-a00f-5dfe223084af,Headquarters,,,San Francisco,,,US,true,headquarters
+88bcb628-956e-5d1b-b7d1-5b164147be2e,868adf71-ca8f-5996-ac7b-77c6c9b8adb4,Headquarters,660 Mission Street,Floor 4,San Francisco,CA,94105,US,true,headquarters
+4fb9119c-fbde-59ae-9223-5b516adc668d,2d695457-7424-5bce-8ac6-325ff10b6aae,Headquarters,,,San Francisco,,,US,true,headquarters
+4098dd5e-f821-5658-99d1-16800da1789d,5cf128d0-f140-5150-92c0-b61f8ff6a541,Headquarters,,,Jerusalem,,,IL,true,headquarters
+1c7d8544-be34-5dbd-beee-e64c6555f94a,879bd4f9-0c06-50f4-9cf5-696369ce3ebb,Headquarters,,,New York City,,,US,true,headquarters
+0c5ed48a-87c9-51d9-9ba4-ea8a613329b6,ade56156-d447-55b8-8499-968a94d62f84,Headquarters,,,Arlington County,,,US,true,headquarters
+0aaa5675-5c64-5590-a6c4-2feaf28604cf,c8e4e03c-3508-5d25-ac93-4be2f2904c68,Headquarters,,,New York City,,,US,true,headquarters
+5ec142bf-70bd-5e46-b351-82c838cd9059,9b37cdd6-0ea0-5223-8dcc-8f98bc2c50cf,Headquarters,,,Austin,,,US,true,headquarters
+090ff9af-b599-5f03-a25d-43192becf767,c2c09634-cdb3-56d8-a61a-bd35bb20cf3e,Headquarters,,,Lviv,,,UA,true,headquarters
+2353f5d9-6b2a-5a3b-94ab-3c3ee6390c0d,244f568e-cc2f-5e41-bdbb-8639fdee1ee7,Headquarters,,,Kyiv,,,UA,true,headquarters
+8387f477-e864-5f30-a19d-f647e35333e8,7f7d1689-af71-53f8-8550-87a1cc4e959d,Headquarters,,,Pune,,,IN,true,headquarters
+38be006c-0e6e-5c7f-bee2-b9a1f734269a,75df769b-8bb1-5aba-82b2-e1659d6f15f8,Headquarters,,,New York City,,,US,true,headquarters
+f720a547-6fb6-53e4-8e96-9df3fe412485,476cab3e-1a8b-5b34-983d-82f6b79c4d9b,Headquarters,,,Poznań,,,PL,true,headquarters
+01c43ba6-a601-5fd4-ba9b-f2e4a71432c9,b24b733c-06cb-58bd-8b33-6fb569783438,Headquarters,,,Houston,,,US,true,headquarters
+712cfa41-6414-5661-aca2-058a9fd07ba2,f86d2738-d616-5b7e-b995-1e0613e882bd,Headquarters,,,McKinney,,,US,true,headquarters
+848f45b3-da7b-5f6d-8dcf-74791c59b071,b7cf5f20-8903-515f-8e02-dd50f8c7236e,Headquarters,,,Lakewood,,,US,true,headquarters
+04753eab-f3f7-5588-b7f7-cb90214e349a,f32d5ba4-c3a7-5238-b711-3c44121b1d69,Headquarters,,,Boston,,,US,true,headquarters
+f5b7c92d-99dc-5aba-9bda-23d70d0cf303,233a577d-24c8-556b-877e-29a52f933378,Headquarters,,,San Francisco,,,US,true,headquarters
+3ef7a865-8d0a-564f-89e4-da83ae796ee3,42e09fe9-f6f7-56e5-8d32-d6ac7f59c923,Headquarters,,,Udupi,,,IN,true,headquarters
+3e437a82-7aa1-5793-bda1-bb9453d30b7f,90e4e0e1-275f-5266-991a-987c03fd976b,Headquarters,,,Bengaluru,,,IN,true,headquarters
+f9a2e33e-cb3c-5ee2-818f-3bdb75c77702,7443e43b-c8d8-5a09-9df1-fac7932051ae,Headquarters,,,Bengaluru,,,IN,true,headquarters
+2ff3a6f4-f01b-5657-93b4-00ccf3b7f308,76134d0a-7a76-57b8-9106-37b7e77ed5e1,Headquarters,,,Mumbai,,,IN,true,headquarters
+0f21770c-8dca-580c-bec2-972bec8ec059,120ffaae-657d-5abf-afc7-40ba0f077e68,Headquarters,"Plot No. 3A, 3B, 2C, IT/ITES Special Economic Zone",Sector- 126,Noida,UP,201304,IN,true,headquarters
+988b2d94-5b73-5ecc-addb-bdda4b867320,e2208f2f-ab56-5bf0-8f40-0f70e8c5682a,Headquarters,,,Bengaluru,,,IN,true,headquarters
+1f45cb13-0c60-51ed-a0d4-63689ddc3e7c,12ff2cc1-419f-5dc5-8d06-3cc6607a1f61,Headquarters,11 RUE DE TILSITT,,Paris,75C,75017,FR,true,headquarters
+9e0d80aa-f4f2-5a83-8246-3850fba354a4,7f223f73-c65a-5bf8-91ba-5ea76d2f36c0,Headquarters,25ième Étage,1350 Boulevard René-Lévesque Ouest,Montreal,QC,H3G 1T4,CA,true,headquarters
+ad7b6ca3-a335-5ddb-aac6-cdad7d17b20d,a8e13fd7-6f01-5fcb-b238-fe4dc1844a62,Headquarters,3 RUE DU PRE FAUCON,PAE DES GLAISINS,Annecy,74,74000,FR,true,headquarters
+eedd4fb3-8fb5-5a55-b5ac-5dc02af0418c,0ffaca19-4b6f-5ceb-85a7-1f4043b11918,Headquarters,,,Turin,,,IT,true,headquarters
+e847ecb4-ba94-51cf-a161-aa05f633d337,454c77d0-4a09-5dfd-857b-0198e9a0b69e,Headquarters,,,Marlow,,,GB,true,headquarters
+e7246b0f-a6a9-571a-8f1f-8bd8efb7129f,adba3631-d671-5ec6-9a1a-0376024a121f,Headquarters,,,Singapore,,,SG,true,headquarters
+28152e25-259e-5351-ab91-48f3fe196e16,84a8c7fa-7338-5805-a74d-9b6735191275,Headquarters,Bechtle Platz 1,,Neckarsulm,BW,74172,DE,true,headquarters
+292b1fad-7512-5e7e-aa45-fc30a0240af2,04107c7b-d4f9-5dd7-ae29-b876aee27801,Headquarters,Adessoplatz 1,,Dortmund,NW,44269,DE,true,headquarters
+ff0f5d81-88ee-5d12-a659-b973b121ea2f,a80606cd-5eb5-55ff-975f-d098d8b65112,Headquarters,150 MATHILDA PLACE,SUITE 300,Sunnyvale,CA,94086,US,true,headquarters
+aba5140b-3ba8-57f3-8ab6-4eab07727a62,bb0469fc-f6a9-5796-a010-8aa1ab0575c2,Headquarters,,,Santa Clara,,,US,true,headquarters
+34c6ceb9-f51f-5704-9d22-8427067a6d72,030deb21-556a-5746-8e1c-0d7bb8d8dc93,Headquarters,Shlomo Kaplan St 5,,Tel Aviv,TA,6789159,IL,true,headquarters
+d42d4c11-a98e-5c44-9a39-0b7d0d79d188,44fc14fc-e899-5812-8ffa-8cae35b8831e,Headquarters,新宿四丁目1番6号JR 新宿ミライナタワー,,Tokyo,,160-0022,JP,true,headquarters
+f6b8bdf0-1ee8-5fd5-99cf-94e64045dc93,2587239e-7c07-5090-b92a-4b3a11865064,Headquarters,THE PENTAGON,ABINGDON SCIENCE PARK,Abingdon,OXF,OX14 3YP,GB,true,headquarters
+461fc79c-89d4-565b-8d46-727355654ba7,5537b148-232b-5c3e-aea0-0dcddbf0bbb2,Headquarters,,,Cambridge,,,GB,true,headquarters
+8ca6499d-ed3c-5b85-b390-d197b8a8f4bf,e42c4ff1-86fd-5cd9-aca3-39e4f89fd350,Headquarters,,,Bucharest,,,RO,true,headquarters
+391df028-9d40-5850-a5aa-b366d8f9b106,67f963df-b616-5594-89a5-e6d133ba3b2f,Headquarters,Einsteinova 24,,Bratislava,BL,851 01,SK,true,headquarters
+a961b57d-e320-514f-99bc-669c31329215,cf6a6fc2-8c37-5f31-a1da-4077d1202365,Headquarters,120 HOLGER WAY,,San Jose,CA,95134,US,true,headquarters
+22cc1e6d-b6d0-5097-a08b-cf406d17b166,5e1a79cb-bc5e-5052-acb5-d6ef3908e8f1,Headquarters,,,Columbia,,,US,true,headquarters
+2040646e-8598-534d-a906-30fddd14030d,edf9ff37-79e5-5f9b-a86c-cadec0abf4d9,Headquarters,,,Hatfield,,,GB,true,headquarters
+54517093-ff67-5019-b7f1-2ed8b9665ce2,fd99f3f8-dba2-5258-b5b4-a74a86c4e90a,Headquarters,200 N. Milwaukee Ave,,Vernon Hills,IL,60061,US,true,headquarters
+d0fea5d5-d4c3-5534-8acf-8c622241e407,49eeeedc-0f83-5c77-8c09-d2efebbc701e,Headquarters,,,Vienna,,,AT,true,headquarters
+0114343b-34d6-59ed-a5ee-f2d578d6211d,11ce5d0d-14b3-57ec-97a6-95743f0ad220,Headquarters,,,Framingham,,,US,true,headquarters
+0921c452-aa19-58f2-bc59-38e99cd3b7b8,2c728957-f45b-5ea2-aa57-04926c65e560,Headquarters,,,Somerville,,,US,true,headquarters
+6b24af8f-a0e5-524c-bb97-8e8ef1fe6f60,affdc8e6-2e39-55f1-bd6b-9eaeb91c1944,Headquarters,,,Raleigh,,,US,true,headquarters
+7f7eb1bb-cb98-5eb5-97a8-2ca05793cca6,8ed42ca7-61f3-52fa-a308-4b3a9c055224,Headquarters,,,Nuremberg,,,DE,true,headquarters
+e5003180-5779-5068-81c9-4e65d2ff18f3,1a8bb2d4-1b74-5988-93e6-431f1389a8cc,Headquarters,,,London,,,GB,true,headquarters
+d0ff4ec6-975f-5a9e-939d-09184c4d6069,4dc4bb55-33a2-5cac-9713-5449309a0965,Headquarters,,,Bengaluru,,,IN,true,headquarters
+f62fa0c5-af7d-5ed0-928c-7c62a2893583,0d87e0e6-467c-5730-b751-8289e9b02f46,Headquarters,,,Tel Aviv,,,IL,true,headquarters
+c2a74590-dbe8-5825-816a-1e1cbf855c7b,27c8bf28-d46e-59eb-a019-8b70c60b3f8e,Headquarters,2225 LAWSON LANE,,Santa Clara,CA,95054,US,true,headquarters
+886bbdfe-2ff2-52b8-8946-7dce1f0809c7,28d950c6-0c23-5457-9dcc-08146f254730,Headquarters,181 Fremont Street,17th Floor,San Francisco,CA,94103,US,true,headquarters
+db821f6c-346a-573a-9535-1e1818d37008,7f70e907-9b27-5760-ae37-6cb5957994e2,Headquarters,900 Jefferson Avenue,,Redwood City,CA,94063,US,true,headquarters
+367ee9e0-fb16-5e3c-a96f-9d34d1a93d43,3e73c75f-899d-54c3-b962-97494846d16a,Headquarters,221 Main Street,Suite 1550,San Francisco,CA,94105,US,true,headquarters
+d2995d1a-b024-52d8-9b2e-2af4fe4161b6,9b1ad750-acb7-5417-bcf5-00cec9dbf856,Headquarters,1800 Owens Street,,San Francisco,CA,94158,US,true,headquarters
+300ff10f-a934-5b38-aecb-5856a87a0fe5,04834565-b661-5625-b2e0-c8d0f9284701,Headquarters,101 Redwood Shores Parkway,,Redwood City,CA,94065,US,true,headquarters
+d14f4a34-38fb-5091-ad3c-48b3d76b561e,8653be34-0fd3-5d36-8799-ac97d60b1352,Headquarters,,,North Bethesda,,,US,true,headquarters
+fc3669a1-dd48-596c-badb-5afc73955672,b6350f6f-b3c0-516d-ab24-e9a3780044c5,Headquarters,4280 Hacienda Drive,,Pleasanton,CA,94588,US,true,headquarters
+eb9f790e-635a-50fa-ac8b-0d94b936a12f,8663f292-dad5-526d-9044-192ac59ef7fe,Headquarters,,,San Mateo,,,US,true,headquarters
+1281d25a-a4f9-5b59-9241-18f8dc853576,eb8fbb4a-8b00-54cf-879d-03626bcf9a06,Headquarters,,,New York City,,,US,true,headquarters
+fd7d0ca7-6edc-55ca-ae3e-f164bd015518,3c4b025b-b4ae-5ce7-b4b7-05683b2f72c0,Headquarters,807 Las Cimas Parkway,Suite 400,Austin,TX,78746,US,true,headquarters
+4a0cba45-26c7-5ce5-adbf-ecff96259b98,59005bad-b9ec-5a51-bd0d-b9bcba72d886,Headquarters,C23 - 5 & 6 COBALT PARK WAY COBALT PARK,,Newcastle upon Tyne,NET,NE28 9EJ,GB,true,headquarters
+20f47652-c76d-50d8-82fc-312d7f09e8a7,18ad2102-e3e8-592c-945f-06cc6ebd14e0,Headquarters,,,Kirkland,,,US,true,headquarters
+43d696cf-4c78-5e40-9129-7964a5b3bbb2,5aa09949-383a-5cfb-b318-e84271c2ae7e,Headquarters,Karenslyst allé 56,,Oslo,03,0277,NO,true,headquarters
+24b5859a-336d-5b8b-972a-9c02585527f4,8d21735e-7c37-5071-bc7e-d04e67731b65,Headquarters,,,Chennai,,,IN,true,headquarters
+b7fffdb0-bc61-52c6-9104-a8726ee1518b,8db1bd64-aec8-5116-90ac-99a85570c382,Headquarters,,,Bengaluru,,,IN,true,headquarters
+e52c0ef0-d6c8-5def-b2df-a0c3e423f27a,dac4231b-00c5-5bf4-b3b0-9c6e1ba7daf2,Headquarters,633 FOLSOM STREET,SUITE 100,San Francisco,CA,94107,US,true,headquarters
+0a6dbce6-b66e-54dd-84f9-ff1ac5f6b0d9,2d89dced-bff1-52db-b539-520c37b3e565,Headquarters,,,San Diego,,,US,true,headquarters
+bdf09fb3-c07c-5755-80f7-00f9add5640e,a838bb58-73df-5ef3-8cb3-c1eea48662f0,Headquarters,,,Mountain View,,,US,true,headquarters
+6c5fd65e-b226-51d3-ae6c-a691c6a663e7,32bb0160-a3ad-5df3-9fa3-99e09f1bb0cc,Headquarters,,,Chicago,,,US,true,headquarters
+67da1501-31c7-5e61-806a-18d3f1750f82,b87c2db1-80eb-5c37-aed3-1d1fcaaaa8a1,Headquarters,,,Austin,,,US,true,headquarters
+baedddfd-42fe-5782-80c4-520814b86c68,d232d568-991d-5b97-b80f-7317bc83c508,Headquarters,,,Atlanta,,,US,true,headquarters
+d4195456-f39c-5301-bc60-a5dabf8077a9,0c346bd1-c240-5595-877b-317265c45e68,Headquarters,,,New York City,,,US,true,headquarters
+3896c38c-d918-5540-ba9b-d42facefc341,3142a0e6-e242-5884-aaaf-5b4cc512c755,Headquarters,,,Chicago,,,US,true,headquarters
+ddea25fc-e395-5cfa-a4a5-b668154c3034,0f4abb8d-40cf-5af3-854f-234f77a886ed,Headquarters,,,Paris,,,FR,true,headquarters
+1621166a-c55b-5bb9-ae6b-3eea60c89011,4db67f68-a509-5e7e-9bf8-ae89c553826a,Headquarters,,,San Francisco,,,US,true,headquarters
+515fca47-d6ad-530a-b77a-7302ff1e23b3,b3e95be8-0697-58c1-8aaa-246924175a2c,Headquarters,111 East 5th Avenue,,Vancouver,BC,V5T 4L1,CA,true,headquarters
+41d0c019-86d6-5481-81a9-53cc2ab8b1d9,5d46aa34-f46b-526e-8e31-afb384daa4e4,Headquarters,GDAŃSK ALEJA GRUNWALDZKA 413,,Gdańsk,22,80-309,PL,true,headquarters
+3e123ab9-ea69-57b8-8b9c-6d22735cfdb8,d9a83246-4152-5f7f-9235-83b932601a11,Headquarters,55 Almaden Boulevard; 6th Floor,,San Jose,CA,95113,US,true,headquarters
+8776822d-4a9b-5406-9e15-d458f4160b25,099c7ff9-4e5e-5f18-985b-e91cf01a9793,Headquarters,,,San Francisco,,,US,true,headquarters
+d7d46b96-70a3-58fc-ac14-b055a7d6a05c,5fb5f034-4045-551a-897e-21d1982f675f,Headquarters,,,San Francisco,,,US,true,headquarters
+05f2c62a-3172-554e-94f6-057acb9b0e02,0e887742-2fc2-5c45-9c01-51c1af995b07,Headquarters,Na Hřebenech II 1718/10,,"Praha 4, Nusle",10,140 00,CZ,true,headquarters
+777dc992-bdb8-566c-9182-3af5b21381a5,008c20a7-3d2a-597d-8363-0372678b78e2,Headquarters,620 8th Avenue,45th Floor,New York,NY,10018,US,true,headquarters
+4eee3499-6d0a-562a-8413-820748686bc4,6ec60e5b-57eb-5204-b7ed-06dd7334d1e3,Headquarters,188 Spear Street,Suite 1000,San Francisco,CA,94105,US,true,headquarters
+50269af2-27b8-57f2-975a-93a94fb9b1a4,c8f4203a-6ab0-57ac-af5b-484058238473,Headquarters,101 Spear Street,,San Francisco,CA,94105,US,true,headquarters
+2c05ac71-e3b8-55b1-b622-0415e55ad1ec,c2904397-0958-5ed5-ba0e-751d4e41ccc1,Headquarters,,,San Francisco,,,US,true,headquarters
+58ab9d3e-a0b6-5f76-bf6a-f54c4314748c,c9803a74-4ff4-5391-9313-5647cb952be4,Headquarters,,,San Francisco,,,US,true,headquarters
+48475fe6-19bb-5152-9749-dde0eb52edd0,7686a4b0-cb5a-545b-b56b-8a43b1c9fa88,Headquarters,101 Townsend Street,,San Francisco,CA,94107,US,true,headquarters
+26bcd5b2-59d8-530d-9679-cddfecd1a2b8,5490782b-b7d6-5b8d-b6c7-cdc4968b310d,Headquarters,,,New York City,,,US,true,headquarters
+3728bc72-d8eb-57f8-85a5-b256157535a0,b51347a0-4f8b-50b9-8568-a45e46bdeaf0,Headquarters,135 Constitution Drive,Suite 3A,Menlo Park,CA,94025,US,true,headquarters
+2e707d9d-7cfe-5dae-ae43-ca76772b139f,2768ae51-5685-5f32-b678-554c67341e9b,Headquarters,475 Brannan Street,,San Francisco,CA,94107,US,true,headquarters
+374ddc93-0724-5c52-9c9c-050f68cba2db,6af38188-da30-5dc6-8adb-b8a626542791,Headquarters,145 BROADWAY,,Cambridge,MA,02142,US,true,headquarters
+de5aaf1c-628a-5525-b5f8-665daa1b8502,34d887af-dca6-5a4d-8f36-df1b55769c6e,Headquarters,Industriestr. 25,,Gunzenhausen,BY,91710,DE,true,headquarters
+22bfccd6-2797-5f47-9137-a03457f56f8f,2d7e98ec-a825-5dec-a5e1-d487d06fd9c1,Headquarters,,,San Jose,,,US,true,headquarters
+3868a0a4-36dd-57a6-9ea8-9b73dbe0b107,423a14b2-ce4f-5d4d-bdc7-bc4f6a24cf71,Headquarters,133 AVENUE DES CHAMPS-ÉLYSÉES,,Paris,75C,75008,FR,true,headquarters
+8f47ab18-2c5e-59c9-ba83-f56f40e6a5db,685e49eb-fa08-5e96-822f-8d6d1d19ea42,Headquarters,,,San Francisco,,,US,true,headquarters
+319bb895-9d96-50a2-b58e-533ecf667982,20b9deb5-3ba8-5e3e-a056-92fa76263964,Headquarters,,,New York City,,,US,true,headquarters
+2ac862d7-98be-5166-bc24-fd07c71b5f61,c6c5b706-d468-5aff-bf28-8fc14e073731,Headquarters,,,New York City,,,US,true,headquarters
+e5d53883-6ac5-514d-a943-e8ac82e029c3,6b2dc7af-69d2-5b2b-b124-59c2605d9e60,Headquarters,,,New York City,,,US,true,headquarters
+ca6e0bf6-2cd9-53c1-baa8-6fd18e6ec259,073d0f2c-4207-57c7-8827-07fd75b96f04,Headquarters,C/O Greg Finazzo,224 North West 13th Avenue,Portland,OR,97209,US,true,headquarters
+8467d355-eda9-512c-8101-d3c86fb4173a,d6cd4bad-b78b-5d31-bdac-2577a6da7f45,Headquarters,,,Manhattan,,,US,true,headquarters
+675b3736-300f-564b-b409-4bce9776d146,f24c7e83-2de5-521a-aad0-2266ee9995ab,Headquarters,,,Seoul,,,KR,true,headquarters
+98a60e12-7066-5c24-bf6e-67b99d86cb40,e8637d6b-77ea-5ac7-b161-6e23fc20f783,Headquarters,,,Los Angeles,,,US,true,headquarters
+e542188b-458a-56d1-8ccb-194f00932b3a,1f0ac8f0-d9f9-5ae8-9046-95b06a16f897,Headquarters,,,Hamburg,,,DE,true,headquarters
+3c8f3017-c127-5f0f-8639-bfe55b734791,012f9948-1478-5d5b-a329-8f700333f1a8,Headquarters,,,San Francisco,,,US,true,headquarters
+1e685b32-5fee-5856-82a0-e929999d6fb7,7bb97ce2-8dc0-5dfd-a673-31d076f0b719,Headquarters,,,Chicago,,,US,true,headquarters
+a882fad0-7953-5e83-a642-12005406e548,c148fee4-c878-56d7-95e2-378d18bb8858,Headquarters,,,Boston,,,US,true,headquarters
+a7791434-9b65-53f0-a7a5-327c092c0efd,87da634a-79f0-56a2-980f-d485fa950f44,Headquarters,,,Singapore,,,SG,true,headquarters
+9a238b64-fc44-50d6-8aa9-c4f6818ecc8d,3bb32b91-8cb1-5a5b-b43e-9c9bbcba6692,Headquarters,,,Seattle,,,US,true,headquarters
+9e8301d9-d77c-5be2-bb6b-73c00519ef95,a2031438-a065-5c49-bab3-b12a6e4e8b5c,Headquarters,,,New York City,,,US,true,headquarters
+a7bcc13a-3a16-538e-abe3-c11fe510ac1a,9190e645-e579-5c42-ad37-76d1c4396628,Headquarters,33 דרך יצחק רבין,,Givatayim,,5348303,IL,true,headquarters
+b20e2844-5518-5c94-b1be-fcc150ddecc0,58997cd4-de11-5e05-8bb6-b77b4a7c51e8,Headquarters,,,Bonn,,,DE,true,headquarters
+6cad3607-7bbe-594b-bbd5-00948d6bdb3b,30715ea2-5623-5888-9225-77d0a3c1e38f,Headquarters,"1 Madison Avenue, 5th Floor",,New York,NY,10010,US,true,headquarters
+2eb0725b-3110-5b92-b1de-9f669277f15c,bc75b551-a0a3-5b4e-bb55-2f08dee552ea,Headquarters,,,New York City,,,US,true,headquarters
+31b00273-a3b7-5efc-914a-baba33ea2b84,5b792512-b875-583e-960c-e495e8bdac87,Headquarters,,,New York City,,,US,true,headquarters
+e2b82724-ed94-5fff-83ab-762021bb0494,f635ba13-bfa6-5a6b-8c96-9e9f97db1092,Headquarters,,,London,,,GB,true,headquarters
+7080afd9-0106-538a-9ea1-8def182010ee,c3980723-7d31-58c1-949f-daeaaf16c9fc,Headquarters,,,New York City,,,US,true,headquarters
+20eb6b8f-f31e-553e-9c29-c40e66c35214,7d5dcd20-0739-52fb-a6d6-fb8336af09cb,Headquarters,,,Columbus,,,US,true,headquarters
+edafe7d9-713d-5a90-bcd4-0786f6eee1b3,a8f18aad-b041-5928-ab86-b6807268ab66,Headquarters,,,San Francisco,,,US,true,headquarters
+1d9c37a2-f4d4-541b-93a6-1c2aa06d40db,b5325345-8640-5505-8a1e-f5d12460ccc0,Headquarters,,,Ventura,,,US,true,headquarters
+96cf09a1-32bc-5a0b-80d2-282b7a0c71ab,eb87f7a7-1d3a-5799-93ba-c603f69b2bd8,Headquarters,,,Paris,,,FR,true,headquarters
+54275ca9-e5a1-5fb7-bbb2-fb0e0756ba18,59cfcbe5-800c-556d-84fd-28ee227315e4,Headquarters,1250 Broadway,9th Floor,New York,NY,10001,US,true,headquarters
+809b9cca-384b-5f51-9e8e-5f4322860541,8317624c-16d4-57fd-aa99-840930ac8718,Headquarters,,,Dubai,,,AE,true,headquarters
+e5ba6f58-5a9a-5040-8d84-bdaf71c5a7cf,13c33a4e-db3e-579b-af72-c0b07183cb44,Headquarters,17 RUE SOYER,,Neuilly-sur-Seine,92,92200,FR,true,headquarters
+4c5349d3-5138-5b69-8b7f-089773749148,fe6d629c-eef9-55c3-b49c-14af8c7c0672,Headquarters,,,San Antonio,,,US,true,headquarters
+fb31f012-28f1-546e-ab42-f0799cd24aa9,e9abd996-298d-511a-95e5-74bf6b0af101,Headquarters,5321 Coporate Boulevard,,Baton Rouge,LA,70808,US,true,headquarters
+ae5d2185-fc73-56dc-b4c1-46c3381826fa,19b525ed-20cc-5ba4-ae6d-ac7f3aff8b02,Headquarters,,,Palo Alto,,,US,true,headquarters
+8f9bf083-1149-59c4-9a39-a0bd58cd705f,fbf885dc-7ace-5dc5-a828-20308f7c3026,Headquarters,888 East Walnut Street,,Pasadena,CA,91101,US,true,headquarters
+997dd84f-0e0d-56c0-a7c8-eb23e6c532cc,d5051ed7-25e5-5267-a50e-96c995b18762,Headquarters,,,Paris,,,FR,true,headquarters
+820811be-4519-59dd-acf1-2dd72788fc62,d4145550-763c-5c21-a87c-6b4595e64e78,Headquarters,ul. ZŁOTA 61/101,,Warsaw,14,00-819,PL,true,headquarters
+b7c89a8c-cd4e-520b-89f7-fce00635a751,a128374a-cfff-511a-a241-0b1465409370,Headquarters,,,Herzliya,,,IL,true,headquarters
+5daca947-00a0-5a53-9612-545198ecfe86,cb1b560b-47ab-5514-8be0-ab9442ed1ee5,Headquarters,,,Reston,,,US,true,headquarters
+8f8ff6ae-7be8-5ec3-ba1c-266094821505,10d69f72-c989-560e-8de0-06fa56053e0e,Headquarters,,,New York City,,,US,true,headquarters
+3fee6a9b-a1d9-5b43-b6bc-a164a0ce97b5,a6ed82a1-92d3-55f4-81cf-cfdb1175ea56,Headquarters,,,Palo Alto,,,US,true,headquarters
+e4f4d74e-f501-54c9-9a88-687969b5ea7b,8bd5de30-e1b9-52ae-9b89-6bc5aaf13743,Headquarters,,,San Francisco,,,US,true,headquarters
+9409b239-ef6b-5905-a9f2-22ec58e291cb,d7b94ebe-5a74-59af-b175-d71b8616ddc0,Headquarters,,,San Francisco,,,US,true,headquarters
+be85de9b-2584-58e8-a644-268488ee9fb5,5fc698bb-81cf-5935-9a67-58175ff98bd0,Headquarters,,,Berlin,,,DE,true,headquarters
+82290f45-896d-5475-9c3b-663e5c3d0352,ee8bc52a-a24b-5158-8fd0-3cba71cacb84,Headquarters,,,Santa Barbara,,,US,true,headquarters
+5ce5f7b4-1e86-5015-a486-a8edfdfac206,86cf3c1f-ffa4-5ec0-9016-4e83510cb671,Headquarters,,,London,,,GB,true,headquarters
+58ac2182-2f10-5cbc-9fce-858510b0e99f,36c6e7ee-2de7-5709-850f-dad5e5122814,Headquarters,,,Fremont,,,US,true,headquarters
+8bc9f371-7795-5e0b-9e8a-ca016bc0502c,378e7f45-ad3d-5cae-9419-afbca9fe87b0,Headquarters,,,Sydney,,,AU,true,headquarters
+96286b6b-084e-5803-85e8-a75e83e25238,400c44ce-954c-5019-a16a-d737f6aa9cf5,Headquarters,,,Paris,,,FR,true,headquarters
+c37e3134-03c1-5208-828e-497f87a5ff0e,e3a5e2df-5969-5ef4-b546-e49a895cb318,Headquarters,,,San Francisco,,,US,true,headquarters
+9cd4884b-afbe-5c34-841d-fc1acb9b4776,aa075bd7-3c1c-5e58-a1fd-33c2c0be8ef0,Headquarters,,,Seattle,,,US,true,headquarters
+792605eb-c61a-57b1-9376-b5582734b504,9b10fcf0-96d2-5ffe-a246-ae09acad9f95,Headquarters,,,London,,,GB,true,headquarters
+eadf9bc5-c7a1-5930-86fd-21cfadedcf65,36defbc6-4c94-5765-a980-5e0c8a8ad07c,Headquarters,,,San Francisco,,,US,true,headquarters
+c536af78-4d5c-5f36-9000-19b37455020f,14da0f5b-f5c3-5af5-899e-4d5752be7329,Headquarters,,,San Francisco,,,US,true,headquarters
+f367ee13-049d-5046-bdc2-abf4c48c8b68,a6868205-c8c7-50c9-a332-7913c792d378,Headquarters,,,Moncalieri,,,IT,true,headquarters
+671013e0-56df-58a5-b09a-c18b306e2d84,d65e3d90-f1a9-5f18-801d-bcce07e076a4,Headquarters,,,Turin,,,IT,true,headquarters
+15b12eb9-bbd1-5c62-87e8-ac9958e9f273,d9e6d663-93da-5e08-ae2d-c23d88050725,Headquarters,,,New York City,,,US,true,headquarters
+0745fb0e-c254-5d95-a885-3e6a23275af7,32afb103-e420-5112-bc36-68800c064452,Headquarters,,,Salzburg,,,AT,true,headquarters
+b49a9506-17b5-582f-b51c-97849148c964,ee76c3ed-889c-5d45-8f20-df3ad7dd9031,Headquarters,,,San Francisco,,,US,true,headquarters
+5b5aaad3-e56f-5afc-9666-80d7c228a85b,f7e67e31-e18b-5d30-af40-2d72b47f74a7,Headquarters,,,San Francisco,,,US,true,headquarters
+62232e10-6ac3-55f3-9b1a-7211f2e0b40a,424af75b-61e2-5053-8bc5-fad8e88648ed,Headquarters,345 Park Avenue,,San Jose,CA,95110,US,true,headquarters
+7abd80f4-bed8-5b41-842b-0e2dd43d38f3,ec7fdc30-6a06-5d7b-a0af-630def2323d6,Headquarters,,,Melbourne,,,AU,true,headquarters
+08fcba8a-59ea-5279-9fc1-2d84ded2548e,b186d77b-b74b-58f9-8a0f-636a28a439ba,Headquarters,,,Sydney,,,AU,true,headquarters
+6f0c690c-6243-544d-a195-d9f6e20e645d,f682b59e-e363-581f-91f7-2ce6c24bb516,Headquarters,,,San Francisco,,,US,true,headquarters
+77881b57-eb0f-5a19-ae97-80585c92b1b7,cc923e45-e82f-5687-bc36-a8fac2d4d4ae,Headquarters,,,Woburn,,,US,true,headquarters
+21e7468d-168a-541a-bd61-cea18c1f51f4,b43da080-eff9-542e-b722-3a18eb87800d,Headquarters,,,Fort Lauderdale,,,US,true,headquarters
+ceac6320-ce2e-5bfa-b481-7a10b195c708,7e54d3e7-b6bd-50ff-8ee0-27474adc266c,Headquarters,,,Rockville,,,US,true,headquarters
+89326a43-59e2-5f5d-a3fa-8c51445845b8,e76ce5b6-4be1-5db1-b662-45c7a469ef47,Headquarters,,,Carlstadt,,,US,true,headquarters
+c791b2df-a70d-5782-868d-b1fa6a616f31,0b3f0a97-2062-5890-90e9-0d168f3521b0,Headquarters,,,Paris,,,FR,true,headquarters
+6c874b87-c25a-5d1e-bed5-45c331b36080,92b15e17-3e2b-5829-83f2-a4d08c6e1369,Headquarters,,,San Francisco,,,US,true,headquarters
+bf06b309-3c2d-5c52-89cd-a7ab6d6a0100,c321fb85-3b12-55ac-9131-18322bd7c475,Headquarters,,,New York City,,,US,true,headquarters
+f9e36950-2083-5933-aa76-99dc8f318110,1dfc7dee-2b99-5774-9d4d-0aa490e610df,Headquarters,,,New York City,,,US,true,headquarters
+a448e364-2e4a-5ce7-8c75-ce1047c7c60a,7ef67646-4dcc-5c79-850e-7e998f1463ff,Headquarters,,,New York City,,,US,true,headquarters
+81c60ee8-5dee-5b40-af4f-d8635bd62f55,39b3d41a-9c2d-56e6-b7a9-35596a3b6a69,Headquarters,,,Berlin,,,DE,true,headquarters
+4efc094e-a1f5-5d37-b8eb-5503496721c4,2a3194b4-0123-5b8e-8857-d7d2288251b3,Headquarters,9 NOEL STREET,,London,LND,W1F 8GH,GB,true,headquarters
+893206e0-53a4-55cc-a0a9-cf2fad29261c,da0d0320-507a-5231-81d5-9b471398f535,Headquarters,,,London,,,GB,true,headquarters
+9f44c24e-f37b-5818-bf85-9f8dd0828d3f,002656cd-f3a7-5d20-b72f-5b573a560196,Headquarters,,,London,,,GB,true,headquarters
+eb26832c-92f9-5177-85dd-5cae60252261,2919dade-98c1-53ca-b99c-0ce760b7614d,Headquarters,,,Tel Aviv,,,IL,true,headquarters
+a22ef196-2ab7-55f9-b177-4245c98d683a,b2273600-41ae-5200-ab94-3ddf3ff4bd87,Headquarters,Bellerivestrasse 30,,Zurich,ZH,8008,CH,true,headquarters
+c23f5809-68ab-5d7e-8714-8e2a4ef120d7,03134861-e483-531a-a3f2-597d11b6bd15,Headquarters,4TH FLOOR,107 CHEAPSIDE,London,LND,EC2V 6DN,GB,true,headquarters
+c3686315-35a1-536c-a78b-0c8d797d5835,26f48520-8dbf-588a-a00b-62578d356de4,Headquarters,999 West Big Beaver Road,,Troy,MI,48084,US,true,headquarters
+13908f71-5ae6-5604-9210-2818d8fc9ab0,d9746cb2-e20f-54ba-9f7f-d4906dc1c5bf,Headquarters,,,San Diego,,,US,true,headquarters
+e756b6f3-b641-5c48-a368-612bf670d2ff,d650430d-7ae4-51ee-9365-546e509549f6,Headquarters,,,Hanover,,,US,true,headquarters
+49812eb4-dc1f-5a0e-9bc4-3a9a21ca8a1e,e646a0a2-585e-5db6-97c2-83180d56af5f,Headquarters,,,Hanover,,,US,true,headquarters
+6c668c56-6fdd-543d-a95d-cf4111818aaa,6156d203-d7b1-5ca2-b7ea-933a79262f3d,Headquarters,,,Noida,,,IN,true,headquarters
+192a266f-16cc-5f2c-ab74-8466792b8db8,d79e7328-eae3-545c-aea1-3e5af2bcb374,Headquarters,,,Paris,,,FR,true,headquarters
+691ce88b-d98d-5bd4-ab46-ba1c51aa6c8d,3b7da5eb-032a-52a7-9e93-31fc9dd89c54,Headquarters,LEVEL 16 8 BISHOPSGATE,,London,LND,EC2N 4BQ,GB,true,headquarters
+474c581e-1b5c-5bbb-81a6-95089e93ba4b,0cf245d0-daa9-5dfa-97ad-fdaf7be59b3a,Headquarters,,,Sydney,,,AU,true,headquarters
+3b386ce1-cb11-5ee3-ad5e-af46248deb42,dce4c507-be98-5cd6-b3b0-5aa4594a9543,Headquarters,,,Bremen,,,DE,true,headquarters
+d76938dc-6aec-5ecf-b121-1f8ce221a0e2,18cbcb23-dcd6-51e2-9fb0-7c078fe8757a,Headquarters,,,Houston,,,US,true,headquarters
+46aa13d9-136e-5365-bb19-5845e51824fe,07d8d299-09e7-5ae1-88e0-ef603829b630,Headquarters,,,New York City,,,US,true,headquarters
+8e6b1b7e-2f2f-5691-98c3-ae2d77a747cf,6d4bcf61-5ed3-551a-8249-0ae14040ed54,Headquarters,1900 Avenue Of The Stars,"Suite 2600, Century City",Los Angeles,CA,90067,US,true,headquarters
+b29d0712-b273-5261-931f-997cb88bf9b6,381b0a1c-ac64-5453-a620-6bdfbe8a9c4a,Headquarters,,,Chicago,,,US,true,headquarters
+59ac28c0-5640-54f1-b207-10418ecdbc26,61b46e19-9f31-5ba6-94c7-6e2a9e7d4dad,Headquarters,,,Chicago,,,US,true,headquarters
+0d431016-f230-5870-bf65-c331ce7d0ad3,6ec5b3bf-866a-575a-a176-756fea8487c9,Headquarters,,,Zurich,,,CH,true,headquarters
+b918173f-641d-5a37-aff7-0a6a55dd5469,f000676d-048b-527f-8df4-c005680d6cfc,Headquarters,,,Roseland,,,US,true,headquarters
+a8ad3f42-ae49-59c9-b23e-32b2047b6965,0af1ee1e-3cce-5cc6-a988-0058de24c691,Headquarters,911 Panorama Trail South,,Rochester,NY,14625,US,true,headquarters
+82fb00a5-d57e-511f-a8f7-77dd4c89add6,c25348ee-42ee-56a6-bb59-1990f1f5ea57,Headquarters,,,Oklahoma City,,,US,true,headquarters
+2716389f-800a-5820-b9d2-63ff890888fb,7d05b20d-20ce-584d-9dd6-70ea54feac51,Headquarters,,,San Leandro,,,US,true,headquarters
+d12b663c-b141-5d93-8031-27bcdbf7486e,761b513c-668a-55db-adf2-379a8d55d5d8,Headquarters,,,San Francisco,,,US,true,headquarters
+92d0c476-ca43-51f7-b810-a31e17f6e8a0,99f710b4-1d02-562d-8559-979048dd529f,Headquarters,14 BOULEVARD GARIBALDI,14-16,Issy-les-Moulineaux,92,92130,FR,true,headquarters
+5dc8a450-abfa-5967-b941-a725ece16b0e,1de86c2a-6c68-5c3c-b4d5-cde593668c8f,Headquarters,255 QUAI DE LA BATAILLE DE STALINGRAD,,Issy-les-Moulineaux,92,92130,FR,true,headquarters
+a1a8f02a-534f-537f-bf85-8ea6148e6b23,c3547378-0dd2-5fbc-a032-739e828106aa,Headquarters,6110 STONERIDGE MALL ROAD,,Pleasanton,CA,94588,US,true,headquarters
+ef47f2c1-525e-5baa-ad6c-cee01c601b0b,004511ac-2698-5280-a76d-b15ba7048320,Headquarters,,,Lindon,,,US,true,headquarters
+d6fc14c5-f1c4-50fc-a810-57005c7df016,04f3a752-3069-59c5-8105-247f21eb5c92,Headquarters,,,London,,,GB,true,headquarters
+d362aba0-74d6-53c0-b5ea-67a7c8be0a1d,68fb3cf2-1cc2-5ee3-ad52-a836ea14be56,Headquarters,,,Hyderabad,,,IN,true,headquarters
+8ca9ef2e-262a-579f-b7f4-b51ac9f4a878,52e4e0d4-e9f2-5f16-96d8-79c15bc55965,Headquarters,,,Santa Monica,,,US,true,headquarters
+ff3333ea-f19b-534d-afda-12f9de10ddd4,335cf8b5-5a8f-5a2f-9bfb-89a99a4dc077,Headquarters,,,San Francisco,,,US,true,headquarters
+982366ec-ed8b-50ec-816f-94ce22fcbfd0,f4b53486-757f-5c8d-9657-9800e2b7c15e,Headquarters,,,Holmdel Township,,,US,true,headquarters
+b9a2602d-7fcc-5108-9a3b-35482c06978c,c64eb3b8-d13c-5c6a-9524-64d4ded5c021,Headquarters,,,New York City,,,US,true,headquarters
+7654bfc6-df25-5865-9260-ac170cb8e02f,4b9ff168-7f71-56ed-9bd2-b293012dfe57,Headquarters,,,London,,,GB,true,headquarters
+491b984d-e81a-507d-817b-baa96b8077ef,33a3ed22-53b3-57b4-8bb3-c6138a9f8e4e,Headquarters,901 F Street NW,,"Washington, D.C.",DC,20004,US,true,headquarters
+8b282f13-863f-504e-8fda-ed72e97c7c4b,257b7445-b4a6-529c-bc2f-fa8d3c486a7b,Headquarters,,,Oakland,,,US,true,headquarters
+678b8801-381a-5d75-bc8a-a28a5c73defa,b3ba13b8-21ad-5a6e-bd34-2d8eb3d6664f,Headquarters,Simon Carmiggeltstraat 6,,Amsterdam,,1011DJ,NL,true,headquarters
+8ae8d97a-1c9b-5898-8ab2-2417b57e51e7,57db3c44-5182-5b9f-a8e2-f55b06da0df2,Headquarters,,,San Francisco,,,US,true,headquarters
+ba61598b-fe45-5751-8fe0-07e068b7cd20,4827b4d2-e939-50a9-9f7f-77e3bf9cceae,Headquarters,2000 PURCHASE STREET,,Harrison,NY,10577,US,true,headquarters
+e6f4b509-45e3-5890-9213-c9ef3aa6d128,7946d546-f8e3-5a39-b033-a565eec80f09,Headquarters,"TOUR VOLTAIRE, 1 PLACE DES DEGRES",,Puteaux,92,92800,FR,true,headquarters
+f2a77d4f-0f0e-5167-8a58-fff028fe3e17,43d7d1ce-ddeb-54ef-975c-a6a05ce78541,Headquarters,,,Milan,,,IT,true,headquarters
+87a5ae5d-fbb9-585e-b9ce-8af3a942c29b,5d62afb3-d46c-58a6-b427-276833d05f4a,Headquarters,Keizersgracht 126,,Amsterdam,NH,1015 CW,NL,true,headquarters
+e5f770e5-2ea4-522a-800c-c892e791f8d2,3d899d1d-ffb2-508c-ba95-b144aa58399a,Headquarters,BROADWALK HOUSE,5 APPOLD STREET,London,LND,EC2A 2AG,GB,true,headquarters
+b3fee9d5-599b-537e-bc06-22b2b718ac2f,afe05151-d766-53a9-8d62-e74f34088be1,Headquarters,,,London,,,GB,true,headquarters
+038a5e9f-821c-5b88-a0b0-5f4d28da718f,434c95c2-5b33-5955-9007-46483ff0087d,Headquarters,Basisweg 32,,Amsterdam,,1043AP,NL,true,headquarters
+a739f50a-9c0c-5ab4-bb3b-5b63c2e55711,45f2d321-4cf8-5c86-b67f-4f9c54426664,Headquarters,,,Paris,,,FR,true,headquarters
+4d846088-11f0-5826-96b1-86f5b623fb5d,25a395e4-2ae7-528e-9970-cde5e804a7a2,Headquarters,,,London,,,GB,true,headquarters
+080c038f-bfec-53d4-9234-80bbefd9ad39,129048d3-c404-53ff-a8c3-753964f17f9b,Headquarters,11781 S Lone Peak Pkwy Suite 100,,Draper,UT,84020,US,true,headquarters
+2fcaa555-95ec-5c0d-8d91-3c1bd04d0c31,57f31405-c1eb-5e88-b9f4-cfde4b282bed,Headquarters,"Commonwealth Bank Place South, Level 1,11 Harbour Street",,Sydney,NSW,2000,AU,true,headquarters
+ce0d8b62-6cd3-558c-b134-e3293b5fca61,6edabe2f-0823-54b9-8770-aed13622ea4d,Headquarters,,,San Francisco,,,US,true,headquarters
+99217d73-eda2-5bcc-ab56-7af3016bbf2f,99ff1cab-c41a-5030-896a-2687fb86019b,Headquarters,71 QUEEN VICTORIA STREET,,London,LND,EC4V 4AY,GB,true,headquarters
+93dfb559-fd47-5bfb-a0c4-1b326eef903c,bc4ab56c-1d7a-5cba-87ee-566da70b3bb9,Headquarters,,,Pune,,,IN,true,headquarters
+4c1f1e9a-05f0-59fd-8794-fca49f37660a,2177bf32-990a-5b91-b23c-a68bec6ecb9f,Headquarters,,,London,,,GB,true,headquarters
+bdd48a19-de57-5b57-b83a-ba1f1df13184,361537f9-a71c-5d0e-82c3-4b6133964181,Headquarters,,,San Francisco,,,US,true,headquarters
+2aa2ce27-90c3-5d42-b2e3-0aae29404852,2159a8ad-b227-52ca-9abb-1f3d68fd6dd9,Headquarters,2 Cumberland Place,Fenian Steet,Dublin,D,D02 HY05,IE,true,headquarters
+6202066a-5cf5-5683-b2e8-9fc6a66b54a5,38fa00f6-5495-50b6-aaf6-28389cee1885,Headquarters,1550 PEACHTREE STREET NW,,Atlanta,GA,30309,US,true,headquarters
+540bf838-e80c-5527-afa9-497939673696,cee8ad8c-cc8f-51a4-9cb2-02f9ebc3c2da,Headquarters,,,New York City,,,US,true,headquarters
+a4a5f68d-dac2-5b58-af1a-38713110589c,3271dc71-863a-5094-ae25-f3ffbb905d6c,Headquarters,,,Bengaluru,,,IN,true,headquarters
+fa918530-01ce-5718-8ae3-60eae348c30d,4e6a2adf-89ac-5c3a-b57d-992c7655b627,Headquarters,,,Tel Aviv,,,IL,true,headquarters
+ad06a19c-52d1-5cf0-af47-5c8f0e136baa,fb792775-d6ca-5018-8ec9-74ea76b96629,Headquarters,,,New York City,,,US,true,headquarters
+16ea2f3a-193d-59bb-92d7-1351f8dc539e,a0a7667f-ba53-5bbc-bf8e-c5f0f1a94526,Headquarters,Brunnenstraße 19-21,,Berlin,BE,10119,DE,true,headquarters
+6d51a9d0-a8e2-5539-b334-5eac33f6f2f1,b7533884-5128-5a72-a0b2-ebb71100c0d4,Headquarters,25 AVENUE MATIGNON,DIRECTION JURIDIQUE CENTRALE,Paris,75C,75008,FR,true,headquarters
+e226af5f-ceb4-5444-841a-368bed090e8d,f5ec4b37-da85-585f-8d78-44d359753545,Headquarters,,,Columbus,,,US,true,headquarters
+e7bc9186-a81b-5a5f-b0e2-a820425329ec,7f01d5a8-036d-5579-8f5f-879510dc37a7,Headquarters,,,Gurgaon,,,IN,true,headquarters
+875ff149-4339-5ec9-bae6-3637eb558700,e898e4fa-9d06-52d8-9c66-83efa692afab,Headquarters,MYTHENQUAI 50/60,,Zurich,ZH,8002,CH,true,headquarters
+cda74891-c4a4-5914-8947-b30fab41d1e3,cde44a2c-1f97-5a57-8de5-8ef93ef07f27,Headquarters,,,Munich,,,DE,true,headquarters
+e122f519-cab2-503f-9951-bf019023cc95,05f26e31-98ee-5660-bf05-8a05cd93bd4b,Headquarters,10 PATERNOSTER SQUARE,,London,LND,EC4M 7LS,GB,true,headquarters
+0ef69c6b-d386-54f7-a3c3-2702cedc61f8,db3f966e-78fc-5b96-89d8-60c32f9f7857,Headquarters,Beursplein 5,,Amsterdam,NH,1012 JW,NL,true,headquarters
+7089ed98-9134-59bd-8371-8ca90e1cf80a,ccbd4d68-3084-5f38-a77d-160a00ca915a,Headquarters,Mergenthalerallee 61,,Eschborn,HE,65760,DE,true,headquarters
+dee08f69-02e0-59b4-88c9-bead25a2d751,279c5e02-9899-54fc-9671-3a98207d7f04,Headquarters,20 SOUTH WACKER DRIVE,,Chicago,IL,60606,US,true,headquarters
+a0b5f09f-dbf3-521a-8190-9a12cc7d3878,d349795c-f7f1-5436-aaea-b2ffaa17f7b5,Headquarters,,,Singapore,,,SG,true,headquarters
+bf2ac113-dba8-5c67-b56b-f3743a674e78,c7b1eaac-c7cb-5dfc-92ce-f8f83608d252,Headquarters,"Level 27, 39 Martin Place",,Sydney,NSW,2000,AU,true,headquarters
+605138c4-54ea-584f-a570-d1bec0f8b5d7,2fc0e857-0633-5996-88bb-cc1094afd977,Headquarters,,,Mumbai,,,IN,true,headquarters
+6a9d2db0-2122-5459-99c0-3eda5f36ee7c,42dd7206-42d0-56d6-97c9-b6ad6ef56f54,Headquarters,7 World Trade Center,,New York,NY,10007,US,true,headquarters
+458d0449-0ed1-52c9-9899-a22a49bd81d2,198fe7db-4919-5e60-be4c-67c0f5bea277,Headquarters,250 Greenwich Street,49th Fl.,New York,NY,10007,US,true,headquarters
+3d2e07de-0cb0-58da-b9d5-378228ca4b0d,dadcfa83-41b7-514d-8afc-922328f8e4b6,Headquarters,45 Glover Avenue,,Norwalk,CT,06850,US,true,headquarters
+7ef3c461-4045-5a5f-b4d6-7af5362a9bee,22cfa1f8-7508-55f0-846f-b7cc9cdc4de5,Headquarters,28 West 23rd Street,Floor 2,New York,NY,10010,US,true,headquarters
+9b22f0a8-43f3-5f5c-9e16-dac8574325ee,e3988fb9-232a-516e-a3ed-0e2747aae36e,Headquarters,,,San Francisco,,,US,true,headquarters
+accf9325-2ccd-55f9-9528-8cb60bd3312d,9c5382c2-1efd-5f32-aaf6-6980fdb059a0,Headquarters,2700 COAST AVENUE,,Mountain View,CA,94043,US,true,headquarters
+889493ac-9a9b-5223-afa0-e3f4df4a85bf,9e6b14fc-aa9b-5abd-b14a-e501dce8a937,Headquarters,21300 Victory Boulevard,"12th Floor, Woodland Hills",Los Angeles,CA,91367,US,true,headquarters
+254bae75-ee35-5e3e-8a4f-b7fde9f3af61,4030db05-1b33-55f5-89e5-a58a7b29ca08,Headquarters,,,Vancouver,,,CA,true,headquarters
+3471820f-7256-5428-91f3-3f0ef7b3f6f0,cf1d9031-ba0f-57ca-90ca-6b7899c843df,Headquarters,,,New York City,,,US,true,headquarters
+2650317e-b111-5d41-9a94-c26175770f13,fcea88e1-1e1c-540d-88f5-a390bd23a516,Headquarters,,,Munich,,,DE,true,headquarters
+4547b685-24e2-5bd7-bdf8-f7a756f3b316,641d5143-77fc-5d93-9309-ccaac418690e,Headquarters,,,London,,,GB,true,headquarters
+a78c1eeb-1eda-5468-81ad-0b3b92bee1c1,d87ec1e1-c0dd-57d1-b92f-8482caf3a1cd,Headquarters,,,Bonn,,,DE,true,headquarters
+27183631-4012-5c66-8855-991ae0bdce4c,f3e11f6a-2bb3-5ce5-8be0-041b1c9e9748,Headquarters,,,New York City,,,US,true,headquarters
+72701c72-8945-58ee-a382-1d0ca5bc3a29,48b9e58d-8ba2-50b6-9582-c302a558707a,Headquarters,,,London,,,GB,true,headquarters
+1ba24e23-0b9d-5bb4-8792-5df5ae684ed5,9218a79a-9446-569b-980d-258afabf5fa7,Headquarters,,,Boston,,,US,true,headquarters
+63a69aa3-1f79-5b4d-8f7b-399358a56721,4d0c5a4c-b386-5264-ac96-617d8fe61c15,Headquarters,16701 MELFORD BLVD.,SUITE 200,Bowie,MD,20715,US,true,headquarters
+014f62b3-3204-5c6d-ba5e-daec3455d743,b2fa1e03-42a8-5bcb-8023-de4667390e8a,Headquarters,8283 Greensboro Drive,,McLean,VA,22102,US,true,headquarters
+7199da4c-4f16-5d4e-9295-e9950fef4d3d,2171ed56-3419-5196-8f43-9f45bd4a1cc6,Headquarters,,,Menlo Park,,,US,true,headquarters
+a9ab6678-7a7f-591b-9f37-22c9bfd93e7c,b275ee1b-74e1-522d-a6d8-e6625024c695,Headquarters,,,Seattle,,,US,true,headquarters
+98dd0b33-5535-5217-907b-3c79d6165b2c,1a688e50-ae4d-5e8a-98d4-2e5abcb6277d,Headquarters,,,Brussels,,,BE,true,headquarters
+cedd7ccb-da02-5fe4-a4e7-328ac37bdc72,3b4b1289-9592-50df-a3fe-91046de734fb,Headquarters,,,London,,,GB,true,headquarters
+b38d0bb5-90cd-5e4f-832d-8249ef158f88,18bf99f5-94c3-5ac6-a32d-85e7bc00d4a3,Headquarters,,,New York City,,,US,true,headquarters
+71e8bee5-0a69-5d9e-a460-adf5bf6a44a1,1bbcecd1-b539-5c94-aab1-6f8377a8d3b1,Headquarters,1676 INTERNATIONAL DRIVE,SUITE 800,Mclean,VA,22102,US,true,headquarters
+96effc2e-95a9-5609-bc41-3e8c53f5ac3d,682c6870-400e-5d7b-8ecb-b787f87d2249,Headquarters,,,London,,,GB,true,headquarters
+43bd3fab-8e52-59b4-8fd1-3151871095da,c1a54e7c-503a-5d0d-aadb-255c37021334,Headquarters,1902 RESTON METRO PLAZA,,Reston,VA,20190,US,true,headquarters
+2698d292-67ae-5cde-93b1-f9a16d0ab2ed,b5b15098-7a48-5e54-82b2-b7f0bdb5c672,Headquarters,,,Boston,,,US,true,headquarters
+699548a9-1c5f-5555-8a9c-c3bf6d9fbbc5,825d7536-fb32-553f-8f2c-3a9868179428,Headquarters,,,Memphis,,,US,true,headquarters
+9204eb60-0cce-5f7f-85a8-6d2cdb10c72e,7d24c3ec-6107-5ddc-a9e3-036d3431935c,Headquarters,,,Seattle,,,US,true,headquarters
+c77c5695-89e5-54c8-8f0b-a96eab7d6a50,3ab17be3-3e5e-5719-a84c-161ca0a0f3df,Headquarters,,,New York City,,,US,true,headquarters
+25d5c72e-3d5e-5dab-8b96-5b135b27a9ee,ed9ff96e-7101-5f8e-b23a-5dbe22facd8e,Headquarters,,,New York City,,,US,true,headquarters
+b0fe1eda-6433-5c21-929e-7e33002bf2ff,934c4e9f-be2b-5033-87f1-b4993fbc32ef,Headquarters,60 Acorn Park Drive,,Cambridge,MA,02140,US,true,headquarters
+d50f3f0c-3ed5-5ec4-8ebf-c94d22d3253f,94bd8ca4-956f-5c04-82bd-7aa5f017dd96,Headquarters,,,London,,,GB,true,headquarters
+338513f9-95ce-5d1c-8e6e-ffd7842e7dc6,05160fa8-6575-5b76-aa6b-6a5eac9eff10,Headquarters,,,New York City,,,US,true,headquarters
+135ee1cb-d2fa-57c6-8e39-8d45dc235cc1,fb63f4cf-992c-5991-ac97-cced7e19918e,Headquarters,Veritasveien 1,,Høvik,30,1363,NO,true,headquarters
+d2b0736b-b30c-556f-a3f4-2e79afc84fe7,dc8dff5b-f4dc-518d-811c-006abcf0e5fc,Headquarters,4 PLACE DES SAISONS,TOUR ALTO,Courbevoie,92,92400,FR,true,headquarters
+9458c565-7e4d-5461-9c1c-e68e92b8e4c4,fdf5dda5-763e-5dd1-bed0-0ba648b20705,Headquarters,ZUGERSTRASSE 57,,Baar,ZG,6340,CH,true,headquarters
+edcd3118-78e8-586b-89d1-de98ebfd9928,b440ad33-7d11-59c6-9dd3-59d51ddc9cd3,Headquarters,33 CAVENDISH SQUARE,,London,LND,W1G 0PS,GB,true,headquarters
+501902b7-a5c6-56a9-ac1d-07ef824a0ee6,c1f69599-2b06-5610-8d25-01f248f70376,Headquarters,,,Paris,,,FR,true,headquarters
+0fa8cd14-3638-5f9e-a3a6-3419992f615d,1c59304d-0a57-50a5-8fef-9819631387a8,Headquarters,,,London,,,GB,true,headquarters
+bce7b4b5-5dbc-5981-89cf-76ce3fa4ba23,b1eecdde-db66-5be5-8d1b-0abe0a4f64a4,Headquarters,SHOREHAM TECHNICAL CENTRE,,Shoreham-by-Sea,WSX,BN43 5FG,GB,true,headquarters
+9da1d8f0-aac8-556a-96b3-bce9fbc12035,c7595bfb-8797-5f4d-8eff-a8ed745dd7fb,Headquarters,35 RUE DU VAL DE MARNE,,Paris,75C,75013,FR,true,headquarters
+1abfe8f6-1587-53fe-8bd3-bf283d59c01c,4837912a-a186-5037-b354-6633b9c53d6a,Headquarters,,,London,,,GB,true,headquarters
+f6c05f99-ffba-5468-96d5-97ea1db60f5d,6a2b7a5b-de6d-5cad-9b36-b523ce480d2c,Headquarters,50 FEATHERSTONE STREET,,London,LND,EC1Y 8RT,GB,true,headquarters
+eb09b2ec-f510-5f58-b5e7-99d83cf65a35,186a9f8f-c8b5-5aad-b6c7-4430dec80e6d,Headquarters,,,London,,,GB,true,headquarters
+3abf0cd6-ff51-5f72-9e67-314d0f12c9d1,23369cba-2765-5b7b-8189-3b377eab7819,Headquarters,,,San Antonio,,,US,true,headquarters
+62a925ff-f5f7-5d30-aa36-19ff563709d7,263ae8cb-56e3-57f4-8008-51698f00822c,Headquarters,,,Hamburg,,,DE,true,headquarters
+bc88db21-e7ab-552d-8285-462f88876212,8dc9cef2-d0c9-576f-a01e-9dcffdb23e19,Headquarters,,,Melbourne,,,AU,true,headquarters
+6a669c5f-7e94-571a-aa0d-b8b541993006,ca7ea7ab-27af-5401-8bfe-761a3a4f4545,Headquarters,,,Rockville,,,US,true,headquarters
+0a557c10-de2d-58a6-b084-845c4bdbcb87,f63016dc-111b-573c-9859-171f20d58e51,Headquarters,,,Salt Lake City,,,US,true,headquarters
+cb58a17f-749f-58c2-9aee-f4ef6fdc7d48,39114d1d-723c-5531-a373-0abb15370e6b,Headquarters,,,Stockholm,,,SE,true,headquarters
+00423f06-45f6-5856-b35d-7e316ce1aea3,9f952d25-1e1b-5b10-b35a-aaefebac6303,Headquarters,5th floor,101 California Street,San Francisco,CA,94111-5800,US,true,headquarters
+7cd3f610-1770-5894-bdde-a9838a76eb3a,29ac66d2-8d92-5c56-b31d-8323b8aba070,Headquarters,333 WEST WOLF POINT PLAZA,,Chicago,IL,60654,US,true,headquarters
+485a4558-6f45-5784-878c-b83665e87d2c,fae7b940-b756-5878-baa1-4a87a967e597,Headquarters,,,London,,,GB,true,headquarters
+a7991902-aeb3-51b7-a47f-46390453ab42,59f4e87d-af40-5538-a126-a1a0ddd8c141,Headquarters,4 Times Square,,New York,NY,10036,US,true,headquarters
+42659138-dd8f-5b83-818f-f872ac975c0f,3e95d076-8801-50aa-ab1a-e38a676f0f04,Headquarters,,,London,,,GB,true,headquarters
+96b918aa-6b26-5d81-b675-be64bd63396d,23020c51-9730-596d-ab60-4046dc1bff6a,Headquarters,,,New York City,,,US,true,headquarters
+a3e480d9-e149-5c68-afd5-919707f4de9e,e5627dd3-0e8b-5fbd-ae46-0d4b8e3e0581,Headquarters,1221 AVENUE OF THE AMERICAS,,New York,NY,10020,US,true,headquarters
+55725c7e-7765-52ab-87c0-0636f4eda2b9,a1e32056-b3e5-5a2f-afbf-4e10159745bf,Headquarters,,,London,,,GB,true,headquarters
+e87a07c5-497a-5110-a35e-bb782e360d4e,76b0a139-8755-5ce5-a97b-36d9cd270985,Headquarters,,,Frankfurt,,,DE,true,headquarters
+0abe4392-7b73-521f-8b6f-543208bf7751,6837553e-74eb-5480-b195-f522373a833f,Headquarters,,,London,,,GB,true,headquarters
+6fa7ffd4-d2ea-5f87-8924-286c5435c24e,db1a407d-e60d-5367-9a84-cc9d954ecded,Headquarters,,,London,,,GB,true,headquarters
+d0d513fd-8702-53b7-9daf-b59b903213d4,1e1a18fc-1f7d-53b7-9138-d54b20a82cc2,Headquarters,,,Sydney,,,AU,true,headquarters
+4d96398b-c541-5447-8532-d495eaca6c3f,6b0c3396-7f96-5030-ab4b-c9f5d5d56c08,Headquarters,,,Sydney,,,AU,true,headquarters
+70968c5c-abe9-5302-8419-91b8e4e8ada7,f7475e35-f0f0-5495-a7bc-20351671f579,Headquarters,,,Madrid,,,ES,true,headquarters
+09a95e78-e4c2-54e2-afbf-c2cc0ae38ce7,05b4ef13-b798-5836-911f-02fcbed2c721,Headquarters,,,Madrid,,,ES,true,headquarters
+9d28be59-44da-525e-929a-57e279f4a920,eac5c4ee-6804-5d5b-98e5-eb3e3988685d,Headquarters,,,Barcelona,,,ES,true,headquarters
+93ba6a2a-c4f2-58fe-832c-0a451a1cd689,c1265a9b-b3af-57c4-a1f6-15db5def8e46,Headquarters,,,Paris,,,FR,true,headquarters
+2c5edb0e-044e-5a4d-bfeb-2611eaa92fbe,b8be944c-39e4-5cf1-a10e-fbd772834616,Headquarters,,,Berlin,,,DE,true,headquarters
+4f0a47ec-7460-5128-8b29-056939d76ab9,978b65cc-d687-5bd0-a05f-c9a4647d31e8,Headquarters,,,Los Angeles,,,US,true,headquarters
+6066ae66-a81b-51a0-a96e-810ce55a96ef,bd483bcb-329c-5a84-a2bd-ba306ffc96af,Headquarters,,,New York City,,,US,true,headquarters
+56105f9e-c910-5aac-8760-3f1fd948dcd0,9a804210-4d2b-5639-8251-0a6863bef537,Headquarters,,,"Washington, D.C.",,,US,true,headquarters
+9ca24ab8-3be9-56be-9641-8816ad2707f3,8bd0bdfc-5e93-5fa7-b61b-19dbacdd5de7,Headquarters,,,Irvine,,,US,true,headquarters
+f7f83b57-d6f4-5f0b-a26e-9092ba020852,57db647e-fe19-5b75-8595-fdd759a18fd2,Headquarters,,,London,,,GB,true,headquarters
+8234fd55-3140-5d22-bea8-054b259f28a7,31be598b-1eab-55c7-aac7-1a878b8b9bdf,Headquarters,,,London,,,GB,true,headquarters
+92fd3fd7-d469-5147-b895-2ed10304409d,8eaea7ca-20a7-5fe4-b2b5-6370c4b15764,Headquarters,,,"Washington, D.C.",,,US,true,headquarters
+da2f6ddc-ba5e-5952-b873-63cdeebc618c,171dacae-2415-51ef-869b-e8854644a880,Headquarters,2301 MCGEE STREET,7th Floor,Kansas City,MO,64108,US,true,headquarters
+e708c665-6a23-5fc7-a8a1-401ac6db2c9b,77f31180-1af2-51dc-8f89-ee890e8219f2,Headquarters,,,New York City,,,US,true,headquarters
+765290d6-74d6-525e-afbc-cf1b656f9c1c,76cfe1b8-e6a0-57f9-bfb4-7471fc136f80,Headquarters,233 S WACKER DRIVE,STE 8000,Chicago,IL,60606,US,true,headquarters
+e8809bd0-13d4-5002-943e-6ccdd946b4ef,c79f3981-df2c-51c1-a541-57a3eca46f0e,Headquarters,,,Chicago,,,US,true,headquarters
+c6374c98-e879-5ad5-bf07-969639fd1f6d,8cfbf77b-f77e-5b1a-95e2-1300b9c50689,Headquarters,19 DUNCAN STREET,,Toronto,ON,M5H 3H1,CA,true,headquarters
+196c784f-547b-5bc6-a88e-e12c571dd27c,43e15b26-4e91-5b3e-a909-b6a35e622023,Headquarters,,,Atlanta,,,US,true,headquarters
+99ae57b0-8d72-5e91-b2e2-f124f5ab5ff4,9a13ecc4-b61c-5d05-9b58-2ed85dbd3f5f,Headquarters,,,Chicago,,,US,true,headquarters
+e2d63223-8853-56d0-bc27-e9de57fe8857,2034ac7c-900e-5eb6-b893-a66ebf7c75b2,Headquarters,,,San Francisco,,,US,true,headquarters
+73a31704-e33a-5cf7-a45f-38178f37bfe0,fe3e6bc3-8de1-5cc6-99c8-ee737b536b86,Headquarters,,,London,,,GB,true,headquarters
+d5c1a4d9-ca57-56d5-9ca4-35d28970f368,9438f352-dfd3-54e0-a939-e715b776c980,Headquarters,,,London,,,GB,true,headquarters
+e6e433cf-d6a8-5013-9760-88b87abae20e,b71f2a9e-9883-5728-82c0-fdc6e215c974,Headquarters,,,London,,,GB,true,headquarters
+b27a6bc5-62dd-5c61-8375-ac773ea7dd72,e145d3cc-a206-5306-8a78-0d0b9bdc672e,Headquarters,,,Santa Clara,,,US,true,headquarters
+d5d4c845-0be2-5a4e-8913-e12e5d55a7aa,4153f832-b670-5ab4-a090-b428a6108c32,Headquarters,De Run 6501,,Veldhoven,,5504DR,NL,true,headquarters
+761de07f-97db-5f45-87cb-bf4939080d77,0bd77b80-0d5a-5129-a544-2e16b66d5771,Headquarters,Am Campeon 1-15,,Neubiberg,BY,85579,DE,true,headquarters
+0ad6a273-6b6d-5f8a-ab9e-7464a42cf368,b2e592d3-e3af-589e-ad68-1c5c16feac2e,Headquarters,39 CHEMIN DU CHAMP DES FILLES,PLAN-LES-OUATES,Geneva,GE,1228,CH,true,headquarters
+c1804256-9a9b-511e-8201-89a745ee4270,8489e21e-0d80-5994-a806-e4d910d0b39b,Headquarters,High Tech Campus 60,,Eindhoven,,5656AG,NL,true,headquarters
+330c5f5a-ca81-5db2-813a-3acf58eae995,5ee148eb-85a6-5054-8e13-db08226a1660,Headquarters,12500 Texas Instruments Boulevard,MS A3000,Dallas,TX,75243,US,true,headquarters
+f17d1f4c-20e5-5d67-874f-c6ef723d3315,ec428102-891c-515d-82e4-277437bba081,Headquarters,5775 Morehouse Drive,,San Diego,CA,92121,US,true,headquarters
+41f903a4-77ca-53d3-8b49-c1f39917b717,6a0ee979-4e57-5fcb-ba62-f641de8c1002,Headquarters,Mercedesstraße 120,,Stuttgart,BW,70372,DE,true,headquarters
+32690ce9-cedc-50da-a3f9-f2962a710e9a,842a4b8c-007c-59c5-b49e-ab72f4ae8b35,Headquarters,,,Dearborn,,,US,true,headquarters
+cb039ff5-5038-53fb-b14b-5c1d112cde72,8942f696-2283-500c-b552-609a8e0e9083,Headquarters,300 Renaissance Center,,Detroit,MI,48265,US,true,headquarters
+a02e6f54-9263-56fb-bb54-21e5ad1e0ad3,8bafaaa8-92f3-5ef0-b6a3-9e1f481d4a58,Headquarters,虎ノ門二丁目２番３号,,Minato,,105-8404,JP,true,headquarters
+b207934a-e290-5670-b076-8cfb0ca00829,a1e4afc0-d029-5a1a-a706-ccd0233300f0,Headquarters,서울특별시 서초구 헌릉로 12 (양재동),현대자동차(주),Seoul,11,06797,KR,true,headquarters
+6e86d2d8-1ae1-5b60-bc6e-2fa055b719c8,3fc7533b-08ba-56a9-b9b6-fced70863052,Headquarters,"GATEWAY BUILDING , APOLLO BUNDER,, MUMBAI, MAHARASHTRA, INDIA,",,Mumbai,MH,400001,IN,true,headquarters
+17c72aad-8c05-508f-a33f-c0230241ac65,3152eb60-32df-5dbd-ba8f-809653b97e75,Headquarters,,,New Delhi,,,IN,true,headquarters
+e39ceb67-b3e6-5a21-a9bd-cb3ac08d9154,7ca870c7-9deb-509d-9dee-4df4234a34e4,Headquarters,122B AVENUE DU GENERAL LECLERC,122-122,Boulogne-Billancourt,92,92100,FR,true,headquarters
+ea18bf6a-651c-5ef7-9775-688d3530c483,759b843f-b525-51af-bf3d-d397f185761d,Headquarters,5205 N O'Connor Blvd,Ste 100,Irving,TX,75039,US,true,headquarters
+fec1c584-0e07-577f-b4c7-2b60619ca9d3,e9de14c7-f848-5c3f-a980-d40b780e0e73,Headquarters,1 John Deere Place,,Moline,IL,61265,US,true,headquarters
+cdeb1c96-1d99-5fca-accb-b76d9d2b4cf1,ee508ad2-726f-5640-91cd-ae0e49962ade,Headquarters,Kungsbron 1,,Stockholm,AB,101 30,SE,true,headquarters
+1950381e-76eb-5e23-a7e2-56bd249f7fc0,9e01f443-a4c7-5877-a795-930f7b21b807,Headquarters,Box 73,,Lund,M,221 00,SE,true,headquarters
+f990b4e4-694c-53f0-a65a-5ce2caf4a706,79334007-926c-569f-9149-5f6e20b47648,Headquarters,Ulmenstraße 99,,Düsseldorf,NW,40476,DE,true,headquarters
+a696a26a-7fc0-53c1-b177-9af03baaee10,629d2a46-3ab7-5055-bba8-1d6663cdc180,Headquarters,Zugspitzstraße 140,,Augsburg,BY,86165,DE,true,headquarters
+9a035120-bd6a-5f81-979b-facfc70a69fe,f07286e4-80eb-5855-9cbd-df6a53eddcf1,Headquarters,"L&T HOUSE, BALLARD ESTATE",NAROTTAM MORARJEE MARG,Mumbai,MH,400001,IN,true,headquarters
+a23c58fa-743b-5cc3-bbb4-626d57cb8d68,613c9ac0-7e0c-54cd-9044-97012853c448,Headquarters,BHEL HOUSE SIRI FORT,,New Delhi,DL,110049,IN,true,headquarters
+4ba44e51-595e-5723-aef6-46d0de665051,bbba04e3-0034-5027-ba84-19f5c7388ed3,Headquarters,Carl-Bosch-Straße 38,,Ludwigshafen am Rhein,RP,67056,DE,true,headquarters
+d2434303-6d30-5d76-83cd-f06edce9ab1d,11df525a-d7e3-5c69-912c-df27ee2bae71,Headquarters,28 LIBERTY STREET,26TH FLOOR,New York,NY,10005,US,true,headquarters
+16c23805-0422-56f4-bdeb-a3bc0425bd67,1eb8d75c-2069-5a58-abcb-6f989f2a1768,Headquarters,,,Mumbai,,,IN,true,headquarters
+581a81e7-1e06-5d33-91e4-0210868b0e04,d0c69c76-832b-5973-ae80-681115b288e4,Headquarters,"21ST FLOOR, ONE UNITY CENTER,SENAPATI BAPAT MARG, PRABHADEVI",,Mumbai,MH,400013,IN,true,headquarters
+bd027448-8c5c-5d95-afe4-ca98f1a8a9f6,a2f9f5b3-ae82-54ae-8b53-bba2703a4491,Headquarters,"Level 18, 171 Collins Street",,Melbourne,VIC,3000,AU,true,headquarters
+0e0c90b6-4b4f-574e-ae06-d2a596d5c6c3,d169e3dd-fd59-564c-bd03-7a292ac77041,Headquarters,,,Melbourne,,,AU,true,headquarters
+a91d12d4-fc6a-53f1-ad78-fc8381c08a61,cc10683c-4edb-57fd-a26f-d7723e224163,Headquarters,ThyssenKrupp Allee 1,,Essen,NW,45143,DE,true,headquarters
+d30416e3-908d-50ba-8f6d-b78e57596235,2f61a726-871a-5a98-add7-d8ec5e05656c,Headquarters,MENDELWEG 30,,Leiden,ZH,2333CS,NL,true,headquarters
+af5095f9-320c-5bdb-b6ab-5b100d141816,25923d14-3240-58ab-bbfb-71ef7db3ab12,Headquarters,,,Chicago,,,US,true,headquarters
+308a8fd4-64fc-5c8c-96df-c89fffa0f158,137fd720-fa0f-53ca-a81d-d4bbd6c08a7e,Headquarters,KINGS PLACE,90 YORK WAY,London,LND,N1 9FX,GB,true,headquarters
+3a22ff00-ce8b-5477-8589-7dcee2cc1a67,d9a9ff8c-33e0-5597-95e7-7bcd43589bc5,Headquarters,Avenida Brigadeiro Faria Lima 2170,Putim,São José dos Campos,SP,12227-901,BR,true,headquarters
+70026899-45d5-5d57-8123-652308dc0d9e,6236ff99-194c-54d9-9cce-80916bed2080,Headquarters,,,Bengaluru,,,IN,true,headquarters
+f0a3bbc7-9bae-5517-be42-7eadc211ca5f,d78a184d-ee4d-5a3d-bffc-d049a852a081,Headquarters,,,Singapore,,,SG,true,headquarters
+355c149a-5f6f-578a-b3b7-6b9a207d31a3,38919118-76bc-5e0a-bdcf-0afc5794aa21,Headquarters,2825 AIRVIEW BOULEVARD,,Portage,MI,49002,US,true,headquarters
+c606d149-7e71-55c9-9381-07efd15bc084,8ec10eed-059e-548b-826a-073e193899dc,Headquarters,Holtedam 1,,Humlebæk,84,3050,DK,true,headquarters
+2b182a06-8013-5f62-a2a8-68fc9ba80f88,63a56d6e-6f77-570e-9517-bb8427513b40,Headquarters,,,Sydney,,,AU,true,headquarters
+e6666803-b838-5607-a7c7-5f3149f8359e,e3b45560-8c36-5749-9ede-879f73736bc3,Headquarters,東中島一丁目3番14号,,Osaka,,533-8555,JP,true,headquarters
+a2a8c5c0-7636-5fca-ae18-5dbdce9e9df8,649689b0-92c7-570c-894e-ef201f94b4d5,Headquarters,,,St. Louis,,,US,true,headquarters
+7776da7b-1ab8-5e97-bcfa-22b8c6010524,b3d499dc-50ad-5c7d-849e-4aab50001b0c,Headquarters,1 KALLANG PLACE,,Singapore,01,339211,SG,true,headquarters
+96895cb7-302c-5cda-9594-310c18a0e023,83260f49-8ada-539b-993d-b0b447f7f2ce,Headquarters,10800 ROOSEVELT BLVD N,,St. Petersburg,FL,33716,US,true,headquarters
+4cc0f431-2933-5b97-8be5-911b32db0f9c,22e43e92-4fb4-5163-87f4-e2b621fd8202,Headquarters,2700 North 1st Street,,San Jose,CA,95134,US,true,headquarters
+42ddae05-131c-57e1-814a-95d11edcf2ce,08fcd122-42a0-547a-be51-ba930132ac74,Headquarters,,,Addlestone,,,GB,true,headquarters
+88c1a68d-f80f-5ab6-a500-31505dd3a77f,fe0b541a-5f8a-51e4-aace-43f9599891e2,Headquarters,Revontulenkuja 1,,Espoo,18,02100,FI,true,headquarters
+1cf41d06-577d-5565-824e-32539a5ea540,b0ec8ce2-8570-5115-9452-8b9c693c15c3,Headquarters,,,Dubai,,,AE,true,headquarters
+3d4808d8-c999-5a7b-8293-9191280d904c,05aa4905-230c-56fe-be63-06a75b320bd2,Headquarters,,,Bengaluru,,,IN,true,headquarters
+b539ecd2-f9f9-5bd5-9f4e-b77b6198be94,d11980b6-2cb0-5db7-97b2-e8909faae821,Headquarters,,,Milton Keynes,,,GB,true,headquarters
+8e65d347-0ccd-5d4f-a373-6cbfdda5904c,496f6a35-e217-5257-aa17-d323e4dc94cd,Headquarters,Fridtjof Nansens plass 7,,Oslo,,0160,NO,true,headquarters
+298bce21-1b60-508e-a269-66813a096969,fac55b9b-8f6c-56cd-99c7-7fc3bfca0896,Headquarters,,,Bengaluru,,,IN,true,headquarters
+0ced18f4-610d-5f9c-8a75-6a3f26725a69,86e1243a-84e5-5278-91e3-127061c3ba9d,Headquarters,,,Salt Lake City,,,US,true,headquarters
+e396df5d-ffff-5acc-9e85-c0b0b624346d,fa0c55e9-5213-5097-8efa-342278345092,Headquarters,,,Noida,,,IN,true,headquarters
+ffb3482e-fa8d-5dde-8322-488e742209a0,9793719a-7720-57bc-a05c-9a0635ca7c0e,Headquarters,,,Córdoba,,,ES,true,headquarters
+9d76e206-81f9-51a3-b572-acf9471e80df,1c6c8541-f586-50f2-bf4d-c99c61037714,Headquarters,,,San Francisco,,,US,true,headquarters
+54319e86-ee1a-5f2a-b918-c5dde5d738eb,f62af840-940a-5d3d-bceb-e6d12b1f6862,Headquarters,,,New York City,,,US,true,headquarters
+a073fbc9-7e95-596d-bd6f-318343b60c04,ce6155b1-e8a6-5d7e-bd0c-19f9a52a6474,Headquarters,NEAR SHARDASHARAN SOCIETYBHAVANI SHANKER ROAD DADAR,,Mumbai,MH,400028,IN,true,headquarters
+f3155a10-ad09-5708-8128-911b4d9ffd7e,4f121fff-61af-5544-96a8-2fb524e2f612,Headquarters,,,Watertown,,,US,true,headquarters
+1e8675d4-068a-5ab1-bd33-5930f57ff46a,ab847267-03a1-502e-8ce2-8105e3a1d073,Headquarters,,,Brisbane,,,AU,true,headquarters
+29268aae-c813-55e7-812a-9ede7fe53950,9f793be6-42b0-5b06-b9e1-caa22cbb4165,Headquarters,,,Acworth,,,US,true,headquarters
+a4acb9d0-2ad7-5051-ad5f-976b869c2105,b4ba5ee4-3939-5433-9f10-4d4269ba9d73,Headquarters,,,San Francisco,,,US,true,headquarters
+8df68673-f27e-50e3-8daa-c4532142291b,d508f8dd-5d06-538e-a75a-1fe116b806ef,Headquarters,7900 Harkins Road,,Lanham,MD,20706,US,true,headquarters
+ce5ee603-32ab-5f1a-bea0-50f727385fcd,82961e00-a3a3-51f8-bfa0-a36f733b55d7,Headquarters,650 South Exeter Street,,Baltimore,MD,21202,US,true,headquarters
+04d66a01-35fa-50d5-ba4b-8aeb6610968e,de07aa98-9cd1-58c1-918a-fc84bc726544,Headquarters,,,Santa Clara,,,US,true,headquarters
+419d92fb-2219-5647-bbf3-5eb419e00ba2,835a982a-424e-524f-bcf1-f8117732c56c,Headquarters,,,San Francisco,,,US,true,headquarters
+2e4284bc-b375-5e27-82aa-eedfa6a3a27e,be10cb95-6896-50d4-ba13-9d3e31bc5871,Headquarters,,,Toronto,,,CA,true,headquarters
+b84de4f0-2d19-5f52-8c77-bfd234508b88,01801a92-d667-5715-aba4-9f28920608df,Headquarters,,,Mountain View,,,US,true,headquarters
+62755c71-e38a-506d-993f-415958485954,8edd3bcf-2ed4-5180-91b8-51908c7377df,Headquarters,182 North Union Avenue,,Farmington,UT,84025,US,true,headquarters
+6b203458-c963-569b-a510-204500032c03,9eb78cfb-0dd4-5063-8149-a852caa74eb9,Headquarters,,,New York City,,,US,true,headquarters
+5dc6d0a2-58f8-546f-8e72-cce32e8473fa,ccd6fe6d-9b20-5b52-b338-e4a33b67fc6c,Headquarters,,,San Francisco,,,US,true,headquarters
+cce9e901-f63a-5782-a409-3e29aefcfe77,aa87b931-bbaa-561f-81e6-f4fbb3c7f1a1,Headquarters,,,Mumbai,,,IN,true,headquarters
+64c2ccac-da7a-5bf7-b8a9-938a70d41371,a0fe8f58-f35a-5ced-a217-b654932c12f5,Headquarters,4225 E Windrose Drive,Suite 200,Phoenix,AZ,85032,US,true,headquarters
+f54aaf71-de7e-5198-8215-fd243f0ef93e,819f9f41-02ba-59c1-887f-45eb2640df85,Headquarters,,,Princeton,,,US,true,headquarters
+33898580-6835-5853-af44-168d446a65ff,31d48a2c-385b-5eb6-8662-3e1dc68506aa,Headquarters,,,Cupertino,,,US,true,headquarters
+00c31150-0ce1-5755-994b-5b825360bbd7,0a95637e-23cb-5393-aac5-d927dea11eef,Headquarters,,,Princeton,,,US,true,headquarters
+e1570fa9-df7a-50d7-9a58-359f41342b4d,68f799a8-5709-5dd2-a596-b690643d15b5,Headquarters,,,London,,,GB,true,headquarters
+94ce1af5-c550-5cfc-8517-456c9c5febcb,5e956c17-a46a-5d41-8c5f-e6a60a9b4473,Headquarters,"1621 N. Kent Street, Suite 120",,Arlington,VA,22209,US,true,headquarters
+42e09ea6-92f4-56c0-80cd-14dbf2be20fe,14cbdc86-8f3a-571c-9bf8-df8437b26883,Headquarters,,,Oxford,,,GB,true,headquarters
+b4a4c514-0e6d-52ba-8841-4e16aba1e99e,8897f5c6-b1dd-531a-aefe-7687f8a45e48,Headquarters,,,Baltimore,,,US,true,headquarters
+193f452c-d160-5b3b-a1c1-4e4f8a685f01,1489d4ee-2812-5c02-9eca-7cb3e3621c93,Headquarters,,,Paris,,,FR,true,headquarters
+f0a8a3c2-752f-52c7-962f-b6888a76a297,48175f67-9a68-59c5-b462-875026af31a5,Headquarters,,,San Francisco,,,US,true,headquarters
+bf677d44-6506-5469-a18c-878ce42b7907,1ecdede0-3912-58a2-b298-820cf350c014,Headquarters,,,Delhi,,,IN,true,headquarters
+cf5cc300-5ae2-5093-a631-201499d3078a,9da3a189-59b5-5271-a6b9-73e4678e9ffc,Headquarters,,,Bengaluru,,,IN,true,headquarters
+22bc0c27-ce39-5255-8f7e-41f0e102142d,ba67a45a-efd5-50eb-aa48-df729cd293c5,Headquarters,1445 Ross Avenue,Suite 1400,Dallas,TX,75202,US,true,headquarters
+0cb4774e-6778-503e-aa19-668272bb0563,1d1a9b0e-1480-5c6d-a6bc-f7ea80891344,Headquarters,200 1st Str SW,,Rochester,MN,55905,US,true,headquarters
+6d732cd3-25e5-5e4a-8834-7419f7589869,b9a89148-e6e2-5df8-8ad9-e194267e31f0,Headquarters,9500 Euclid Ave,NA4,Cleveland,OH,44195,US,true,headquarters
+9a64104a-ea87-5163-abad-b93cbf6a4d70,f9a3f449-a0b1-516b-8f9f-8716c8fbed31,Headquarters,,,Sydney,,,AU,true,headquarters
+4448ac6d-8398-5c22-ae15-8b6fc5b6d6c1,d86129a3-710b-5a8a-bcb0-9572cf68dda0,Headquarters,Else-Kröner-Straße 1,,Bad Homburg vor der Höhe,HE,61352,DE,true,headquarters
+a4f2b0b1-8817-57f8-ad72-467c197d3d70,8234d5e9-c012-58c7-89d8-ec60c90ceeeb,Headquarters,,,Berlin,,,DE,true,headquarters
+3ceb4a70-684c-5080-9c93-aff11a862f97,ffe01c9a-c2e9-5ac5-a11c-96640798a60a,Headquarters,,,Bengaluru,,,IN,true,headquarters
+c2c81c24-2676-50de-878e-7b9a8592ec56,e3321e52-c63a-5b94-8a38-2d00a9391098,Headquarters,,,New York City,,,US,true,headquarters
+b830cb35-dae0-557b-8382-a81e914c2fa2,816d8e20-e7db-54da-b5c5-fc70d55807fd,Headquarters,Siemensstr. 3,,Forchheim,BY,91301,DE,true,headquarters
+b58ae1d4-4843-51c5-ae7f-bcb34ac6c1bd,9fab3c2d-1729-5f63-92c1-26da28eb60aa,Headquarters,,,Chicago,,,US,true,headquarters
+d194af92-f090-509b-8f14-11bec3ce6611,d8bb60f5-9b84-54c0-a2d8-16452e46a3f2,Headquarters,100 Abbott Park Road,"AP6D-2 D312, Abbott Park",Green Oaks,IL,60064,US,true,headquarters
+e302c666-6198-53b8-b28f-585dca4c7fd2,6a486bda-8646-506d-bc2e-f1c1cbb111cc,Headquarters,6340 Sequence Drive,,San Diego,CA,92121,US,true,headquarters
+2e01100b-f945-540e-af7b-6db774458291,cf026046-bffe-5506-a57a-5c991e4806bb,Headquarters,300 BOSTON SCIENTIFIC WAY,,Marlborough,MA,01752,US,true,headquarters
+71352bef-cefb-5cec-8668-4826b2436de8,2fe8060b-ebc2-57d1-85c9-bc27d1479d7a,Headquarters,,,Auckland,,,NZ,true,headquarters
+f094554b-7d91-535f-9564-a408e4d79aa9,4328edc4-70ab-51c7-9af9-1f557802e3e8,Headquarters,,,Stockholm,,,SE,true,headquarters
+846acd8c-cec3-5c39-aedc-fc3faa26cc9e,d5adc74c-200e-5d06-a684-edc9fb60c144,Headquarters,Box 8861,,Getinge,O,402 72,SE,true,headquarters
+6bb638d8-027e-5eb7-a783-016eed9fe473,0769d456-94bf-5cbe-8d38-9643194ebe11,Headquarters,,,Burlington,,,US,true,headquarters
+989a2f21-2712-58aa-b480-f185db131309,97101b3a-8a0c-5e1b-89af-4398dc48b0f5,Headquarters,500 PLAZA DRIVE,,Secaucus,NJ,07094,US,true,headquarters
+42e2f371-39bc-576c-933a-2a201265bdfb,a7239233-f4c9-5a0c-96ce-b151f77d8fdb,Headquarters,,,Delhi,,,IN,true,headquarters
+eb765b37-d52f-529d-b844-9f35b145eac4,2b5a8013-d250-5ccb-88ee-8d1c489bd11b,Headquarters,"23, Val Fleuri",,Luxembourg,LU,1526,LU,true,headquarters
+5baee952-5ba6-59c5-ac3a-0d68271351c0,1195afa1-34bd-52b7-8f90-3d010b76ffec,Headquarters,,,Munich,,,DE,true,headquarters
+48ae7ab2-915c-5fc2-9c0d-63338c34e523,fc047ec5-d030-56b6-b6a2-6593f974ed36,Headquarters,5200 ILLUMINA WAY,,San Diego,CA,92122,US,true,headquarters
+4d47853d-1ceb-5375-a69a-1754c845203f,a4a7f170-5378-5b87-ae11-b9ad0db6651e,Headquarters,HULSTERWEG 82,,Venlo,LI,5912 PL,NL,true,headquarters
+46b76f39-1ef8-5388-981c-26f831718a7e,566a2c5b-6a07-5f54-a14f-c4fedd84d362,Headquarters,,,Redwood City,,,US,true,headquarters
+6e38ce3c-bf73-58d1-9ffd-56bac9c90304,13765d54-f6f2-5a9d-951d-d5302819e067,Headquarters,79 NEW OXFORD STREET,,London,LND,WC1A 1DG,GB,true,headquarters
+94c0c64e-c662-5886-a227-250b6cd823c9,5ee38047-5a2c-5722-a803-33d807c154d6,Headquarters,46 AVENUE DE LA GRANDE ARMEE,,Paris,75C,75017,FR,true,headquarters
+b615c7b5-6a1c-5b10-ac6c-e253996c1e39,31d65964-f914-57d2-8c3f-20c9e5285d37,Headquarters,Kaiser-Wilhelm-Allee 1,,Leverkusen,NW,51373,DE,true,headquarters
+a32314d9-82a2-51a6-a0c5-9201c1eb1619,43e5ac71-a695-5e09-932c-e82201412a63,Headquarters,126 East Lincoln Avenue,PO Box 2000,Rahway,NJ,07065-1310,US,true,headquarters
+972799af-0a56-5274-b7c7-f37e326731cb,58957d2c-3c78-5cb3-b8c6-94cb7a8b395a,Headquarters,,,Mumbai,,,IN,true,headquarters
+8ee7f7a1-bcad-55ef-83e2-293cc6845c8c,d1cbedc1-47ef-58ea-b26d-a8e2cf54dbf2,Headquarters,,,Pune,,,IN,true,headquarters
+279b9549-42ce-545d-967b-aac599ff4857,1125fbc2-efbb-53d8-943a-05f790b36531,Headquarters,,,Verona,,,US,true,headquarters
+ffba1e4e-95a6-582c-b135-943651f76802,ac5a2eb4-6d97-584a-9143-d135d9271644,Headquarters,311 Arsenal Street,,Watertown,MA,02472,US,true,headquarters
+fc976dba-a3d2-5798-9b66-f7b8362d7bf3,eafedccd-b2ca-59f8-8cca-5ed6864ee1ae,Headquarters,7000 Cardinal Place,,Dublin,OH,43017,US,true,headquarters
+8a3f6403-2d90-5985-8abf-3e37dd826267,1aaae551-1ed5-5004-843e-6f4f29f8104d,Headquarters,220 VIRGINIA AVENUE,,Indianapolis,IN,46204,US,true,headquarters
+db5cb7c0-9e5e-5f5d-be3d-d1ace85e07fa,15b7e8b9-1b07-537d-9750-05df2baf412f,Headquarters,,,Chicago,,,US,true,headquarters
+dfd8f37e-2b7d-5dbc-a27a-5b32d2ea76c6,6ab9274d-3c78-5efc-8a3f-961da81a3f9b,Headquarters,,,Los Angeles,,,US,true,headquarters
+05f5bda6-7b6d-5f22-9de9-6ebcf21d14ea,b4d8e6d6-f8d7-5285-88d7-a0275ea491c7,Headquarters,,,San Francisco,,,US,true,headquarters
+0d73defe-5c8f-5d4c-854e-260232c439b0,42cab51e-ec37-5853-abf4-613ccb6bbed8,Headquarters,,,New York City,,,US,true,headquarters
+b786d95a-c213-52c5-b0f8-7f0e5e884970,7a61b68d-2799-56e1-83cd-8b193fd2d309,Headquarters,,,Burlingame,,,US,true,headquarters
+fbb53e22-0ce0-5ab9-832a-037907067bba,c61e9b1b-326c-5db1-b854-33776b738a83,Headquarters,2701 Olympic Boulevard,"West Building, Suite 200",Santa Monica,CA,90404,US,true,headquarters
+a92405e9-d9c8-577c-83c2-10170d822561,3caabfe3-09b3-5133-b2f2-86c6092d7463,Headquarters,2400 Ellis Road,,Durham,NC,27703,US,true,headquarters
+8bcfc78f-e0b5-573f-9e9e-285d0b78ceb3,a79b26f4-cda2-58b3-b9a6-f0b52c323bf9,Headquarters,,,New York City,,,US,true,headquarters
+d18079e5-dd94-5d7b-a4f2-f90e999abcdf,59b2cc58-0b6a-5dd3-a3ac-4208bf142f14,Headquarters,,,Hangzhou,,,CN,true,headquarters
+b05cf490-276c-55b1-91ac-27c1b4a7d4e3,3588d0c6-e144-5f68-ab3c-a1b994224348,Headquarters,,,Bengaluru,,,IN,true,headquarters
+1607e8fc-b9fe-52a1-8107-64a0e0110eef,c64d9b10-9756-59ea-aee7-08f997ddb63f,Headquarters,,,Singapore,,,SG,true,headquarters
+612a4631-be58-58e2-9785-ad610d47907e,32d36844-ce31-50e6-b637-b0ac23f299f0,Headquarters,,,Riyadh,,,SA,true,headquarters
+d107d942-f50c-5f9b-bcef-c602efa89ae6,e41aed4f-4969-565e-8117-2b9aeb8d82e8,Headquarters,,,Noida,,,IN,true,headquarters
+935b6952-1056-5e07-a9e0-850da4b974c7,b2fe42df-76bd-5a19-a5e3-f67e2ed1a765,Headquarters,,,San Francisco,,,US,true,headquarters
+5bf7b4d4-ad4f-59ac-a82e-9b122165558c,59ae509e-c4d3-5868-8e82-5ea308590419,Headquarters,,,Ikeja,,,NG,true,headquarters
+a83a38a4-f931-5e9d-b7a4-11220d61fe61,650252d1-c0ad-5b86-835e-a6097216a4a4,Headquarters,,,Jakarta,,,ID,true,headquarters
+33dee0b1-204a-5f81-9838-96e832a8422f,7c592721-0a8b-50e2-b6d7-db2946fb548d,Headquarters,,,Istanbul,,,TR,true,headquarters
+6f4e6fa0-c49e-5141-9e95-f926afc7c0a3,c0468064-76ca-5577-adb4-c56ea53f6cf5,Headquarters,,,New Delhi,,,IN,true,headquarters
+eee3e673-e6fd-5167-8289-74a81e61192a,50d96009-e291-502a-a33a-c4e0fed41c12,Headquarters,151 O'Connor Street,First Floor,Ottawa,ON,K2P 2L8,CA,true,headquarters
+401696e9-c7d1-5885-aa33-238e888e8922,c10e3e32-5c94-514f-88cf-08bed4c5950b,Headquarters,,,Paris,,,FR,true,headquarters
+335af762-13f6-532a-aa31-b480ce2e853f,1eb25e86-23ea-5ff7-9c43-3f1eb3999da9,Headquarters,,,Bengaluru,,,IN,true,headquarters
+88d9474b-e3e8-57b6-a378-4b2b57ef9416,79fe637c-3d86-51eb-9be2-1fc3dfd6a0b0,Headquarters,"4 Copley Place, 7TH FLOOR",,Boston,MA,02116,US,true,headquarters
+174934e2-3373-5c51-b261-4805775046f8,3409a708-c936-57e0-b16c-34257ca0e998,Headquarters,,,New Delhi,,,IN,true,headquarters
+cede0359-2617-5c26-8c54-715daf6d315b,4e46c678-d691-57fd-8a77-c892344734d4,Headquarters,,,Hamburg,,,DE,true,headquarters
+325b6cca-7646-566b-be27-16e85b8a7185,478aea09-5b06-5e71-9a29-006ede0c7b7b,Headquarters,,,Munich,,,DE,true,headquarters
+6eec2242-f7a6-5705-8764-caff2ec718c3,aeb0e969-080c-546a-94a5-5dc96eaa6765,Headquarters,1000 Nicollet Mall,,Minneapolis,MN,55403,US,true,headquarters
+33c973f6-1d61-5548-a94f-6fef59a46ec6,abfe3695-6830-5b10-9d73-f9c8cbad17a3,Headquarters,,,Dubai,,,AE,true,headquarters
+fdcf3ef0-585d-52e0-9958-def4d3b1a260,f626f884-05fd-5319-8c14-0f17ea3e9c43,Headquarters,,,Mumbai,,,IN,true,headquarters
+f6514bbf-5577-5fae-9060-170eb9b7a2d5,074fc12f-6ab5-56a2-8a09-8cf5cdd29b31,Headquarters,PO Box M978,,Perth,WA,6843,AU,true,headquarters
+b2d6fe22-8e75-59c8-95fe-0003472607be,eef37805-a248-5e62-85cd-bad7ddc2a128,Headquarters,,,Melbourne,,,AU,true,headquarters
+14a98c6e-28cd-5eb3-9f56-d2224a3f8d8e,dc3ac86c-3902-5662-892f-b885665c0681,Headquarters,,,London,,,GB,true,headquarters
+c7ff71db-543f-5301-b130-931583ae8ecd,cda10019-d64c-51a9-bd76-56341dbc8d0c,Headquarters,7601 Penn Avenue S.,,Richfield,MN,55423,US,true,headquarters
+8b29bced-aedf-53a2-b82e-8b0bf75dfce9,eed8c8be-c012-5821-b475-bf741a130858,Headquarters,C/O John Sullivan,999 Lake Drive,Issaquah,WA,98027,US,true,headquarters
+9827e815-3f09-5352-9a39-ff819faa0f23,613b9759-dcf5-5e15-848c-87b5a7390679,Headquarters,,,Dubai,,,AE,true,headquarters
+c2d48ec4-cd4b-5a9b-8640-d35d15a11256,91d196ec-491d-5048-9efe-68003f39c853,Headquarters,,,San Francisco,,,US,true,headquarters
+76431fc5-348b-58e1-ac5f-4d408e3f79ec,dcd6c96c-2f8f-579f-804b-c20f21942444,Headquarters,,,Solihull,,,GB,true,headquarters
+dee33fb7-bdf0-5fd0-93ba-722bff781473,8e4c0f98-6d0a-5e5d-bf19-95e4fdc28d3a,Headquarters,,,New York City,,,US,true,headquarters
+791bd731-adbc-5c5f-9633-0bf0acbdcaeb,6922e805-4d16-514e-b463-4f01c3d16c31,Headquarters,TESCO HOUSE,"SHIRE PARK, KESTREL WAY",Welwyn Garden City,HRT,AL7 1GA,GB,true,headquarters
+1cb03c6c-9b1e-51ff-b4e4-8f7f5a01c41a,8dabb6b5-c093-5a96-b7bf-b84b26424a3e,Headquarters,,,Sydney,,,AU,true,headquarters
+94238a4d-1089-5cff-8522-fecbb09d253c,978d94d4-d120-5a99-931b-91334aea3fda,Headquarters,1014 Vine Street,,Cincinnati,OH,45202,US,true,headquarters
+5447d3cc-e0dc-5bbc-b7c2-37bb964c329f,1e592932-fb82-5118-b4c9-cdb3fb81bc41,Headquarters,,,Mumbai,,,IN,true,headquarters
+3e48b799-9364-5ef5-bd9d-038ade2b777f,e6fdab14-6e26-569e-9186-a03b1c2a718c,Headquarters,,,Arteixo,,,ES,true,headquarters
+04930340-8783-5f2c-adca-e745acde6b6a,379b4bd3-2f50-57b1-9213-a7af1f4bb9b2,Headquarters,,,Neuilly-sur-Seine,,,FR,true,headquarters
+b6fd7e24-f4f2-569d-8d91-404bc44c97d4,1fc1ec46-1dd8-5d4e-8c8b-e77973d1ee38,Headquarters,,,Bengaluru,,,IN,true,headquarters
+407c9a9d-9509-5743-840f-f52832cb2038,48a8fac7-b8ce-5a2d-a2b7-2690cfa8e731,Headquarters,1 PADDINGTON SQUARE,,London,LND,W2 1GG,GB,true,headquarters
+d930d761-9dae-5eae-87c5-c5191cedffb3,fca9ff7e-67a4-5d7b-8547-d7b5769cbd64,Headquarters,2455 Paces Ferry Road,,Atlanta,GA,30339,US,true,headquarters
+06cbb67b-9ff0-57e3-a761-7f5318d8acc2,8c1341be-0d4f-5748-b62d-0e99017bb7c0,Headquarters,"Suite 120, 1000 Remington Boulevard",,Bolingbrook,IL,60440,US,true,headquarters
+05af66fa-a9ed-5fec-b5bb-75ac518c4e12,a26c426f-fb81-5381-ba22-858cd38afe69,Headquarters,,,Melbourne,,,AU,true,headquarters
+fde1b2aa-c483-50c5-9a4c-5296bcbec1c4,8241c9b1-cbbe-583a-8f24-1c51ba9a9979,Headquarters,55 Francisco Street,Suite 600,San Francisco,CA,94133,US,true,headquarters
+2188c1f2-7977-5dc0-a416-2255c33050f8,4848fa34-f231-5edb-9cd1-72088f1f7f21,Headquarters,,,Menlo Park,,,US,true,headquarters
+fd718468-367b-5c62-b9c1-73e7bdde115c,eeb6e087-c7ba-5b9e-8da4-a6dc104402ad,Headquarters,Hovedgaden 630,,Hedehusene,84,2640,DK,true,headquarters
+3b08d40e-74d7-522a-9422-891a7a8e43d6,b7901839-a90e-5bc5-9a7c-28dab93d7db0,Headquarters,1200 3RD AVE,,Seattle,WA,98101,US,true,headquarters
+be82b630-21b4-58bb-ac11-289920cc5f15,fd1c4f03-2703-5f0a-878d-f1de6c66130d,Headquarters,,,San Francisco,,,US,true,headquarters
+c75e13e1-bb5a-5b90-8994-4155af7d11a9,5c58d154-1e3d-55c9-b70a-08d02c7a62b3,Headquarters,26 QUAI CHARLES PASQUA,ESPACE SEINE,Levallois-Perret,92,92300,FR,true,headquarters
+bb6aad19-5614-55a6-93d9-74f4e615b54c,f464dd99-ec96-592e-a144-91c2fb8bc683,Headquarters,,,Osnabrück,,,DE,true,headquarters
+ceb21d4e-df2c-5f8e-974e-4b62f87a86cc,2e614643-ddf2-50f3-87f3-8dc29dc51a44,Headquarters,,,Kempten,,,DE,true,headquarters
+c4d91f75-29bb-5f50-bd3a-be40197393fb,8fdff647-5062-5342-be88-6303d9c34900,Headquarters,,,Holzwickede,,,DE,true,headquarters
+0dbe5fcf-fcde-5dfc-b24f-1010cc5d380c,a5c7b387-c08a-57c4-86ee-b40a81a444ee,Headquarters,,,Hong Kong,,,CN,true,headquarters
+cc033df3-eae4-5ea6-acf2-59e3392265c6,2b36d160-e0bf-5765-98cc-d6ebdf432a9e,Headquarters,,,Mumbai,,,IN,true,headquarters
+16ea94ae-0bb0-5e09-80ac-edad4ecf0040,3ec8e9d9-e568-51ba-a6ba-ebb96dbf89cf,Headquarters,,,Copenhagen,,,DK,true,headquarters
+1cc1611d-782d-53e1-87ed-8f12d7b6d82f,cc1e3c4b-1063-53cc-889a-45ef14b1868c,Headquarters,,,Geneva,,,CH,true,headquarters
+320d449a-9afa-5827-9f2b-1f2a91901e1b,2f78c850-a222-5457-a60c-e4d9f0c66d45,Headquarters,,,Tokyo,,,JP,true,headquarters
+3c967565-c2d9-5606-8dd0-f5333a76171a,f7ed1f3e-b29e-5f2a-9f78-fe6f7cb160f8,Headquarters,9 SAKHAROV ANDRE,,Haifa,HA,3190500,IL,true,headquarters
+46f2ddaa-3c5d-5e8b-82f6-35453359fb06,9b352e03-e798-5189-a8e1-5da40ce9d654,Headquarters,STRANDVEIEN 20,,Lysaker,30,1366,NO,true,headquarters
+8945f879-115b-5d99-ae74-e0c4cb92ddc6,7f09e601-469d-5641-8ec6-40b7a8da5264,Headquarters,,,Singapore,,,SG,true,headquarters
+23e5073e-2f20-56e3-a583-f89c36838294,9337c3e3-7078-5137-b5e6-af3c5cea5ba5,Headquarters,Marmorvej 18,,Copenhagen,84,2100,DK,true,headquarters
+90c851b1-0de5-5f0d-96c1-c958b381e224,5e3f12b9-4a85-5e99-93a4-6bcc00bdd838,Headquarters,,,Gothenburg,,,SE,true,headquarters
+ef976802-ea06-5f8e-be37-ef96591e2662,1e0cffb8-fb38-542c-9236-0d33c35be239,Headquarters,,,Barcelona,,,ES,true,headquarters
+ce748145-c32f-5e73-a0ba-0ca93f0dd263,e70c55bd-a20b-5718-b269-e8e66449943b,Headquarters,,,Hong Kong,,,CN,true,headquarters
+0025d267-c8d3-5b22-8a7b-d8493062df2b,67c2f611-b581-59f4-9f80-3992aa81c0eb,Headquarters,942 South Shady Grove Road,,Memphis,TN,38120,US,true,headquarters
+d6f7c7e7-eb01-5f94-90bf-8290aad7ea62,9346c007-f6d8-5d54-b6bb-e87b03cddb61,Headquarters,185 FARRINGDON ROAD,,London,LND,EC1A 1AA,GB,true,headquarters
+6c6570ef-2582-5ab2-a31d-537408d8d420,3ce48bd6-b803-5bca-b4d3-f04fc068cbd0,Headquarters,,,Melbourne,,,AU,true,headquarters
+33c3e0b0-0d16-53f1-8ae3-da6482fa2eb1,419b0345-7216-5e6d-a42b-74f50c7bcd4b,Headquarters,,,Mumbai,,,IN,true,headquarters
+7099cdc0-af97-5d6b-84ba-f2ad28bfabbc,98df3370-33f6-5025-bf88-f88ebabe75ac,Headquarters,,,Geylang,,,SG,true,headquarters
+77b125a6-1c4f-5586-973e-139ba4743186,578a92c4-b045-59a0-959d-59d1babaeae9,Headquarters,Waldorpstraat 3,,'s-Gravenhage,,2521CA,NL,true,headquarters
+10860983-7174-5705-a9a4-6ea5cfbf6ca1,d52ef1fa-bcea-58f7-83c1-55c9855349a6,Headquarters,,,Chicago,,,US,true,headquarters
+70c17e0d-6924-5f73-9fd0-e8babef280a5,f8aab5b7-b6ac-5b54-b3d0-09b9ebd262bc,Headquarters,,,Sydney,,,AU,true,headquarters
+519760d9-9266-59b5-9856-d7c2426f9f2a,a32e109a-d155-56cb-a3e4-d69633ae9dd9,Headquarters,,,King of Prussia,,,US,true,headquarters
+76e75fba-daa7-5219-a8d9-b189313c099e,d4850067-6f50-5515-9d3e-291bfdd5367a,Headquarters,,,Wilmington,,,US,true,headquarters
+eb242215-bc5a-57d9-a022-1727f25b7106,22ac4802-8369-57b8-9d7d-8dd5921c4dae,Headquarters,"2300 WINDY RIDGE PKWY, 10TH FLOOR",,Atlanta,GA,30339,US,true,headquarters
+089d6dbe-6ba3-5839-bce7-7cf84560e2c2,7237b064-571d-5e44-878b-8fa476116473,Headquarters,,,Hong Kong,,,CN,true,headquarters
+608a213f-4284-56d0-8380-f3f09f90a1ec,12dc429f-705d-57d6-81b0-4861fdc286a3,Headquarters,,,Scottsdale,,,US,true,headquarters
+3a9e99ac-010f-525c-943b-04b31f5b56db,e4cb81b4-a13c-5051-bea6-3f07f91bb849,Headquarters,,,Sydney,,,AU,true,headquarters
+e4f684a3-89a1-5a64-aa94-12aea31b2c46,082193d2-0d89-5858-b45c-04a31fa35ede,Headquarters,,,Gurgaon,,,IN,true,headquarters
+d1b7ad98-3f27-5919-a668-219d01073284,f63128f6-3209-5a57-84ea-bead6a5a5843,Headquarters,,,Atlanta,,,US,true,headquarters
+d90c919b-cc31-5474-93b1-bf1dcc253ff8,beb2ea81-4612-5dff-94ec-6186ac0b4840,Headquarters,5 American Lane,,Greenwich,CT,06831,US,true,headquarters
+09df5bb1-9cc7-5dc9-95e3-c9cfd045d9a9,fcacd7fd-0a35-5e59-8f57-21096fcf77c8,Headquarters,615 J.B. Hunt Corporate Drive,,Lowell,AR,72745,US,true,headquarters
+f954145a-f3a2-5131-a971-8b532152b867,353bd6c8-2232-5abb-9c9b-f7bfe33aec45,Headquarters,2333 Ponce De Leon Boulevard,Suite 700,Coral Gables,FL,33134,US,true,headquarters
+5c829af1-4432-5af8-859c-b33f4413eb27,af48624b-99f0-55e7-b255-c66ced33c2d3,Headquarters,500 Old Dominion Way,,Thomasville,NC,27360,US,true,headquarters
+5616ed7e-d333-55bd-a046-6ac7d8b1f10a,6b2bf807-0ef3-57a8-90e1-4c616df03d14,Headquarters,3101 South Packerland Drive,,Green Bay,WI,54313,US,true,headquarters
+f7ad6df7-e035-56a5-a244-fca9b1eb82d3,d15ee4f6-e29b-5d6d-9c79-31768d57e595,Headquarters,,,Oakville,,,CA,true,headquarters
+40b02bab-264e-5aa7-94f7-484720a39f8c,80a68255-49c3-5eb6-8e71-e3a39d831b7a,Headquarters,,,Essendon Fields,,,AU,true,headquarters
+a6e0006d-dad6-58ac-bb5b-90c38c5f53f3,c76f6b59-6685-5559-a873-410fbce2e9e5,Headquarters,,,Austin,,,US,true,headquarters
+9b838f8e-4d96-58b6-8b6d-5c74884d2636,3563d5c1-bacc-572a-a77f-4f875a77e85c,Headquarters,,,Dubai,,,AE,true,headquarters
+5b50e97a-f8cc-5285-9513-542c6e84f24b,125befc7-1a4e-55d5-b358-f5b3025860cf,Headquarters,,,Dubai,,,AE,true,headquarters
+a1b7f799-1779-5b86-b9e9-ec3d126c66c4,c80cacdf-a077-5428-acad-2a678b88d598,Headquarters,,,Mumbai,,,IN,true,headquarters
+516d69aa-54f6-5bf7-9c33-1f0a48b4ff09,8b3d6f60-6301-572c-9b8e-8a5bc41e6193,Headquarters,,,Bengaluru,,,IN,true,headquarters
+c24bd337-4c6c-5a95-8182-7f0ef911c35e,3be301f2-c3c2-5f16-8985-1ac608e420dc,Headquarters,,,Sydney,,,AU,true,headquarters
+79b2e72c-3195-5ae3-8f28-ded2be213b6d,aa0de213-f193-59f9-9864-f69fff993fb4,Headquarters,,,Sydney,,,AU,true,headquarters
+a8fe0932-34e9-51af-b745-f0ad39eafa5b,93694ec3-2f8f-58f7-9ec8-a51fe92974f6,Headquarters,,,Singapore,,,SG,true,headquarters
+0a1fed12-f23c-5259-b73b-5da46f680437,e395f375-925c-505e-a4aa-367dc1f6f11e,Headquarters,9 Raffles Place,"#12-01, Republic Plaza",Singapore,01,048619,SG,true,headquarters
+bdb72cd4-a165-500a-9005-97f90641cfac,d1d6828d-dd18-59dd-b4d6-4ae53ad8548d,Headquarters,CITYGATE,ST JAMES BOULEVARD,Newcastle upon Tyne,NET,NE1 4JE,GB,true,headquarters
+f264686a-7ff3-5167-aa5e-c71bfd4f4098,9ad27b13-2561-5e47-aba4-ab7cab4d2c5b,Headquarters,,,Bristol,,,GB,true,headquarters
+625f99e7-c961-5f82-8aaf-7eea4ebfd10a,777c3fdd-4c0b-5fae-9056-eba0262e3e5d,Headquarters,,,New Delhi,,,IN,true,headquarters
+930ada73-8da3-53fb-8de4-aa67ded244e4,9b6de7ff-546b-5665-b282-816707e91b61,Headquarters,33 MARGARET STREET,,London,LND,W1G 0JD,GB,true,headquarters
+8efeadfb-7296-598d-8c33-c8555ededa56,56b97a7c-2f69-53f7-a8f1-435691f9e891,Headquarters,,,City of Westminster,,,GB,true,headquarters
+0e65faef-eba5-5578-8a16-0b7c070c59fe,9be16a6a-af2d-56f9-84fe-821f5dee1aae,Headquarters,225 West Washington Street,,Indianapolis,IN,46204,US,true,headquarters
+918abad2-7672-5906-ad47-07cfe94c9f89,41e78fd7-e304-5a2f-ac75-708b643ab59d,Headquarters,,,Sydney,,,AU,true,headquarters
+73a8f238-a31c-5c53-8185-ef5edadcf54a,3b41ab78-b4a5-55bc-bebe-9fd19998e731,Headquarters,16 RUE DES CAPUCINES,14 A 16,Paris,75C,75002,FR,true,headquarters
+4a554eae-0818-5b6f-817f-ce910f54e6ba,91969ca8-176d-5c9f-a26f-7daea8dc57b2,Headquarters,26 BOULEVARD DES CAPUCINES,,Paris,75C,75009,FR,true,headquarters
+14355f6e-1220-5ff1-9687-565335647720,be3e0527-2878-58fa-a60d-a699c2345a82,Headquarters,,,New York City,,,US,true,headquarters
+c3b2ed02-bac0-5a94-beb6-4d939db1ff6e,3b4ad8fd-13a7-5596-9ee5-4c346cf5dc25,Headquarters,,,London,,,GB,true,headquarters
+0430b469-ee4b-5564-a950-323313c94df2,8bcbf8c2-ecde-5621-987f-a97935f5a484,Headquarters,,,Alexandria,,,AU,true,headquarters
+030b7664-c401-50a5-98b6-2caf28012f45,ed8532f9-1ecc-5d5b-887c-c3be3c9bc3f7,Headquarters,,,London,,,GB,true,headquarters
+54b215f7-5745-595d-8891-79a0b11a6d23,29ade0fa-d512-5606-a2d3-7cc661065e4a,Headquarters,,,Melbourne,,,AU,true,headquarters
+32d80fb9-340e-5617-9fe3-63e2c32de6eb,ad6cd80f-c07b-5943-839f-ec4787ec1642,Headquarters,,,Dubai,,,AE,true,headquarters
+8040093b-dd5f-5476-9f3b-0a4ee2ab9cf8,6a48d6f5-dfdc-5bba-ac29-2cee7a3ea8e9,Headquarters,,,Mumbai,,,IN,true,headquarters
+81db6471-5c35-53e4-a831-a767c92da18d,c45b4428-11ee-5833-824f-c75a120086b8,Headquarters,,,Noida,,,IN,true,headquarters
+2ecdff58-cba9-5618-8409-8cf20f84f4ed,978f7bdf-a546-5923-88b8-76de04ef493b,Headquarters,,,Carpinteria,,,US,true,headquarters
+4bc0e1e4-6bf9-5dd4-b0c6-53c62331cbfe,db941f71-7f22-5e8b-a63a-4a7eecc4aa5a,Headquarters,,,Boston,,,US,true,headquarters
+c608cae0-095c-5f83-b057-f7169931542c,3c9415d3-9062-59d9-8e18-8b4ef4c914d4,Headquarters,2201 LAKESIDE BLVD,,Richardson,TX,75082,US,true,headquarters
+417c0e5c-3042-5c76-bcd7-f054545dc8b7,c03121b7-bc10-57e4-89b6-a7d5b055433d,Headquarters,Buddingevej 197,,Søborg,84,2860,DK,true,headquarters
+eef033e4-79b5-5f3b-884f-dbced10f1c61,0da0d24a-b39a-5192-b42f-a222f56c3b61,Headquarters,1973 BOULEVARD DE LA DÉFENSE,,Nanterre,92,92000,FR,true,headquarters
+537104b1-046c-593d-9d2b-e01f7d89df4b,eb9c0ee4-214e-5fd0-bbc0-70da0eb58e48,Headquarters,32 AVENUE HOCHE,,Paris,75C,75008,FR,true,headquarters
+844c7ffa-2d50-5570-b0f6-702ed077fd0b,66598eeb-dd4e-553e-9d5b-73bfdb22158e,Headquarters,Alfredstraße 236,,Essen,NW,45133,DE,true,headquarters
+003341f8-f7d7-5f34-927d-2f0c73d6d403,a61792eb-e0e9-51c4-9c73-8d25373e09d9,Headquarters,5 CHURCHILL PLACE,CANARY WHARF,London,LND,E14 5HU,GB,true,headquarters
+68595d9e-1e2d-54b6-9121-cca192e773ca,8aec12ad-be04-55a8-997b-40252e0bfe66,Headquarters,,,New York City,,,US,true,headquarters
+40531136-e32a-5c4a-ac3a-629a96dfe1db,12addd7c-ec2b-5d85-8495-36e1bdf23cfa,Headquarters,5323 NORTH 99TH AVENUE,,Glendale,AZ,85305,US,true,headquarters
+f66fb27f-6156-554d-8cf5-c3b0436b0d2d,9c868694-4bdf-5902-9881-3e7b21c291cc,Headquarters,,,Mumbai,,,IN,true,headquarters
+128dad1f-fb3b-5854-9b6b-a14467d9ca8f,deb42952-7c16-5a2e-90d1-b9e2d81121b8,Headquarters,,,Alcobendas,,,ES,true,headquarters
+44a09304-df6d-5d7e-85c8-ea00d6bc6e21,dae42df6-b621-5c3c-8709-3d7a490fbaf8,Headquarters,6700 LAS COLINAS BLVD,,Irving,TX,75039,US,true,headquarters
+2f4297b4-7639-5ae8-829c-4304f851888f,13f0f5fb-f750-539a-8d5e-e51f1914d0b8,Headquarters,,,Mumbai,,,IN,true,headquarters
+35a107b7-b560-5dfb-925f-5fa20742f562,f34ace08-1d0b-56a1-95b3-3dfed3b53765,Headquarters,Grafenauweg 10,,Zug,ZG,6300,CH,true,headquarters
+8a5e2a35-7fc7-5fa9-b253-4651fe2e64bc,34f227f8-1271-5e24-aca6-378ec642d16a,Headquarters,42 FITZWILLIAM SQUARE,RATHFARNHAM,Dublin,D,D02 R279,IE,true,headquarters
+6943ac54-ba3b-5e2a-942c-5136255647cc,d4346319-562c-56a1-9b96-aa0850d71c67,Headquarters,Berliner Straße 6,,Heidelberg,BW,69120,DE,true,headquarters
+b42bbc10-3dbd-557a-b5b1-4fa7dca76881,d7d8c659-b7a7-5f48-8fd4-bb4f30d64aa1,Headquarters,B-WING AHURA CENTRE 2ND FLOOR MAHAKALI CAVES ROAD ANDHERI EAST,,Mumbai,MH,400093,IN,true,headquarters
+28c44f4d-1415-5b8c-a07d-7645e85cbc81,4c8e34a7-e04f-5d30-bb2a-4f615036d2e0,Headquarters,,,Mumbai,,,IN,true,headquarters
+1ca41524-7f58-5c87-9b96-0e2ce35a12f9,a1301c14-9ff9-5e9c-baed-290ad31ea0e7,Headquarters,Dublin Road,,Kingscourt,CN,,IE,true,headquarters
+23777691-71de-5869-9db5-3fe4abfd9735,8db26608-623c-57ce-b9f5-0416f906fafa,Headquarters,,,Mumbai,,,IN,true,headquarters
+4cf55f8b-9f5f-5e04-8fcf-00cb2999d7ba,7a7a13d1-13c2-5ed4-ad1f-61e7b599ba2e,Headquarters,,,Mumbai,,,IN,true,headquarters
+e41080ab-90f5-59b2-a9a9-ded2b7eeee97,295e4791-af6f-597f-a445-29f91796a563,Headquarters,,,London,,,GB,true,headquarters
+72cb2339-ca19-50f2-b397-ec9eb1144446,9847d1b2-1f68-54cd-9617-49bd3f8b7f6f,Headquarters,GAS FERRY ROAD,,Bristol,BST,BS1 6UN,GB,true,headquarters
+faad4521-0308-50d0-97d8-fe4235f2ec30,06e7fdaa-57d0-5009-9f1e-60e9a36948f1,Headquarters,,,London,,,GB,true,headquarters
+afb23a4a-9bef-5184-96f7-b0425592052c,89b501ea-ff8a-53ba-b759-0491d5c1bd91,Headquarters,,,San Francisco,,,US,true,headquarters
+34bf6ced-a300-595e-9278-25e827fbbbf2,c4b1dc09-1d7f-51d9-b5d7-ff10f9e9ad04,Headquarters,,,Sydney,,,AU,true,headquarters
+39750237-cb89-5906-8350-9953a8d4e8bc,a07c950d-9b35-546f-bd3a-68aa5707aaea,Headquarters,'s-Gravelandseweg 80,,Hilversum,,1217EW,NL,true,headquarters
+d0ec79a9-a8d5-548f-9d9a-f6be4e05ccf1,ff01a925-edda-51d3-9884-c9625ee9967d,Headquarters,,,Paris,,,FR,true,headquarters
+540568a0-6aed-5421-b443-2b18aad50799,047b52bd-2ad8-55dc-b569-445c5c5372c9,Headquarters,,,Delhi,,,IN,true,headquarters
+6ba5ea17-0801-5161-ac70-5a4fa7cd801e,47d422e9-78f8-50bb-b99d-265082c0e03e,Headquarters,,,Kolkata,,,IN,true,headquarters
+22c8fbf8-6366-5756-ae82-a863481537cc,90a608af-7f7c-52b4-9535-017297b8c66e,Headquarters,209 Redwood Shores Parkway,,Redwood City,CA,94065,US,true,headquarters
+d1cba659-f0d7-580c-834f-ac26dd01b2f2,4c8c5aa6-0246-51d1-9e4d-e2c50b2138d8,Headquarters,,,Saint-Mandé,,,FR,true,headquarters
+ee1c530b-a0be-5211-a686-ffbf16403b66,36324711-4942-5ff4-8c5a-569fe1d27730,Headquarters,110 West 44th Street,,New York,NY,10036,US,true,headquarters
+136e8746-f15c-59de-b946-91747f48f6d2,eb1346b4-a7dc-567b-808f-4830e27398f5,Headquarters,,,San Mateo,,,US,true,headquarters
+358dd5b5-d0c4-5cc7-92b9-8a805d0a35ac,2c91a881-c453-5f6f-99a0-78bec25f22e8,Headquarters,,,Warsaw,,,PL,true,headquarters
+ba02c136-5f5a-57ac-8403-01e0105da4d9,5b5ddd5f-8890-5e90-92a0-01a6e7ce8273,Headquarters,58 RUE JEAN BLEUZEN,,Vanves,92,92170,FR,true,headquarters
+62582fda-4b08-5ef4-a82a-feb3ec69024f,c5845881-a7c2-5197-96c7-ef3ebe2bb217,Headquarters,,,Toronto,,,CA,true,headquarters
+86aec7cb-24b0-57b1-aa6e-2864460205a8,461b633e-ed24-5039-b0af-59f3353146f6,Headquarters,RADARWEG 29,,Amsterdam,NH,1043NX,NL,true,headquarters
+96b29d1a-aa6e-5b79-b260-efa5eb7069b4,c8792425-48a4-519f-adbc-b4b3f6a7b694,Headquarters,,,Hoboken,,,US,true,headquarters
+a31a71ac-b99d-51a2-a868-84b5b6570747,9c658f11-6b40-5877-abaf-245ec356ffb6,Headquarters,,,London,,,GB,true,headquarters
+2c39ccf5-c44c-53a7-b8a2-0383f96d7993,41af1a0a-02fb-5788-b6cc-ad4ce7946591,Headquarters,,,London,,,GB,true,headquarters
+15ccfb2f-436b-5c72-94a1-2025e34a6e2b,1b4417ff-de6e-5770-86c2-bb217ca1ee17,Headquarters,1211 AVENUE OF THE AMERICAS,,New York,NY,10036,US,true,headquarters
+ad8a6b7a-f774-5c9c-9972-11d835bcdfc0,8b0bf449-05c7-5506-a158-99d2ae6dd152,Headquarters,,,Oslo,,,NO,true,headquarters
+4dfd0422-15bf-5a5c-b729-208e8b632a68,602d6b58-eb16-5b02-b31e-6630c8cb5290,Headquarters,,,Gütersloh,,,DE,true,headquarters
+8bcaf22c-be59-5e32-bb63-92b3a8568ebf,9d68070e-02af-5494-b2f3-3143794163a5,Headquarters,,,Mumbai,,,IN,true,headquarters
+3d71a8d5-146f-5888-8971-f3311c09d2dc,0913f5c0-7676-5dda-8214-32bb0db42475,Headquarters,,,Berlin,,,DE,true,headquarters
+c3f3d225-b0ed-5147-a862-00dfff424221,a34db678-283f-5191-a3bc-8cea390a9cfb,Headquarters,,,Stamford,,,US,true,headquarters
+808bf861-3425-5d9d-af9d-0c26f6526835,cde38b87-cd25-5115-b9d3-ef1471fa45df,Headquarters,,,New York City,,,US,true,headquarters
+13624b4b-46d6-5a43-965c-749c3056d360,3feeefce-c0a6-5133-a9be-2f9f5518512a,Headquarters,,,San Francisco,,,US,true,headquarters
+df2bae36-ad94-5ef1-8516-ba1471d8a773,7f1f52a4-dfd1-56f3-8ccd-ceb36d3090f8,Headquarters,,,San Francisco,,,US,true,headquarters
+b06f329b-e4cd-5f2e-ba12-4b011a09eb0f,5f5b45a6-b403-5daf-b20d-3c2c877b1eab,Headquarters,,,Paris,,,FR,true,headquarters
+53decf6a-a458-5e37-9a3e-68196e90aed5,fa1e233f-986b-534e-b294-4e1896f4c8b5,Headquarters,2nd Floor,95 Third Street,San Francisco,CA,94103,US,true,headquarters
+64c65382-e164-52f8-b120-4a8e85ce4dc8,c414c5c2-ba93-5b31-b85f-25f60d7c71f0,Headquarters,,,Montreal,,,CA,true,headquarters
+66f6ea11-779a-5760-afc2-123822753888,30c588bb-8037-5640-9605-acd0331f36ff,Headquarters,LINK HOUSE,25 WEST STREET,Poole,DOR,BH15 1LD,GB,true,headquarters
+42406a6f-f810-5e5c-8156-043f980e2c6e,dc3bac1d-d013-5472-8e17-194592231547,Headquarters,,,Los Angeles,,,US,true,headquarters
+864f2d77-ca8d-5474-a9cf-f9df7bcd70db,3823362b-6af3-5394-be6f-6123c8ce7d82,Headquarters,5 HOWICK PLACE,,London,LND,SW1P 1WG,GB,true,headquarters
+0e3292d2-5837-594d-8462-395e626647a8,409959dc-2b99-58bf-bbeb-7fec12809870,Headquarters,22 SYLVAN WAY,,Parsippany-Troy Hills,NJ,07054,US,true,headquarters
+f551ea0f-ce60-5a19-b841-3c193667c812,feaba655-97c2-5d64-8db8-ae641665dca8,Headquarters,,,Delhi,,,IN,true,headquarters
+d035cc6f-d4b5-50d8-ba46-3294134f2bc3,21eb389a-d4b3-5a62-9162-723f54b8369f,Headquarters,,,New Delhi,,,IN,true,headquarters
+8f7ba79d-31ce-5907-b244-8f2f91d1a202,a34fb74a-0249-5fbb-9083-174caea767b1,Headquarters,,,Gurgaon,,,IN,true,headquarters
+49225cbb-f29c-5429-933d-fcc91bc226fd,9d971d32-7131-56c6-ad03-e7e5636106f7,Headquarters,Dubai Design District,PO Box 73137,Dubai,,,AE,true,headquarters
+d5a6e428-7132-5d7f-970d-c67b9042a480,1d98c190-087a-5fa8-9c79-70ca0bac7da4,Headquarters,,,Abu Dhabi,,,AE,true,headquarters
+aa66ef0f-0616-5a0f-aebb-fcbda593baa6,21cc94d1-f82b-5148-8657-27eb9e6be254,Headquarters,,,Hong Kong,,,CN,true,headquarters
+17b05eee-8ad6-5c47-996e-6357a7612325,d80e8204-229f-5ee7-b069-7e443c8a40f0,Headquarters,,,Stockholm,,,SE,true,headquarters
+d2394bbd-b87f-5e50-bd53-4f4003e69c5a,e5b86553-8fcc-576a-a917-294083f30174,Headquarters,,,London,,,GB,true,headquarters
+34fdd57c-a151-5078-997c-6548bd3e7f31,d8e11b5d-a850-5529-a9da-0a5d635f5a2b,Headquarters,,,London,,,GB,true,headquarters
+b82b4799-a5d6-5f43-a631-f3f48391a942,45c44af2-08be-5b79-966a-11e0209bce0c,Headquarters,,,New York City,,,US,true,headquarters
+74b0df84-adb5-57a4-a62e-f3292bf68d9a,19ed7f46-5fd1-56b6-913b-d157ce366667,Headquarters,,,Mumbai,,,IN,true,headquarters
+8881912e-52fb-52fb-bd78-00381c35c2e3,33caa5fe-4e73-5b41-aad2-bedc3d2f4094,Headquarters,,,Seattle,,,US,true,headquarters
+766830d4-58d2-5fb1-80f9-831731f605ae,ac86be7a-df04-50e3-9887-5ac3095dc3c7,Headquarters,No. 968 Jinzhong Road,,Shanghai,SH,200335,CN,true,headquarters
+24c0587f-e228-5b47-8576-3b4ed4c66df8,ace53fe9-7fc6-578a-9478-b316edc6ab51,Headquarters,,,Gurgaon,,,IN,true,headquarters
+395c7623-fce7-52f4-98f2-9aa8e7c92ba6,f4d9fc4c-b116-5058-b6ab-eb8839eaf009,Headquarters,,,Mumbai,,,IN,true,headquarters
+81007f1d-7aca-5e8f-aed9-6c5f9125ec11,65c500fa-61ae-5e98-866c-d19d5d5f9b75,Headquarters,,,Gurgaon,,,IN,true,headquarters
+e96aebe2-3c8e-5121-a00e-b57946f0f63c,af31fe84-1699-5604-8ab7-e86644daa5d5,Headquarters,,,New Delhi,,,IN,true,headquarters
+858d8429-8b0d-5a32-879b-964e9eca8e24,5ca1cbdb-7c29-5fee-a43c-954f8f77991c,Headquarters,,,Jakarta,,,ID,true,headquarters
+91de861e-fb1b-5cfc-bcb5-9a885a2e7006,70ac5a3d-c26b-54b7-b197-9e3968eba734,Headquarters,,,London,,,GB,true,headquarters
+798c2dbe-c78b-5492-a5e2-db3597887977,cbaf2ecd-8890-53f0-bde9-8a4a6ce1c033,Headquarters,,,Boston,,,US,true,headquarters
+0c37f0bb-d94a-5f4b-ad11-53caaa9ef796,98fdecf6-eea5-5dbd-b53e-33070acac8d2,Headquarters,,,Mumbai,,,IN,true,headquarters
+c314372a-c3af-58f0-8d5d-fb6584b52192,5b3dfd1a-bf46-5acf-b12e-f60454d0a461,Headquarters,,,Mumbai,,,IN,true,headquarters
+cdb4aeb4-9fa0-56cc-8d10-f9c1ffad123e,ab1fd3af-2f67-5a2b-92ce-58dbbb1a632e,Headquarters,,,Melbourne,,,AU,true,headquarters
+84ea56c6-73f9-5790-b0b5-19cb55713c0b,577d5529-7117-55bb-9cec-8decf65bf631,Headquarters,,,Toronto,,,CA,true,headquarters
+bf2e51bb-edab-50fa-919d-3264c25b9ec2,11560273-bac1-5c8e-8124-7b987a837093,Headquarters,1050 CARIBBEAN WAY,,Miami,FL,33132,US,true,headquarters
+a2bd6eb4-f2f0-5bb7-a8ff-8741bbe2ef60,b1f99130-9a7b-54d1-8d6e-cf4f64a2b828,Headquarters,2401 UTAH AVE S,"MS:S-LA1, SUITE 800",Seattle,WA,98134,US,true,headquarters
+5ff4ff0f-d09e-5187-83b5-6ee3b7228509,12e54b7c-2f05-5df4-be1e-2ad169249820,Headquarters,130 King Street West,Suite 300,Oakville,ON,M5X 1E1,CA,true,headquarters
+26be0315-38f5-5b70-9dbf-90b49c367c74,c4161ac6-7a69-5b4e-9690-bd163b44a4d3,Headquarters,,,Noida,,,IN,true,headquarters
+54a3ec0e-66e9-51ef-bfee-cd8d38f19c48,bca4cf8d-14d8-5236-8c9c-654fdc1a0286,Headquarters,,,Johannesburg,,,ZA,true,headquarters
+e6ae293e-119c-53e9-afe2-0554c5cd7e36,038780ff-9fce-58d8-9f4a-45039cefb3a0,Headquarters,,,Nagpur,,,IN,true,headquarters
+c274add0-b658-5610-a32a-5389ab15a1b7,90664a59-432f-550e-9277-82729e27f59b,Headquarters,,,Newport Beach,,,US,true,headquarters
+ef25bf89-560f-5bd0-8659-6a63894360c2,7360afba-2bd2-560f-b29d-36ddd623b06b,Headquarters,,,London,,,GB,true,headquarters
+bebb2ab1-003e-530f-aa58-c7906b3f5a0c,376d3187-a016-57c8-91e4-0df124f32685,Headquarters,Piet Heinkade 61,,Amsterdam,,1019GM,NL,true,headquarters
+9c386ce0-0542-5566-95bd-ee6c370df791,3aeedef2-ac70-51bc-bc04-a2d8dc210c45,Headquarters,,,Paris,,,FR,true,headquarters
+7059da3a-9aad-53c6-b937-34d50facebb8,95af781b-239a-5f53-a63f-c37c04bb94bb,Headquarters,,,Tel Aviv,,,IL,true,headquarters
+dcf3f6ae-d462-5bc7-b40d-1635fabe5645,be35ee83-fd0f-5c05-bae7-346f622fd877,Headquarters,,,New York City,,,US,true,headquarters
+a4795e21-2318-512d-bcd9-068f41fc1dd6,f468907a-3fd3-5164-8434-51c4a1634b99,Headquarters,,,Minneapolis,,,US,true,headquarters
+3c32910b-4c14-502e-97b0-bbd7d0d6f8b0,3312562d-315f-5402-ab87-5e8fb852196b,Headquarters,,,Dubai,,,AE,true,headquarters
+45b1fd2f-9f89-54b1-9cbe-a06d7813c8ed,52bdcff7-6b99-5676-93d7-c240257ae2da,Headquarters,3045 PARK BOULEVARD,,Palo Alto,CA,94306,US,true,headquarters
+6d6b1261-8395-5ba9-bc8a-52a2fe6fc0eb,6b302729-e079-5c7b-b15c-a3817b156111,Headquarters,,,Gurgaon,,,IN,true,headquarters
+41e195fb-e1f4-5f98-9389-684b498aa955,e2399030-50a8-5c53-bb95-eff995480c7f,Headquarters,25 AIRLINE ROAD AIRLINE HOUSE,,Singapore,04,819829,SG,true,headquarters
+43efa691-f971-58eb-9139-01df5b4370f6,a9e85bb9-2def-5487-9e76-b5169c114b1c,Headquarters,10 Bourke Road,,Mascot,NSW,2020,AU,true,headquarters
+d010ecf9-71a7-54cd-89e5-d3284444dc4a,e90b6de3-f763-513e-af39-dcd6edb1c4d1,Headquarters,8501 Williams Road,,Estero,FL,33928,US,true,headquarters
+bcab26e4-e841-58cb-858b-61036b85647c,bb1665f6-0208-5751-9577-67835b6ddbb7,Headquarters,224 South Michigan Avenue,Suite 1000,Chicago,IL,60604,US,true,headquarters
+f3962706-27e4-5fd5-80c9-352306659f43,e86023d7-7290-5c45-ab1e-3a4584b16f6d,Headquarters,,,Chicago,,,US,true,headquarters
+dac0070b-0645-572d-a39f-22e9e4b2b7f5,e2ddfc0f-f4f2-5fea-96b3-af934331b8de,Headquarters,,,St. Louis,,,US,true,headquarters
+e5d28ef9-bc9f-5bc8-b1a8-d8ff6930be91,4335dc98-80d7-55bb-9104-7054b58956ac,Headquarters,,,Oslo,,,NO,true,headquarters
+818ed573-8436-5723-bf3c-c2d4414ce074,040db84c-fd02-595d-88a5-41cdafdcb323,Headquarters,,,Basel,,,CH,true,headquarters
+3d626d0b-158b-5737-8642-fa3813c72aeb,74455cdd-e2bf-5d33-b0d5-46ba610d81f0,Headquarters,,,New York City,,,US,true,headquarters
+4929e698-f497-5e2b-8320-a5cb12daa3f1,d4946dd7-3b67-5279-bf90-2b1d32bf55d2,Headquarters,,,Kansas City,,,US,true,headquarters
+97151f6d-fd03-57a6-b681-c7f79993a7b0,fd322ce7-04d3-5724-bfd0-fd932fd46ab9,Headquarters,,,Copenhagen,,,DK,true,headquarters
+6c609b7f-f23a-5341-8f68-a96373a2671d,e724993e-eb4e-5cd6-a6c8-f5c66d945e2f,Headquarters,,,Bath,,,GB,true,headquarters
+2b7389b0-a82d-59b7-892e-10c26fcbb8dd,bb9ad274-95e6-5eb8-9556-285ef0d4b31a,Headquarters,,,Stuttgart,,,DE,true,headquarters
+ed3f6494-d64c-504d-9ba7-dc280a4947f1,8575a5d7-1354-5a29-8dbb-4f95a104fdad,Headquarters,,,Stuttgart,,,DE,true,headquarters
+688bcac5-40ef-5fa6-b519-21aa2ffb2464,45861979-4219-507e-b7b0-4445a6051f8c,Headquarters,,,Seattle,,,US,true,headquarters
+3f93a460-8813-5067-a8db-b15bc6f32ed4,d1a9667d-e62a-500b-9952-303076de6d9d,Headquarters,,,Bristol,,,GB,true,headquarters
+2d44ce81-b100-5447-a41b-3ceb183a5f22,ce9567ac-5b9f-590f-89b3-074c2eb1f050,Headquarters,,,Overland Park,,,US,true,headquarters
+c1a36fdf-7b77-5431-bd54-7ff47d167dda,0c6a434e-196c-554e-bcb7-b4dec3e956c9,Headquarters,,,Solna Municipality,,,SE,true,headquarters
+f83dcd2c-d431-5ad5-a089-761fb094f661,301596c1-bb67-5206-9178-448af036a41c,Headquarters,3475 East Foothill Boulevard,3rd Floor,Pasadena,CA,91107,US,true,headquarters
+d2c65c04-9c39-5767-aee1-0a5bc8103b2f,38b35082-db7e-5555-9a67-dbf88c13d375,Headquarters,Parnassusweg 793,,Amsterdam,,1082LZ,NL,true,headquarters
+43e8aee0-c077-52de-b8e5-be1632419321,e6133fa2-e170-5d03-b6c8-ca1a9de9cdbe,Headquarters,"Suite 300, 10220 103 Avenue Northwest",,Edmonton,AB,T5J 0K4,CA,true,headquarters
+3ffd0fb1-5aed-55fa-b192-0af0ad4705b2,2e34cda0-95f3-5a31-8c1e-4a823492c63c,Headquarters,,,Boston,,,US,true,headquarters
+cabbf90a-f2bf-5c84-a337-5448e086205f,92dcb3ec-7145-5c05-930a-d8cce6385188,Headquarters,,,Montreal,,,CA,true,headquarters
+bdca4c3b-5ab6-5dfb-b5b0-f9beb9a3e549,d685b08f-43a3-5017-864b-334ad8341093,Headquarters,,,Croydon,,,GB,true,headquarters
+13a90c1e-b1f2-5988-b0b1-40f92d92cc09,5937c621-9215-516a-b35a-9612626bf518,Headquarters,455 Boulevard René-Lévesque West,,Montreal,QC,H2Z 1Z3,CA,true,headquarters
+aea2b356-7c30-5753-ba5c-5485845a32df,e3ee97b0-8573-550a-95de-eacc61097f76,Headquarters,601 Jefferson Street,,Houston,TX,77002,US,true,headquarters
+fe12f8f2-a12e-53a3-8d05-5ac48abf1858,35bec094-c3d3-5cf7-82fb-3581ae98738d,Headquarters,5875 Trinity Parkway,,Centreville,VA,20120,US,true,headquarters
+a8e2061b-736a-597d-b004-28957899eebc,9cfa8efe-5d09-58e6-a8c9-a8ad99118832,Headquarters,,,Auckland,,,NZ,true,headquarters
+62842d57-50ae-5563-b619-cb941cf74815,2d2e11c4-c9c5-5657-8fea-f70652e92b41,Headquarters,,,San Francisco,,,US,true,headquarters
+3f26006e-c2fb-51d8-9668-5ea09b6a090a,e219e050-aca2-5e71-a453-7d78d9d819d8,Headquarters,Prismastraat 3,,Nootdorp,,2631RT,NL,true,headquarters
+9d80d6cd-0aeb-5a7f-a58f-b276921ed6ec,9a8ec33b-7983-594a-8b7c-41f36bae4c20,Headquarters,10368 Westmore Drive,,Westminster,CO,80021,US,true,headquarters
+7ef7dd84-47dc-5d07-9ee7-02cdbb7ba5c9,a5f2009c-b8df-5ade-88b4-3e489b0b5170,Headquarters,,,Redlands,,,US,true,headquarters
+086050df-3544-5ac5-99f5-04f0670640ee,1f60edcd-4452-52ef-a48c-443009bdd8da,Headquarters,,,San Francisco,,,US,true,headquarters
+cf139a53-a5b7-5069-89f1-5ec16a3f54a0,c77deee6-b30a-5fd4-8abc-0a27b4f9472a,Headquarters,,,Mumbai,,,IN,true,headquarters
+ba28c704-ea1d-5236-abe5-8158d7f4ccd8,5b3c9d03-20dd-5a28-906d-c281154c4633,Headquarters,De Ruijterkade 154,,Amsterdam,,1011AC,NL,true,headquarters
+4e00ded7-04f8-5d14-ada0-74c72e961a6e,e5faf593-07ec-520a-b17c-4afd8afa514d,Headquarters,,,Boston,,,US,true,headquarters
+697a0145-cdae-5679-9892-aedcd3a029aa,9d8d396f-01ec-5c73-b9a8-4c007f2a8b22,Headquarters,,,Philadelphia,,,US,true,headquarters
+175c278a-45a2-5a77-9ebf-827ef46a4c3b,1f51a1e3-8f71-5310-81d4-dbb94dc4716e,Headquarters,,,Sydney,,,AU,true,headquarters
+58bffb7c-78a8-5073-a823-704c11e57793,cb94a7cb-e2ec-5329-a3a6-b52ca10ada71,Headquarters,,,London,,,GB,true,headquarters
+70d1be8d-9584-5856-b075-79c14fa1130c,ca8de52f-605b-5fb3-8f26-c4d761f81e0f,Headquarters,,,Hyderabad,,,IN,true,headquarters
+0ffd926e-84f3-5d16-8e72-a7fe8ef16e13,5894c1f2-d966-5e72-8565-604ae7790fc0,Headquarters,149 Commonwealth Drive,,Menlo Park,CA,94025,US,true,headquarters
+0689e5aa-0ddf-51bf-b50a-24a7912fb056,ba9db8ee-f613-52d9-bddf-ab587e70add8,Headquarters,,,London,,,GB,true,headquarters
+41c98f55-9be0-5c3b-beea-991944bc1dfc,6deb78c1-9da7-56e9-8374-101d8b7110dc,Headquarters,,,Exton,,,US,true,headquarters
+97432753-14d1-5e9c-8af9-209379d13090,dca2abec-7054-507a-a9bb-7291bcf79146,Headquarters,Konrad-Zuse-Platz 1,,Munich,BY,81829,DE,true,headquarters
+bed24021-6d30-5752-9fde-1e1846e39624,9d37a9b3-3e43-599e-98ab-0c4136d43249,Headquarters,,,Budapest,,,HU,true,headquarters
+2e0eeaba-cdf4-5e30-8b6b-9f49e807f2bf,c149cafd-1987-5878-93bf-f1df2b48c059,Headquarters,10 RUE MARCEL DASSAULT,,Vélizy-Villacoublay,78,78140,FR,true,headquarters
+06b13460-e81d-54cf-8756-8688a16baf5a,c9c5bc43-947f-5690-a58a-0755a5075394,Headquarters,C/O COGENCY GLOBAL INC.,"45 SCHOOL STREET, SUITE 202",Boston,MA,02108,US,true,headquarters
+ce2f29f1-025d-5050-b5a3-e75bf033c8f7,afe7bd3d-0b2b-59b5-a2db-f9fabcee1c39,Headquarters,,,London,,,GB,true,headquarters
+8e3d9446-9f5c-5d76-afb8-03370d414c7c,e8fbf4be-5e7c-5e5b-af02-f07eeea0aed5,Headquarters,,,Paris,,,FR,true,headquarters
+4d5c91b6-011e-523f-8152-91e7d84a7c9f,08e3c916-9484-591b-8e55-c6b0b13bf1d2,Headquarters,,,Tel Aviv,,,IL,true,headquarters
+81893da4-7473-57f6-a4d6-96fb6a904ecb,c4420d5c-0955-53e5-9d54-b5857f49ffdc,Headquarters,,,London,,,GB,true,headquarters
+113fd7cd-3aa6-5ccf-b445-9a048a3f2015,32b06b91-c10e-56ff-9351-a696b310af67,Headquarters,,,London,,,GB,true,headquarters
+ee5cef90-9e68-543e-8d81-c37e6433323b,83b73ffa-5389-513c-ab59-4613f8ef6898,Headquarters,,,San Francisco,,,US,true,headquarters
+08ee5622-7fbe-50db-a9a3-b16d46febc99,f79088b3-08b1-5baf-95a4-ae97613c3d3d,Headquarters,,,Boston,,,US,true,headquarters
+9c275d41-c0f6-503f-b2f4-ad80db45c798,addacf73-f1cc-540d-a063-f9c7a4acee93,Headquarters,,,Mountain View,,,US,true,headquarters
+57f417e1-688c-578b-9ec3-7ea818a2db9b,4eddaedd-f44e-50af-854f-3020a8c928a1,Headquarters,1300 Seaport Boulevard,Suite 500,Redwood City,CA,94063,US,true,headquarters
+c7d319ae-c3ab-529c-9678-2c209cc86b23,dab28950-8d99-5fb2-b5b3-107a9b89ba5c,Headquarters,650 Townsend St,,San Francisco,CA,94103,US,true,headquarters
+0f2e38c1-6f76-5da0-9369-83b493aac14b,8f163a6f-5fc0-581c-b790-469e40913690,Headquarters,,,Hong Kong,,,CN,true,headquarters
+647425fe-f1f5-5175-926c-578f8719fe75,eeaa52cc-2e2a-5840-9137-fbccb2dab52f,Headquarters,,,Jerusalem,,,IL,true,headquarters
+f2bfae9c-d6be-5efd-937c-7b0fa38567a6,71df88fb-446a-529b-81cf-903c220fde99,Headquarters,,,Beijing,,,CN,true,headquarters
+34cbaeba-6f75-5736-baf2-893c63d8f83a,f6e6824b-96de-5e97-be5e-d99841441d01,Headquarters,,,Cologne,,,DE,true,headquarters
+ecf2a6a9-c2b9-5495-8d86-63eac1467249,77898c9a-da54-5e88-a24a-18adf1e5fabe,Headquarters,,,San Francisco,,,US,true,headquarters
+c75e1387-a378-5d9c-acde-e6bb44460b7d,f06e6920-d7ba-525a-aaea-65678643dce5,Headquarters,,,San Francisco,,,US,true,headquarters
+05203cd2-95ec-54d5-b88c-1fbb60576964,e83af3eb-3f83-56a7-99ce-55cda0c6e0ae,Headquarters,,,Santa Clara,,,US,true,headquarters
+a6208c1c-3c5b-5f10-9461-562bcad968d7,ab693bbb-a5e8-5642-af1d-dbaef294b80f,Headquarters,,,San Mateo,,,US,true,headquarters
+e873fcfd-4bd1-5909-807e-a39d00f09fbf,4d0dd144-37f2-5511-b7e5-6651cae03b7d,Headquarters,60TH FLOOR,ONE VANDERBILT AVENUE,New York,NY,10018,US,true,headquarters
+4802a154-588b-5af9-959b-cc66af8f50be,e708371b-5461-5918-a401-24a6fb4bdb67,Headquarters,,,San Jose,,,US,true,headquarters
+539bf3f5-f755-51be-98a1-efdd50768d7d,676640cc-c8d5-534c-b777-b54ff907f60f,Headquarters,,,Mountain View,,,US,true,headquarters
+9428364b-6dc0-5495-91c5-63e8007ab8bd,b1fa7167-7d61-58c1-8e3a-f7ab01371034,Headquarters,,,Palo Alto,,,US,true,headquarters
+c6788784-4a71-590d-a974-7383433b9f9f,aaaa6ed2-9b17-57ff-84fe-628ec2c0dabe,Headquarters,,,Waltham,,,US,true,headquarters
+3a35258f-4170-5973-9ed9-c3fd44a50c97,ec943659-bf47-5981-9eda-89e8cd1a8d54,Headquarters,Energivej 25,Lindved,Odense,83,5260,DK,true,headquarters
+4d9c01e7-2010-58cf-9276-fbe03503adf5,7196f4b7-43c4-565a-a2b3-676fc7f1bdbe,Headquarters,8 Crosby Drive,,Bedford,MA,01730,US,true,headquarters
+74e572c8-3d68-5b03-bd65-071f240b28d3,804d6f25-3e6e-5983-b9b1-b6e80fc96ac9,Headquarters,2788 SAN TOMAS EXPRESSWAY,,Santa Clara,CA,95051,US,true,headquarters
+008499da-9bc4-5733-9cfa-e928736a5dc1,278fee7e-341b-50a5-8f0b-e036ff8a7b6f,Headquarters,,,Bristol,,,GB,true,headquarters
+a5c886e8-0d07-5e70-9b12-663e15017210,ab350c1a-f073-5be5-9b8c-2ba57ad2bb70,Headquarters,,,Mountain View,,,US,true,headquarters
+08b9a7ab-7442-5855-8c31-bdcd67d857ed,e0d27d56-5b96-5051-8b91-4432bf4559bd,Headquarters,,,Roseland,,,US,true,headquarters
+1595b775-ed5f-5db9-ab58-e05f899870e7,aad978d9-d1e2-546f-98f8-199a266ff9a9,Headquarters,1200 17th Street,Floor 15,Denver,CO,80202,US,true,headquarters
+d50e82ba-9481-5e8b-84d9-36d2a29d9f88,e902a21e-786d-521c-8d16-b0fa88ad5149,Headquarters,,,New York City,,,US,true,headquarters
+58a5d918-28af-56bf-aac5-b2e00382a8e5,f46ae69f-f290-5df1-8b7f-778f2db120d6,Headquarters,"3347 MICHELSON DRIVE, SUITE 400",,Irvine,CA,92612,US,true,headquarters
+82ffcf03-7f7d-528a-a2f2-4add9756dbd2,a856a764-d068-586a-8142-324cc348fad2,Headquarters,,,Austin,,,US,true,headquarters
+455da597-339c-5bcb-890a-102137f8d547,c80d5391-3578-59bf-a750-9da4f9af8973,Headquarters,,,Boston,,,US,true,headquarters
+55fc085f-3bba-5765-9c6f-ba18469bff44,e3fd404e-6811-5541-9125-251668b2e1e8,Headquarters,,,Hangzhou,,,CN,true,headquarters
+ad2013f4-e105-5edf-85e8-74b7208d45e6,24fde09a-536e-5226-9676-c7f27338b6fe,Headquarters,,,Camarillo,,,US,true,headquarters
+40015f16-5bfe-5622-876f-f40a84557163,d2ffa0cb-3c99-52e4-b0cc-4eddb7253704,Headquarters,,,London,,,GB,true,headquarters
+00b1e10b-cd70-589d-ab9f-a64430081d6c,133848f3-8f0a-5ee6-8bdf-3d8ffad1f394,Headquarters,Zürcherstrasse 68,,Thalwil,ZH,8800,CH,true,headquarters
+e4f1d24b-f28a-50c8-8a3c-b29c9e06312c,7f180bb3-acd1-588e-a3cf-48c63f30e187,Headquarters,,,San Francisco,,,US,true,headquarters
+df0648fb-a555-5e3f-9013-3f92d5a8f1ff,704e255c-0312-554f-b374-2efa8611e822,Headquarters,,,San Francisco,,,US,true,headquarters
+cdc1b52d-b6a2-5af9-a16e-020d66d9e788,96e416ef-e7cc-56c8-83fd-bed07947f665,Headquarters,,,Paris,,,FR,true,headquarters
+cac7a649-9b60-5169-9497-7714482243e5,b53c0be0-4382-5f5f-8741-5ba147445615,Headquarters,,,Berkeley,,,US,true,headquarters
+c0473ebd-096f-52de-8e3e-9cd973b2629f,d2fb25d1-bd28-56a5-8fb7-e3ff1bc2789e,Headquarters,,,Burnaby,,,CA,true,headquarters
+d03bdbe8-8405-512e-981a-4d8231150ac4,58479048-640f-5a7f-91a9-34c66b264efc,Headquarters,,,Palo Alto,,,US,true,headquarters
+c7e854db-1755-5be7-b1cf-c7a4402df2fd,eb1694c4-c8f6-50d1-81cb-2c30b56f76b5,Headquarters,,,Palaiseau,,,FR,true,headquarters
+bd453584-88e3-5893-b900-9bc06f6bd3c6,4e61895c-62f9-54d9-ba59-e18b50ba2668,Headquarters,,,"Washington, D.C.",,,US,true,headquarters
+c8f73ad4-a4c6-53a7-ad0f-3a006cce5075,5d92ca32-ec9f-5ff2-88f4-23443a28cd8b,Headquarters,ROSENTALSTRASSE 67,,Basel,BS,4058,CH,true,headquarters
+403d9641-e9ad-5a04-b20a-90baa619244e,5f8bb560-3517-5a6f-bd1e-a42770410b7f,Headquarters,DRAMMENSVEIEN 131,,Oslo,03,0277,NO,true,headquarters
+6c836a01-4797-59f1-b7d3-8b38b7ffa43c,062a34ca-cf28-56e7-9a11-2ff15769e997,Headquarters,,,Minnetonka,,,US,true,headquarters
+4ae50ca4-c34d-5f0d-a3e8-2bbb32fed64b,a108e45b-6495-5659-b922-3e7560402162,Headquarters,,,Singapore,,,SG,true,headquarters
+d567e9e2-7961-5c26-adfe-ffdcae97f603,b896ff33-e7ae-5995-8676-93a3c7406b1d,Headquarters,,,Mumbai,,,IN,true,headquarters
+a6718016-73c0-54be-81d3-ca8aa1b58450,392bf380-e883-5639-a8ed-8a2e113a5c8e,Headquarters,,,Ahmedabad,,,IN,true,headquarters
+feadec83-8362-5220-bf61-755a28824947,a972e8ef-f159-52e3-b8a7-2c0fa8539ed2,Headquarters,,,Abu Dhabi,,,AE,true,headquarters
+6e492325-ecdb-5c68-b51c-c1fc13d4da8b,f97c8258-510c-53e0-bca9-96eaeb33d718,Headquarters,,,Sydney,,,AU,true,headquarters
+e61468e4-eabc-5e60-8cc8-cff947045fd8,52e6885d-f174-5ec7-81fc-4ef2e1efeb78,Headquarters,,,Paris,,,FR,true,headquarters
+8a5ab331-0790-504f-8857-6ac23388d751,d4333cf8-a84c-5088-81c7-7b2cf6617165,Headquarters,800 CAPITOL STREET,SUITE 3000,Houston,TX,77002,US,true,headquarters
+1764a28d-ef5c-543e-9bae-859500890c29,e65820ca-b347-5900-9565-e3ecd6d4cb12,Headquarters,,,Zurich,,,CH,true,headquarters
+ead8f606-242b-57b9-9795-7e0f9461a74e,5515e9ba-2631-5f71-8e6c-cac3d1248c98,Headquarters,Drengsrudhagen 2,,Asker,30,1385,NO,true,headquarters
+4a5889dd-3bb6-5a68-9b48-f66393060e42,ffa88934-e4ea-53ed-ae86-03eedb79d175,Headquarters,LEVEL 4,441 ST KILDA ROAD,Melbourne,VIC,3004,AU,true,headquarters
+31e9bae2-a920-520f-aa7b-7c9876cca601,9e066e9f-4896-53d0-99ba-4eb1a3e9635d,Headquarters,301 Water Street SE,Suite 200,Washington,DC,20003,US,true,headquarters
+9a6e9023-aa55-5d69-9bbb-7808528549ad,394089bb-b6f6-508f-b8e8-76b833401a07,Headquarters,1 ECOLAB PLACE,,Saint Paul,MN,55102,US,true,headquarters
+645c762d-216c-568b-848d-cd93a7285fcb,332677cc-1627-5842-85bf-f74978a3b912,Headquarters,,,Navi Mumbai,,,IN,true,headquarters
+1d339fa9-2642-5063-a7d8-01ad6f0d6bf8,1faad3ea-c438-5b8e-b8a1-cc4df1f64010,Headquarters,FRIEDRICH-EBERT-ALLEE 140,,Bonn,NW,53113,DE,true,headquarters
+eed38b80-600d-526e-aa7f-3501afe858d1,a7ce28bb-d1a5-5403-9f3e-3ce027279690,Headquarters,208 South Akard Street,,Dallas,TX,75202,US,true,headquarters
+92a73d2c-5036-594c-bc48-5fa98afeba96,8cabca68-70b1-502b-a623-58ad67b5b79f,Headquarters,1095 Avenue of the Americas,,New York,NY,10036,US,true,headquarters
+61b825ca-f205-5710-b81e-df6fd7a7ad45,a843a791-19b2-5e15-9e6c-ab6140a2f23f,Headquarters,,,Singapore,,,SG,true,headquarters
+c9533f33-8335-5ab6-9a9b-e4b25df2296e,5f9aabe6-fa68-5ed0-ab1d-888fdb16ad90,Headquarters,"LEVEL 41, 242 EXHIBITION STREET, MELBOURNE,",,Melbourne,VIC,3000,AU,true,headquarters
+8591ac3c-2c5b-5c88-8582-68fda5da5097,68131474-0d4c-5d4e-804f-623f55462df1,Headquarters,,,Abu Dhabi,,,AE,true,headquarters
+07de9bf9-25d0-5cb6-8980-cdfae9a14f6a,1a09b529-7e34-53af-8808-4f8bc47efb2c,Headquarters,,,London,,,GB,true,headquarters
+0aa54981-efb8-5f33-813a-c3ab4ecdd5a5,5c3a2bc5-b86a-5e17-8b24-7cc67979fe6f,Headquarters,1 PROCTER & GAMBLE PLAZA,,Cincinnati,OH,45202,US,true,headquarters
+a2ee92a5-4009-5490-a7a6-299837462525,21c65ceb-5ec5-5015-a1f0-70baddd4e9a6,Headquarters,59 RUE LA FAYETTE,,Paris,75C,75009,FR,true,headquarters
+87f332bb-3e1b-5585-afdd-a0817f57bd9a,a0f3d233-5be9-5841-93a3-b8ce1d330276,Headquarters,,,Mumbai,,,IN,true,headquarters
+17e212e6-9332-56eb-8d6f-89cc5f262d62,2cc78163-d2e9-5a9a-9e2d-6ad98bb46750,Headquarters,,,Ghaziabad,,,IN,true,headquarters
+5bf4937f-eba7-57db-bb3f-10ad24ad77bb,be6f6d44-6aa3-525f-b3d4-a5f03844537b,Headquarters,,,Santacruz,,,IN,true,headquarters
+8cc0bb55-543c-5d3b-9537-979546968096,80fe7003-5507-527c-8cfd-dac90ec06f67,Headquarters,185 Berry Street,,San Francisco,CA,94107,US,true,headquarters
+48319500-dd7c-58fc-9c48-34772748cef5,531b7115-0f43-59ed-82d3-6de3e3f60668,Headquarters,,,Bengaluru,,,IN,true,headquarters
+7561aaac-2ad5-57ab-a7ed-6b1c55327f3b,4b3a8150-2a24-55d2-a3ba-c2cd8db95648,Headquarters,48 RUE ALBERT DHALENNE,,Saint-Ouen-sur-Seine,93,93400,FR,true,headquarters
+128d80c0-b763-5f12-b119-f934d894f7bc,8f444e63-2d6b-582d-9525-aebcf83cf7a4,Headquarters,,,Paris,,,FR,true,headquarters
+ba605c68-b8a3-5fcc-85d7-9ba1d38d5b0d,e2b42ec0-c228-557e-ba1a-8a3f799f306b,Headquarters,3 ALLEE DE GRENELLE,,Issy-les-Moulineaux,92,92130,FR,true,headquarters
+012936d6-2511-5212-93e4-cb9603f90a42,06e1ae9f-9b6c-5922-8ccb-4d099d7efcfd,Headquarters,,,Rome,,,IT,true,headquarters
+4daa68f0-813f-57a0-9e7b-f203dd07f449,c57795f8-587d-5b7d-9d31-92a5ee43f0aa,Headquarters,"Olof Palmes gata 17, 5 Tr",,Stockholm,AB,111 22,SE,true,headquarters
+b2767653-6966-550c-ad10-3043b215d403,1fbd4bcd-b284-5f74-97c5-e7102650105d,Headquarters,6801 ROCKLEDGE DR,,Bethesda,MD,20817,US,true,headquarters
+fa6fdc40-4f84-5a6e-957c-eafb42026478,97939096-6ae1-582d-904d-e48f7225bb9b,Headquarters,,,Stockholm,,,SE,true,headquarters
+921d28db-4e6f-5c44-844f-0eb1aa033297,ccfe2667-f94c-5030-a588-0b24a5d62061,Headquarters,,,Mumbai,,,IN,true,headquarters
+08d75318-901d-5cc3-8299-1d0635a1c3bf,5720f048-27f9-5828-97e4-247552a703ad,Headquarters,,,Mumbai,,,IN,true,headquarters
+0ee415d0-2e00-568f-813e-258175b49345,5661a880-aee6-578f-80d0-e18b67bae19e,Headquarters,,,Ahmedabad,,,IN,true,headquarters
+a74dce4b-2200-50b5-9a02-a3a9b3fdd89d,9436aef3-7234-5e82-8135-c341943a7c15,Headquarters,3 RD FLOORMAKER CHAMBER IV 222 NARIMAN POINT,,Mumbai,MH,400021,IN,true,headquarters
+5178b37a-449a-5200-ab8a-0cd4e720ec9a,4b1c6c03-730b-5bc1-aa40-852de4c4f0ed,Headquarters,3555 Farnam Street,Suite 1440,Omaha,NE,68131,US,true,headquarters
+499fce50-29c5-50e9-8c5e-ea54e9466131,120f9972-ff5d-53dc-bcdd-5695f1c11958,Headquarters,,,Singapore,,,SG,true,headquarters
+b39c6602-596a-5433-8fac-148c04a65c25,521205d0-6763-5ec2-995d-f33ef8a17d93,Headquarters,,,Abu Dhabi,,,AE,true,headquarters
+f57fdeeb-a47c-5279-a37a-fb6d09d714e6,a0d00778-b2cb-599a-b62f-012b696f76fe,Headquarters,,,Chicago,,,US,true,headquarters

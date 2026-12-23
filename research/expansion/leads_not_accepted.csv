@@ -6,7 +6,6 @@ slug,name,domain,outcome,reason
 1st-formations,1st Formations,1stformations.co.uk,identity not established,official site not readable (403)
 3m,3M,3m.com,identity not established,official site not readable (robots_disallowed)
 3xn,3XN,3xn.com,identity not established,official homepage does not name the company
-72andsunny,72andSunny,72andsunny.com,"reviewed, not needed",passed every check; left out because the target was reached with better-evidenced records in its industry
 91springboard,91springboard,91springboard.com,identity not established,no independent source ties the website to the name
 99acres,99acres,99acres.com,identity not established,no independent source ties the website to the name
 a24,A24,a24films.com,"reviewed, not needed",passed every check; left out because the target was reached with better-evidenced records in its industry
@@ -18,6 +17,7 @@ accel-atoms,Accel Atoms,atoms.accel.com,identity not established,no independent 
 accelerace,Accelerace,accelerace.io,identity not established,no independent source ties the website to the name
 acko,Acko,acko.com,"reviewed, not needed",passed every check; left out because the target was reached with better-evidenced records in its industry
 acs-group,ACS Group,grupoacs.com,identity not established,no independent source ties the website to the name
+act,ACT,act.org,rejected in review,"The matched Wikidata item is the ACT test, not the organisation; no independent source for the organisation was found."
 active-theory,Active Theory,activetheory.net,identity not established,no independent source ties the website to the name
 ad-ports-group,AD Ports Group,adportsgroup.com,identity not established,no independent source ties the website to the name
 adani-ports,Adani Ports,adaniports.com,not selected,"identity evidence is sufficient; not needed, or not reviewed, for the target"
@@ -33,6 +33,7 @@ adnoc,ADNOC,adnoc.ae,identity not established,official site not readable (403)
 adtalem,Adtalem,adtalem.com,identity not established,website redirects to covista.com
 aedas,Aedas,aedas.com,not selected,"identity evidence is sufficient; not needed, or not reviewed, for the target"
 aerofarms,AeroFarms,aerofarms.com,"reviewed, not needed",passed every check; left out because the target was reached with better-evidenced records in its industry
+affectiva,Affectiva,affectiva.com,rejected in review,Acquired by Smart Eye; not added as an independent current company.
 affirm,Affirm,affirm.com,not selected,"identity evidence is sufficient; not needed, or not reviewed, for the target"
 affle,Affle,affle.com,identity not established,no independent source ties the website to the name
 afterpay,Afterpay,afterpay.com,identity not established,no independent source ties the website to the name
@@ -41,7 +42,6 @@ agility,Agility,agility.com,not selected,"identity evidence is sufficient; not n
 agility-robotics,Agility Robotics,agilityrobotics.com,"reviewed, not needed",passed every check; left out because the target was reached with better-evidenced records in its industry
 agoda,Agoda,agoda.com,identity not established,official homepage does not name the company
 ahmm,AHMM,ahmm.co.uk,identity not established,no independent source ties the website to the name
-ahold-delhaize,Ahold Delhaize,aholddelhaize.com,"reviewed, not needed",passed every check; left out because the target was reached with better-evidenced records in its industry
 air-liquide,Air Liquide,airliquide.com,"reviewed, not needed",passed every check; left out because the target was reached with better-evidenced records in its industry
 airwallex,Airwallex,airwallex.com,not selected,"identity evidence is sufficient; not needed, or not reviewed, for the target"
 aj-and-smart,AJ&Smart,ajsmart.com,identity not established,no independent source ties the website to the name
@@ -60,6 +60,7 @@ align-technology,Align Technology,aligntech.com,"reviewed, not needed",passed ev
 all3media,All3Media,all3media.com,identity not established,official homepage does not name the company; website redirects to banijay.com; Wikidata records the company as dissolved
 allegro,Allegro,allegro.eu,identity not established,no independent source ties the website to the name
 allen-and-gledhill,Allen & Gledhill,allenandgledhill.com,"reviewed, not needed",passed every check; left out because the target was reached with better-evidenced records in its industry
+allens,Allens,allens.com.au,"reviewed, not needed",passed every check; left out because the target was reached with better-evidenced records in its industry
 allianz,Allianz,allianz.com,identity not established,official site not readable (403)
 allies-and-morrison,Allies and Morrison,alliesandmorrison.com,not selected,"identity evidence is sufficient; not needed, or not reviewed, for the target"
 allsopp-and-allsopp,Allsopp & Allsopp,allsoppandallsopp.com,"reviewed, not needed",passed every check; left out because the target was reached with better-evidenced records in its industry
@@ -87,7 +88,7 @@ analysys-mason,Analysys Mason,analysysmason.com,identity not established,no inde
 anand-and-anand,Anand and Anand,anandandanand.com,identity not established,no independent source ties the website to the name
 anaqua,Anaqua,anaqua.com,identity not established,no independent source ties the website to the name
 anarock,Anarock,anarock.com,identity not established,no independent source ties the website to the name
-andela,Andela,andela.com,"reviewed, not needed",passed every check; left out because the target was reached with better-evidenced records in its industry
+anduril,Anduril,anduril.com,"reviewed, not needed",passed every check; left out because the target was reached with better-evidenced records in its industry
 angellist,AngelList,angellist.com,identity not established,no independent source ties the website to the name
 angelpad,AngelPad,angelpad.com,identity not established,no independent source ties the website to the name
 anghami,Anghami,anghami.com,identity not established,official site not readable (406)
@@ -133,6 +134,7 @@ atos,Atos,atos.net,identity not established,website redirects to atos.ai
 attio,Attio,attio.com,identity not established,no independent source ties the website to the name
 audible,Audible,audible.com,identity not established,website redirects to audible.in
 audioeye,AudioEye,audioeye.com,identity not established,official site not readable (429)
+aurecon,Aurecon,aurecongroup.com,"reviewed, not needed",passed every check; left out because the target was reached with better-evidenced records in its industry
 aurora-innovation,Aurora Innovation,aurora.tech,not selected,"identity evidence is sufficient; not needed, or not reviewed, for the target"
 authbridge,AuthBridge,authbridge.com,identity not established,no independent source ties the website to the name
 autodesk,Autodesk,autodesk.com,"reviewed, not needed",passed every check; left out because the target was reached with better-evidenced records in its industry
@@ -157,6 +159,7 @@ balaji-telefilms,Balaji Telefilms,balajitelefilms.com,not selected,"identity evi
 balsamiq,Balsamiq,balsamiq.com,identity not established,no independent source ties the website to the name
 bandai-namco,Bandai Namco,bandainamcoent.com,not selected,"identity evidence is sufficient; not needed, or not reviewed, for the target"
 bandcamp,Bandcamp,bandcamp.com,not selected,"identity evidence is sufficient; not needed, or not reviewed, for the target"
+banijay,Banijay,banijay.com,rejected in review,The retrieved evidence mixes the group and a 2026 entity; the current company could not be pinned down.
 banyan-group,Banyan Group,groupbanyan.com,identity not established,no independent source ties the website to the name
 barbeque-nation,Barbeque Nation,barbequenation.com,identity not established,official site not readable (robots_disallowed)
 barcelo-hotel-group,Barceló Hotel Group,barcelo.com,not selected,"identity evidence is sufficient; not needed, or not reviewed, for the target"
@@ -180,12 +183,11 @@ becton-dickinson,Becton Dickinson,bd.com,identity not established,official homep
 beeah,Bee'ah,beeahgroup.com,identity not established,no independent source ties the website to the name
 beiersdorf,Beiersdorf,beiersdorf.com,not selected,"identity evidence is sufficient; not needed, or not reviewed, for the target"
 benoy,Benoy,benoy.com,not selected,"identity evidence is sufficient; not needed, or not reviewed, for the target"
-bentley-systems,Bentley Systems,bentley.com,"reviewed, not needed",passed every check; left out because the target was reached with better-evidenced records in its industry
 berkeley-group,Berkeley Group,berkeleygroup.co.uk,not selected,"identity evidence is sufficient; not needed, or not reviewed, for the target"
 berkeley-skydeck,Berkeley SkyDeck,skydeck.berkeley.edu,identity not established,no independent source ties the website to the name
-berkshire-hathaway,Berkshire Hathaway,berkshirehathaway.com,"reviewed, not needed",passed every check; left out because the target was reached with better-evidenced records in its industry
 berry-appleman-and-leiden,Berry Appleman & Leiden,bal.com,identity not established,no independent source ties the website to the name
 best-western,Best Western,bestwestern.com,not selected,"identity evidence is sufficient; not needed, or not reviewed, for the target"
+betterhelp,BetterHelp,betterhelp.com,"reviewed, not needed",passed every check; left out because the target was reached with better-evidenced records in its industry
 betterhomes,Betterhomes,bhomes.com,identity not established,official site not readable (429)
 bharat-electronics,Bharat Electronics,bel-india.in,identity not established,official site not readable (0)
 bharti-airtel,Bharti Airtel,airtel.in,identity not established,official homepage does not name the company
@@ -209,6 +211,7 @@ blenheim-chalcot,Blenheim Chalcot,blenheimchalcot.com,identity not established,n
 block71,BLOCK71,block71.co,identity not established,official homepage does not name the company; website redirects to nusx.edu.sg
 bloomberg,Bloomberg,bloomberg.com,identity not established,official site not readable (403)
 bloomsbury,Bloomsbury,bloomsbury.com,identity not established,official site not readable (403)
+bmg,BMG,bmg.com,identity not established,no independent source ties the website to the name
 bmw-designworks,BMW Designworks,bmwgroupdesignworks.com,identity not established,official site not readable (405)
 bmw-group,BMW Group,bmwgroup.com,identity not established,no independent source ties the website to the name
 bnp-paribas-real-estate,BNP Paribas Real Estate,realestate.bnpparibas.com,identity not established,no independent source ties the website to the name
@@ -229,6 +232,7 @@ borouge,Borouge,borouge.com,not selected,"identity evidence is sufficient; not n
 borzo,Borzo,borzodelivery.com,identity not established,no independent source ties the website to the name
 boston-properties,Boston Properties,bxp.com,identity not established,official homepage does not name the company
 botify,Botify,botify.com,identity not established,no independent source ties the website to the name
+boundless,Boundless,boundless.com,rejected in review,The matched Wikidata item is a textbook company; the website is an immigration service with the same name (entity mismatch).
 bouvet,Bouvet,bouvet.no,not selected,"identity evidence is sufficient; not needed, or not reviewed, for the target"
 bowmans,Bowmans,bowmanslaw.com,identity not established,no independent source ties the website to the name
 boyden,Boyden,boyden.com,identity not established,no independent source ties the website to the name
@@ -258,13 +262,12 @@ buildertrend,Buildertrend,buildertrend.com,identity not established,no independe
 bunge,Bunge,bunge.com,not selected,"identity evidence is sufficient; not needed, or not reviewed, for the target"
 bupa,Bupa,bupa.com,identity not established,no independent source ties the website to the name
 burjeel-holdings,Burjeel Holdings,burjeelholdings.com,identity not established,no independent source ties the website to the name
-busy-bees,Busy Bees,busybeeschildcare.co.uk,"reviewed, not needed",passed every check; left out because the target was reached with better-evidenced records in its industry
+burns-and-mcdonnell,Burns & McDonnell,burnsmcd.com,"reviewed, not needed",passed every check; left out because the target was reached with better-evidenced records in its industry
 bvn,BVN,bvn.com.au,identity not established,no independent source ties the website to the name
 byd,BYD,byd.com,identity not established,no independent source ties the website to the name
 byrd,Byrd,getbyrd.com,identity not established,no independent source ties the website to the name
 c-f-moller,C.F. Møller,cfmoller.com,not selected,"identity evidence is sufficient; not needed, or not reviewed, for the target"
 cafe-coffee-day,Café Coffee Day,coffeeday.com,identity not established,official site not readable (0)
-calm,Calm,calm.com,"reviewed, not needed",passed every check; left out because the target was reached with better-evidenced records in its industry
 cambly,Cambly,cambly.com,identity not established,no independent source ties the website to the name
 cambridge-assessment,Cambridge Assessment,cambridgeassessment.org.uk,identity not established,no independent source ties the website to the name
 canada-post,Canada Post,canadapost-postescanada.ca,not selected,"identity evidence is sufficient; not needed, or not reviewed, for the target"
@@ -327,6 +330,7 @@ clearleft,Clearleft,clearleft.com,identity not established,no independent source
 clemenger-bbdo,Clemenger BBDO,clemengerbbdo.com.au,identity not established,website redirects to clemengerbbdo.com
 clerky,Clerky,clerky.com,identity not established,no independent source ties the website to the name
 clevertap,CleverTap,clevertap.com,not selected,"identity evidence is sufficient; not needed, or not reviewed, for the target"
+clickbank,ClickBank,clickbank.com,"reviewed, not needed",passed every check; left out because the target was reached with better-evidenced records in its industry
 clio,Clio,clio.com,identity not established,official site not readable (403)
 close,Close,close.com,identity not established,no independent source ties the website to the name
 cloudbeds,Cloudbeds,cloudbeds.com,"reviewed, not needed",passed every check; left out because the target was reached with better-evidenced records in its industry
@@ -350,16 +354,16 @@ comfortdelgro,ComfortDelGro,comfortdelgro.com,not selected,"identity evidence is
 commercetools,commercetools,commercetools.com,identity not established,no independent source ties the website to the name
 companies-made-simple,Companies Made Simple,companiesmadesimple.com,identity not established,no independent source ties the website to the name
 companisto,Companisto,companisto.com,identity not established,official site not readable (404)
-compass-group,Compass Group,compass-group.com,duplicate or same entity,name without legal form 'compass' equals alias of compass
+compass-group,Compass Group,compass-group.com,duplicate or same entity,name without legal form 'compass' equals name without legal form of compass
 compass-lexecon,Compass Lexecon,compasslexecon.com,"reviewed, not needed",passed every check; left out because the target was reached with better-evidenced records in its industry
 complyadvantage,ComplyAdvantage,complyadvantage.com,"reviewed, not needed",passed every check; left out because the target was reached with better-evidenced records in its industry
-computacenter,Computacenter,computacenter.com,"reviewed, not needed",passed every check; left out because the target was reached with better-evidenced records in its industry
 conception-x,Conception X,conceptionx.org,identity not established,no independent source ties the website to the name
 concord,Concord,concord.com,identity not established,website redirects to bmg.com; Wikidata records the company as dissolved
 consensys,Consensys,consensys.io,identity not established,website redirects to consensys.com
 constellation-cold-logistics,Constellation Cold Logistics,constellationcold.com,identity not established,no independent source ties the website to the name
 contentful,Contentful,contentful.com,identity not established,official site not readable (429)
 contently,Contently,contently.com,identity not established,no independent source ties the website to the name
+contiki,Contiki,contiki.com,"reviewed, not needed",passed every check; left out because the target was reached with better-evidenced records in its industry
 continental,Continental,continental.com,not selected,"identity evidence is sufficient; not needed, or not reviewed, for the target"
 convene,Convene,convene.com,identity not established,official site not readable (robots_disallowed)
 coolblue,Coolblue,coolblue.nl,identity not established,official site not readable (robots_disallowed)
@@ -375,10 +379,10 @@ costar-group,CoStar Group,costargroup.com,not selected,"identity evidence is suf
 coupa,Coupa,coupa.com,identity not established,official site not readable (robots_disallowed)
 coupang,Coupang,aboutcoupang.com,identity not established,no independent source ties the website to the name
 cowi,COWI,cowi.com,identity not established,no independent source ties the website to the name
+cox-and-kings,Cox & Kings,coxandkings.com,rejected in review,The Cox & Kings name is used by separate businesses; the current operator of the website was not established.
 cox-architecture,Cox Architecture,coxarchitecture.com.au,identity not established,official homepage does not name the company
 cp-kukreja-architects,CP Kukreja Architects,cpkukreja.com,identity not established,no independent source ties the website to the name
 crane-worldwide-logistics,Crane Worldwide Logistics,craneww.com,identity not established,no independent source ties the website to the name
-creatio,Creatio,creatio.com,"reviewed, not needed",passed every check; left out because the target was reached with better-evidenced records in its industry
 creative-market,Creative Market,creativemarket.com,identity not established,official site not readable (403)
 credly,Credly,credly.com,identity not established,no independent source ties the website to the name
 cricbuzz,Cricbuzz,cricbuzz.com,identity not established,official site not readable (robots_disallowed)
@@ -390,7 +394,6 @@ cts-eventim,CTS Eventim,corporate.eventim.de,identity not established,official h
 culture-amp,Culture Amp,cultureamp.com,identity not established,no independent source ties the website to the name
 cummins,Cummins,cummins.com,identity not established,official site not readable (403)
 cundall,Cundall,cundall.com,identity not established,no independent source ties the website to the name
-cwt,CWT,mycwt.com,"reviewed, not needed",passed every check; left out because the target was reached with better-evidenced records in its industry
 cyberark,CyberArk,cyberark.com,identity not established,official homepage does not name the company; website redirects to paloaltonetworks.com
 cyril-amarchand-mangaldas,Cyril Amarchand Mangaldas,cyrilshroff.com,identity not established,no independent source ties the website to the name
 d-r-horton,D.R. Horton,drhorton.com,identity not established,official site not readable (robots_disallowed)
@@ -400,6 +403,7 @@ damac-properties,DAMAC Properties,damacproperties.com,identity not established,o
 danfoss,Danfoss,danfoss.com,identity not established,official site not readable (robots_disallowed)
 dar-al-handasah,Dar Al-Handasah,dar.com,identity not established,official homepage does not name the company
 dataart,DataArt,dataart.com,not selected,"identity evidence is sufficient; not needed, or not reviewed, for the target"
+datacamp,DataCamp,datacamp.com,"reviewed, not needed",passed every check; left out because the target was reached with better-evidenced records in its industry
 datacom,Datacom,datacom.com,identity not established,official site not readable (robots_disallowed)
 david-chipperfield-architects,David Chipperfield Architects,davidchipperfield.com,not selected,"identity evidence is sufficient; not needed, or not reviewed, for the target"
 davita,DaVita,davita.com,not selected,"identity evidence is sufficient; not needed, or not reviewed, for the target"
@@ -424,6 +428,7 @@ depop,Depop,depop.com,identity not established,official site not readable (robot
 dept,Dept,deptagency.com,identity not established,website redirects to dept.global
 deque-systems,Deque Systems,deque.com,identity not established,no independent source ties the website to the name
 der-touristik,DER Touristik,der-touristik.com,identity not established,official site not readable (0)
+descartes,Descartes,descartes.com,"reviewed, not needed",passed every check; left out because the target was reached with better-evidenced records in its industry
 design-continuum,Design Continuum,continuuminnovation.com,identity not established,official site not readable (robots_disallowed)
 design-pickle,Design Pickle,designpickle.com,identity not established,no independent source ties the website to the name
 design-workshop,Design Workshop,designworkshop.com,identity not established,no independent source ties the website to the name
@@ -434,9 +439,11 @@ deskpass,Deskpass,deskpass.com,identity not established,no independent source ti
 despegar,Despegar,despegar.com,identity not established,official site not readable (403)
 destination-asia,Destination Asia,destination-asia.com,identity not established,no independent source ties the website to the name
 deutsche-bahn,Deutsche Bahn,deutschebahn.com,identity not established,official homepage does not name the company
+dexus,Dexus,dexus.com,"reviewed, not needed",passed every check; left out because the target was reached with better-evidenced records in its industry
 diageo,Diageo,diageo.com,not selected,"identity evidence is sufficient; not needed, or not reviewed, for the target"
 dice-fm,Dice FM,dice.fm,not selected,"identity evidence is sufficient; not needed, or not reviewed, for the target"
 digit-insurance,Digit Insurance,godigit.com,identity not established,no independent source ties the website to the name
+digital-turbine,Digital Turbine,digitalturbine.com,"reviewed, not needed",passed every check; left out because the target was reached with better-evidenced records in its industry
 digitas,Digitas,digitas.com,"reviewed, not needed",passed every check; left out because the target was reached with better-evidenced records in its industry
 diller-scofidio-renfro,Diller Scofidio + Renfro,dsrny.com,not selected,"identity evidence is sufficient; not needed, or not reviewed, for the target"
 discord,Discord,discord.com,not selected,"identity evidence is sufficient; not needed, or not reviewed, for the target"
@@ -467,7 +474,6 @@ dr-reddys,Dr. Reddy's,drreddys.com,identity not established,official site not re
 dreamit-ventures,Dreamit Ventures,dreamit.com,identity not established,no independent source ties the website to the name
 dreamstime,Dreamstime,dreamstime.com,identity not established,no independent source ties the website to the name
 dribbble,Dribbble,dribbble.com,identity not established,official site not readable (202)
-droga5,Droga5,droga5.com,"reviewed, not needed",passed every check; left out because the target was reached with better-evidenced records in its industry
 dtdc,DTDC,dtdc.com,"reviewed, not needed",passed every check; left out because the target was reached with better-evidenced records in its industry
 du,du,du.ae,identity not established,official site not readable (robots_disallowed)
 dukaan,Dukaan,dukaan.com,identity not established,official site not readable (404)
@@ -494,6 +500,7 @@ efeso,Efeso,efeso.com,identity not established,no independent source ties the we
 efounders,eFounders,efounders.com,identity not established,official site not readable (404)
 egis,Egis,egis-group.com,identity not established,no independent source ties the website to the name
 eightfold-ai,Eightfold AI,eightfold.ai,identity not established,no independent source ties the website to the name
+el-corte-ingles,El Corte Inglés,elcorteingles.es,"reviewed, not needed",passed every check; left out because the target was reached with better-evidenced records in its industry
 elastic,Elastic,elastic.co,not selected,"identity evidence is sufficient; not needed, or not reviewed, for the target"
 electrolux,Electrolux,electroluxgroup.com,not selected,"identity evidence is sufficient; not needed, or not reviewed, for the target"
 eleks,ELEKS,eleks.com,"reviewed, not needed",passed every check; left out because the target was reached with better-evidenced records in its industry
@@ -509,6 +516,7 @@ emirates-nbd,Emirates NBD,emiratesnbd.com,identity not established,official site
 emirates-post,Emirates Post,emiratespost.ae,identity not established,official site not readable (robots_disallowed)
 employment-hero,Employment Hero,employmenthero.com,identity not established,no independent source ties the website to the name
 encora,Encora,encora.com,identity not established,official homepage does not name the company; website redirects to coforge.com
+endava,Endava,endava.com,"reviewed, not needed",passed every check; left out because the target was reached with better-evidenced records in its industry
 endemol-shine-india,Endemol Shine India,endemolshine.in,identity not established,official site not readable (0)
 engel-and-volkers,Engel & Völkers,engelvoelkers.com,"reviewed, not needed",passed every check; left out because the target was reached with better-evidenced records in its industry
 engine-service-design,Engine Service Design,enginegroup.co.uk,identity not established,official site not readable (0)
@@ -590,6 +598,7 @@ foundit,foundit,foundit.in,identity not established,official site not readable (
 four-seasons,Four Seasons,fourseasons.com,not selected,"identity evidence is sufficient; not needed, or not reviewed, for the target"
 fourkites,FourKites,fourkites.com,identity not established,website redirects to fourkites.ai
 foxconn,Foxconn,foxconn.com,identity not established,official homepage does not name the company
+fractal-analytics,Fractal Analytics,fractal.ai,"reviewed, not needed",passed every check; left out because the target was reached with better-evidenced records in its industry
 freepik,Freepik,freepik.com,identity not established,website redirects to magnific.com
 freshbooks,FreshBooks,freshbooks.com,"reviewed, not needed",passed every check; left out because the target was reached with better-evidenced records in its industry
 frontier-economics,Frontier Economics,frontier-economics.com,"reviewed, not needed",passed every check; left out because the target was reached with better-evidenced records in its industry
@@ -621,6 +630,7 @@ getir,Getir,getir.com,identity not established,official site not readable (robot
 getty-images,Getty Images,gettyimages.com,identity not established,official site not readable (robots_disallowed)
 getyourguide,GetYourGuide,getyourguide.com,identity not established,official site not readable (robots_disallowed)
 gfk,GfK,gfk.com,identity not established,website redirects to nielseniq.com
+ghd,GHD,ghd.com,"reviewed, not needed",passed every check; left out because the target was reached with better-evidenced records in its industry
 gilead-sciences,Gilead Sciences,gilead.com,not selected,"identity evidence is sufficient; not needed, or not reviewed, for the target"
 girteka,Girteka,girteka.eu,identity not established,website redirects to girtekadrivers.com
 gitlab,GitLab,gitlab.com,identity not established,no independent source ties the website to the name
@@ -648,12 +658,10 @@ goodwin,Goodwin,goodwinlaw.com,not selected,"identity evidence is sufficient; no
 grab,Grab,grab.com,"reviewed, not needed",passed every check; left out because the target was reached with better-evidenced records in its industry
 grafana-labs,Grafana Labs,grafana.com,not selected,"identity evidence is sufficient; not needed, or not reviewed, for the target"
 grant-thornton,Grant Thornton,grantthornton.com,identity not established,no independent source ties the website to the name
-graphisoft,Graphisoft,graphisoft.com,"reviewed, not needed",passed every check; left out because the target was reached with better-evidenced records in its industry
 great-learning,Great Learning,mygreatlearning.com,identity not established,no independent source ties the website to the name
 great-question,Great Question,greatquestion.co,identity not established,website redirects to greatquestion.com
 greenhouse,Greenhouse,greenhouse.com,identity not established,no independent source ties the website to the name
 greentown-labs,Greentown Labs,greentownlabs.com,identity not established,website redirects to greentown.org
-grey,Grey,grey.com,"reviewed, not needed",passed every check; left out because the target was reached with better-evidenced records in its industry
 greyorange,GreyOrange,greyorange.com,identity not established,no independent source ties the website to the name
 greystar,Greystar,greystar.com,"reviewed, not needed",passed every check; left out because the target was reached with better-evidenced records in its industry
 greythr,greytHR,greythr.com,identity not established,no independent source ties the website to the name
@@ -680,7 +688,6 @@ hamburger-hafen-und-logistik,Hamburger Hafen und Logistik,hhla.de,not selected,"
 hapag-lloyd,Hapag-Lloyd,hapag-lloyd.com,identity not established,official site not readable (403)
 haptik,Haptik,haptik.ai,not selected,"identity evidence is sufficient; not needed, or not reviewed, for the target"
 harvard-business-services,Harvard Business Services,delawareinc.com,identity not established,no independent source ties the website to the name
-harvey,Harvey,harvey.ai,"reviewed, not needed",passed every check; left out because the target was reached with better-evidenced records in its industry
 hashicorp,HashiCorp,hashicorp.com,identity not established,official site not readable (429)
 haskoning,Haskoning,haskoning.com,"reviewed, not needed",passed every check; left out because the target was reached with better-evidenced records in its industry
 hassell,Hassell,hassellstudio.com,identity not established,official site not readable (0)
@@ -700,8 +707,6 @@ hello-monday,Hello Monday,hellomonday.com,identity not established,no independen
 hellofresh,HelloFresh,hellofreshgroup.com,identity not established,official homepage does not name the company
 helsing,Helsing,helsing.ai,identity not established,official site not readable (429)
 henkel,Henkel,henkel.com,not selected,"identity evidence is sufficient; not needed, or not reviewed, for the target"
-henley-and-partners,Henley & Partners,henleyglobal.com,"reviewed, not needed",passed every check; left out because the target was reached with better-evidenced records in its industry
-henning-larsen,Henning Larsen,henninglarsen.com,"reviewed, not needed",passed every check; left out because the target was reached with better-evidenced records in its industry
 herbert-smith-freehills-kramer,Herbert Smith Freehills Kramer,hsfkramer.com,identity not established,official site not readable (403)
 here-technologies,HERE Technologies,here.com,"reviewed, not needed",passed every check; left out because the target was reached with better-evidenced records in its industry
 hero-motocorp,Hero MotoCorp,heromotocorp.com,not selected,"identity evidence is sufficient; not needed, or not reviewed, for the target"
@@ -712,7 +717,6 @@ heygen,HeyGen,heygen.com,not selected,"identity evidence is sufficient; not need
 high-alpha,High Alpha,highalpha.com,identity not established,no independent source ties the website to the name
 hikma,Hikma,hikma.com,not selected,"identity evidence is sufficient; not needed, or not reviewed, for the target"
 hims-and-hers,Hims & Hers,hims.com,identity not established,official site not readable (robots_disallowed)
-hindustan-unilever,Hindustan Unilever,hul.co.in,duplicate or same entity,LinkedIn page 'https://www.linkedin.com/company/unilever' equals LinkedIn page of unilever
 hines,Hines,hines.com,identity not established,official site not readable (403)
 hinge-health,Hinge Health,hingehealth.com,"reviewed, not needed",passed every check; left out because the target was reached with better-evidenced records in its industry
 hired,Hired,hired.com,identity not established,official homepage does not name the company; website redirects to lhh.com
@@ -815,6 +819,7 @@ iterable,Iterable,iterable.com,identity not established,no independent source ti
 ius-laboris,Ius Laboris,iuslaboris.com,"reviewed, not needed",passed every check; left out because the target was reached with better-evidenced records in its industry
 iversity,iversity,iversity.org,identity not established,official site not readable (0)
 iwg,IWG,iwgplc.com,identity not established,official homepage does not name the company
+jacobs,Jacobs,jacobs.com,"reviewed, not needed",passed every check; left out because the target was reached with better-evidenced records in its industry
 james-hardie,James Hardie,jameshardie.com,"reviewed, not needed",passed every check; left out because the target was reached with better-evidenced records in its industry
 jardine-matheson,Jardine Matheson,jardines.com,not selected,"identity evidence is sufficient; not needed, or not reviewed, for the target"
 jas-worldwide,JAS Worldwide,jas.com,identity not established,no independent source ties the website to the name
@@ -865,6 +870,7 @@ king-and-wood-mallesons,King & Wood Mallesons,kwm.com,identity not established,o
 kissflow,Kissflow,kissflow.com,not selected,"identity evidence is sufficient; not needed, or not reviewed, for the target"
 kiwi-com,Kiwi.com,kiwi.com,not selected,"identity evidence is sufficient; not needed, or not reviewed, for the target"
 klarna,Klarna,klarna.com,not selected,"identity evidence is sufficient; not needed, or not reviewed, for the target"
+klaviyo,Klaviyo,klaviyo.com,"reviewed, not needed",passed every check; left out because the target was reached with better-evidenced records in its industry
 klook,Klook,klook.com,identity not established,official site not readable (403)
 knight-swift,Knight-Swift,knight-swift.com,identity not established,official site not readable (robots_disallowed)
 knime,KNIME,knime.com,identity not established,no independent source ties the website to the name
@@ -892,7 +898,6 @@ l-and-t-technology-services,L&T Technology Services,ltts.com,"reviewed, not need
 la-poste,La Poste,laposte.fr,identity not established,no independent source ties the website to the name
 labelbox,Labelbox,labelbox.com,identity not established,no independent source ties the website to the name
 laing-orourke,Laing O'Rourke,laingorourke.com,not selected,"identity evidence is sufficient; not needed, or not reviewed, for the target"
-lalamove,Lalamove,lalamove.com,"reviewed, not needed",passed every check; left out because the target was reached with better-evidenced records in its industry
 lambda,Lambda,lambda.ai,identity not established,website redirects to lambda.com
 lambdatest,LambdaTest,lambdatest.com,identity not established,website redirects to testmuai.com
 landsec,Landsec,landsec.com,identity not established,no independent source ties the website to the name
@@ -932,7 +937,6 @@ lime,Lime,li.me,identity not established,official site not readable (403)
 lincoln-tech,Lincoln Tech,lincolntech.edu,identity not established,no independent source ties the website to the name
 lindblad-expeditions,Lindblad Expeditions,expeditions.com,identity not established,no independent source ties the website to the name
 linde,Linde,linde.com,not selected,"identity evidence is sufficient; not needed, or not reviewed, for the target"
-lineage,Lineage,onelineage.com,"reviewed, not needed",passed every check; left out because the target was reached with better-evidenced records in its industry
 linear,Linear,linear.app,"reviewed, not needed",passed every check; left out because the target was reached with better-evidenced records in its industry
 lingoda,Lingoda,lingoda.com,identity not established,no independent source ties the website to the name
 lingokids,Lingokids,lingokids.com,identity not established,official site not readable (robots_disallowed)
@@ -949,6 +953,7 @@ looka,Looka,looka.com,identity not established,official site not readable (403)
 lookback,Lookback,lookback.com,identity not established,no independent source ties the website to the name
 loom,Loom,loom.com,not selected,"identity evidence is sufficient; not needed, or not reviewed, for the target"
 lopez-design,Lopez Design,lopezdesign.com,identity not established,website redirects to thisislopez.com
+loreal,L'Oréal,loreal.com,"reviewed, not needed",passed every check; left out because the target was reached with better-evidenced records in its industry
 lottiefiles,Lottiefiles,lottiefiles.com,identity not established,no independent source ties the website to the name
 louvre-hotels-group,Louvre Hotels Group,louvrehotels.com,not selected,"identity evidence is sufficient; not needed, or not reviewed, for the target"
 lovebonito,LOVEBONITO,lovebonito.com,identity not established,no independent source ties the website to the name
@@ -965,7 +970,6 @@ lyssna,Lyssna,lyssna.com,identity not established,no independent source ties the
 m-and-c-saatchi,M&C Saatchi,mcsaatchi.com,identity not established,official homepage does not name the company
 m-moser-associates,M Moser Associates,mmoser.com,identity not established,no independent source ties the website to the name
 m-pesa,M-Pesa,vodafone.com/m-pesa,identity not established,official site not readable (404)
-macfarlanes,Macfarlanes,macfarlanes.com,"reviewed, not needed",passed every check; left out because the target was reached with better-evidenced records in its industry
 mach49,Mach49,mach49.com,identity not established,official homepage does not name the company; website redirects to next15.com
 macmillan-publishers,Macmillan Publishers,us.macmillan.com,identity not established,official site not readable (robots_disallowed)
 magna,Magna,magna.com,not selected,"identity evidence is sufficient; not needed, or not reviewed, for the target"
@@ -1010,7 +1014,6 @@ mediclinic,Mediclinic,mediclinic.com,identity not established,no independent sou
 medium,Medium,medium.com,identity not established,official site not readable (0)
 medtronic,Medtronic,medtronic.com,"reviewed, not needed",passed every check; left out because the target was reached with better-evidenced records in its industry
 meesho,Meesho,meesho.com,identity not established,official site not readable (403)
-megvii,Megvii,megvii.com,"reviewed, not needed",passed every check; left out because the target was reached with better-evidenced records in its industry
 meinhardt,Meinhardt,meinhardt.net,identity not established,no independent source ties the website to the name
 melia-hotels-international,Meliá Hotels International,melia.com,identity not established,no independent source ties the website to the name
 memac-ogilvy,Memac Ogilvy,memacogilvy.com,identity not established,official homepage does not name the company; website redirects to ogilvy.com
@@ -1020,6 +1023,7 @@ merkle,Merkle,merkle.com,identity not established,no independent source ties the
 method,Method,method.com,identity not established,no independent source ties the website to the name
 method-studios,Method Studios,methodstudios.com,identity not established,official homepage does not name the company; website redirects to company3.com
 metropolis-healthcare,Metropolis Healthcare,metropolisindia.com,identity not established,official site not readable (robots_disallowed)
+mewburn-ellis,Mewburn Ellis,mewburn.com,"reviewed, not needed",passed every check; left out because the target was reached with better-evidenced records in its industry
 mews,Mews,mews.com,identity not established,no independent source ties the website to the name
 mhub,mHUB,mhubchicago.com,identity not established,website redirects to mhub.org
 michael-page,Michael Page,michaelpage.com,identity not established,no independent source ties the website to the name
@@ -1028,6 +1032,7 @@ microstrategy,MicroStrategy,microstrategy.com,identity not established,official 
 midjourney,Midjourney,midjourney.com,identity not established,official site not readable (robots_disallowed)
 mindspace,Mindspace,mindspace.me,identity not established,no independent source ties the website to the name
 minor-hotels,Minor Hotels,minorhotels.com,identity not established,no independent source ties the website to the name
+mintel,Mintel,mintel.com,"reviewed, not needed",passed every check; left out because the target was reached with better-evidenced records in its industry
 miro,Miro,miro.com,not selected,"identity evidence is sufficient; not needed, or not reviewed, for the target"
 mitsubishi-electric,Mitsubishi Electric,mitsubishielectric.com,not selected,"identity evidence is sufficient; not needed, or not reviewed, for the target"
 mobikwik,MobiKwik,mobikwik.com,not selected,"identity evidence is sufficient; not needed, or not reviewed, for the target"
@@ -1068,14 +1073,12 @@ n26,N26,n26.com,identity not established,official site not readable (robots_disa
 n8n,n8n,n8n.io,identity not established,no independent source ties the website to the name
 nagarro,Nagarro,nagarro.com,not selected,"identity evidence is sufficient; not needed, or not reviewed, for the target"
 namshi,Namshi,namshi.com,identity not established,no independent source ties the website to the name
-nandos,Nando's,nandos.com,"reviewed, not needed",passed every check; left out because the target was reached with better-evidenced records in its industry
 narayana-health,Narayana Health,narayanahealth.org,identity not established,no independent source ties the website to the name
 nasdaq,Nasdaq,nasdaq.com,"reviewed, not needed",passed every check; left out because the target was reached with better-evidenced records in its industry
 national-grid,National Grid,nationalgrid.com,identity not established,official site not readable (403)
 native,Native,native.com,identity not established,no independent source ties the website to the name
 naukri,Naukri,naukri.com,identity not established,no independent source ties the website to the name
 nautadutilh,NautaDutilh,nautadutilh.com,not selected,"identity evidence is sufficient; not needed, or not reviewed, for the target"
-navitas,Navitas,navitas.com,"reviewed, not needed",passed every check; left out because the target was reached with better-evidenced records in its industry
 nazara-technologies,Nazara Technologies,nazara.com,identity not established,official homepage does not name the company
 nbbj,NBBJ,nbbj.com,not selected,"identity evidence is sufficient; not needed, or not reviewed, for the target"
 ncc,NCC,ncc.com,identity not established,no independent source ties the website to the name
@@ -1157,7 +1160,6 @@ omron,Omron,omron.com,identity not established,no independent source ties the we
 on-deck,On Deck,beondeck.com,identity not established,official homepage does not name the company; website redirects to joinodf.com
 on-the-beach,On the Beach,onthebeachgroupplc.com,identity not established,no independent source ties the website to the name
 onfido,Onfido,onfido.com,identity not established,official site not readable (robots_disallowed)
-onfleet,Onfleet,onfleet.com,"reviewed, not needed",passed every check; left out because the target was reached with better-evidenced records in its industry
 ooh-media,oOh!media,oohmedia.com.au,"reviewed, not needed",passed every check; left out because the target was reached with better-evidenced records in its industry
 open-edx,Open edX,openedx.org,identity not established,official site not readable (robots_disallowed)
 openclassrooms,OpenClassrooms,openclassrooms.com,identity not established,website redirects to openclassrooms.edu
@@ -1196,7 +1198,6 @@ particle,Particle,particle.io,identity not established,no independent source tie
 partners-in-performance,Partners in Performance,pip.global,identity not established,no independent source ties the website to the name
 partnerstack,PartnerStack,partnerstack.com,identity not established,no independent source ties the website to the name
 pathe,Pathé,pathe.com,identity not established,official site not readable (robots_disallowed)
-patreon,Patreon,patreon.com,"reviewed, not needed",passed every check; left out because the target was reached with better-evidenced records in its industry
 paylocity,Paylocity,paylocity.com,identity not established,official homepage does not name the company
 payoneer,Payoneer,payoneer.com,identity not established,official site not readable (403)
 payoneer-workforce,Payoneer Workforce,skuad.io,identity not established,no independent source ties the website to the name
@@ -1244,10 +1245,10 @@ polygon-labs,Polygon Labs,polygon.technology,identity not established,no indepen
 porter,Porter,porter.in,identity not established,official site not readable (robots_disallowed)
 posti,Posti,posti.com,identity not established,no independent source ties the website to the name
 postman,Postman,postman.com,"reviewed, not needed",passed every check; left out because the target was reached with better-evidenced records in its industry
+postmates,Postmates,postmates.com,rejected in review,Acquired by Uber; not added as an independent current company.
 powerschool,PowerSchool,powerschool.com,identity not established,official homepage does not name the company
 practo,Practo,practo.com,identity not established,no independent source ties the website to the name
 pratham-books,Pratham Books,prathambooks.org,not selected,"identity evidence is sufficient; not needed, or not reviewed, for the target"
-printful,Printful,printful.com,"reviewed, not needed",passed every check; left out because the target was reached with better-evidenced records in its industry
 priory,Priory,priorygroup.com,"reviewed, not needed",passed every check; left out because the target was reached with better-evidenced records in its industry
 product-hunt,Product Hunt,producthunt.com,identity not established,official site not readable (403)
 project-a,Project A,project-a.com,identity not established,website redirects to project-a.vc
@@ -1288,6 +1289,7 @@ quest-global,Quest Global,quest-global.com,identity not established,website redi
 questel,Questel,questel.com,identity not established,official site not readable (403)
 quick-heal,Quick Heal,quickheal.co.in,not selected,"identity evidence is sufficient; not needed, or not reviewed, for the target"
 quizlet,Quizlet,quizlet.com,identity not established,official site not readable (403)
+r-ga,R/GA,rga.com,"reviewed, not needed",passed every check; left out because the target was reached with better-evidenced records in its industry
 rackspace-technology,Rackspace Technology,rackspace.com,identity not established,official homepage does not name the company
 radisson-hotel-group,Radisson Hotel Group,radissonhotels.com,not selected,"identity evidence is sufficient; not needed, or not reviewed, for the target"
 raffles-medical-group,Raffles Medical Group,rafflesmedicalgroup.com,not selected,"identity evidence is sufficient; not needed, or not reviewed, for the target"
@@ -1319,6 +1321,7 @@ reka,Reka,reka.ai,not selected,"identity evidence is sufficient; not needed, or 
 related-companies,Related Companies,related.com,not selected,"identity evidence is sufficient; not needed, or not reviewed, for the target"
 remedy-entertainment,Remedy Entertainment,remedygames.com,not selected,"identity evidence is sufficient; not needed, or not reviewed, for the target"
 remfry-and-sagar,Remfry & Sagar,remfry.com,identity not established,no independent source ties the website to the name
+remind,Remind,remind.com,"reviewed, not needed",passed every check; left out because the target was reached with better-evidenced records in its industry
 remitly,Remitly,remitly.com,not selected,"identity evidence is sufficient; not needed, or not reviewed, for the target"
 renew,ReNew,renew.com,"reviewed, not needed",passed every check; left out because the target was reached with better-evidenced records in its industry
 rentokil-initial,Rentokil Initial,rentokil-initial.com,"reviewed, not needed",passed every check; left out because the target was reached with better-evidenced records in its industry
@@ -1349,7 +1352,6 @@ rockstart,Rockstart,rockstart.com,identity not established,official site not rea
 rockwell-automation,Rockwell Automation,rockwellautomation.com,"reviewed, not needed",passed every check; left out because the target was reached with better-evidenced records in its industry
 rockwell-group,Rockwell Group,rockwellgroup.com,identity not established,no independent source ties the website to the name
 rockwool,Rockwool,rockwool.com,not selected,"identity evidence is sufficient; not needed, or not reviewed, for the target"
-roku,Roku,roku.com,"reviewed, not needed",passed every check; left out because the target was reached with better-evidenced records in its industry
 ropes-and-gray,Ropes & Gray,ropesgray.com,identity not established,official site not readable (403)
 rosewood-hotels,Rosewood Hotels,rosewoodhotels.com,identity not established,official homepage does not name the company
 rovio,Rovio,rovio.com,not selected,"identity evidence is sufficient; not needed, or not reviewed, for the target"
@@ -1373,6 +1375,7 @@ sainsburys,Sainsbury's,about.sainsburys.co.uk,identity not established,no indepe
 saint-gobain,Saint-Gobain,saint-gobain.com,identity not established,official site not readable (403)
 salla,Salla,salla.com,identity not established,official site not readable (robots_disallowed)
 sambanova,SambaNova,sambanova.ai,not selected,"identity evidence is sufficient; not needed, or not reviewed, for the target"
+samsara,Samsara,samsara.com,"reviewed, not needed",passed every check; left out because the target was reached with better-evidenced records in its industry
 samsung-electronics,Samsung Electronics,samsung.com,identity not established,official homepage does not name the company
 sanoma,Sanoma,sanoma.com,not selected,"identity evidence is sufficient; not needed, or not reviewed, for the target"
 sap,SAP,sap.com,identity not established,official site not readable (robots_disallowed)
@@ -1397,7 +1400,6 @@ scout24,Scout24,scout24.com,not selected,"identity evidence is sufficient; not n
 scribd,Scribd,scribd.com,not selected,"identity evidence is sufficient; not needed, or not reviewed, for the target"
 sd-worx,SD Worx,sdworx.com,identity not established,no independent source ties the website to the name
 searchmetrics,Searchmetrics,searchmetrics.com,identity not established,official homepage does not name the company; website redirects to conductor.com
-securitas,Securitas,securitas.com,"reviewed, not needed",passed every check; left out because the target was reached with better-evidenced records in its industry
 seedinvest,SeedInvest,seedinvest.com,identity not established,official site not readable (robots_disallowed)
 seedrs,Seedrs,seedrs.com,identity not established,website redirects to europe.republic.com
 seesaw,Seesaw,seesaw.com,identity not established,no independent source ties the website to the name
@@ -1416,6 +1418,7 @@ shadowfax,Shadowfax,shadowfax.in,identity not established,no independent source 
 shangri-la,Shangri-La,shangri-la.com,identity not established,official site not readable (robots_disallowed)
 shardul-amarchand-mangaldas,Shardul Amarchand Mangaldas,amsshardul.com,identity not established,no independent source ties the website to the name
 sharechat,ShareChat,sharechat.com,identity not established,no independent source ties the website to the name
+shell,Shell,shell.com,"reviewed, not needed",passed every check; left out because the target was reached with better-evidenced records in its industry
 shiji-group,Shiji Group,shijigroup.com,identity not established,no independent source ties the website to the name
 shippeo,Shippeo,shippeo.com,identity not established,no independent source ties the website to the name
 shipping-corporation-of-india,Shipping Corporation of India,shipindia.com,"reviewed, not needed",passed every check; left out because the target was reached with better-evidenced records in its industry
@@ -1465,7 +1468,6 @@ sobha-realty,Sobha Realty,sobharealty.com,identity not established,no independen
 social-beat,Social Beat,socialbeat.in,identity not established,no independent source ties the website to the name
 softbank-group,SoftBank Group,group.softbank,not selected,"identity evidence is sufficient; not needed, or not reviewed, for the target"
 softbank-robotics,SoftBank Robotics,softbankrobotics.com,not selected,"identity evidence is sufficient; not needed, or not reviewed, for the target"
-softserve,SoftServe,softserveinc.com,"reviewed, not needed",passed every check; left out because the target was reached with better-evidenced records in its industry
 solvay,Solvay,solvay.com,identity not established,no independent source ties the website to the name
 sonder,Sonder,sonder.com,identity not established,official site not readable (robots_disallowed)
 soneva,Soneva,soneva.com,not selected,"identity evidence is sufficient; not needed, or not reviewed, for the target"
@@ -1489,7 +1491,7 @@ springer-nature,Springer Nature,springernature.com,not selected,"identity eviden
 sprinklr,Sprinklr,sprinklr.com,not selected,"identity evidence is sufficient; not needed, or not reviewed, for the target"
 sprout-social,Sprout Social,sproutsocial.com,not selected,"identity evidence is sufficient; not needed, or not reviewed, for the target"
 spryker,Spryker,spryker.com,identity not established,no independent source ties the website to the name
-square,Square,squareup.com,duplicate or same entity,name without legal form 'square' equals alias of block
+square,Square,squareup.com,duplicate or same entity,public name 'square' equals alias of block
 square-enix,Square Enix,square-enix.com,not selected,"identity evidence is sufficient; not needed, or not reviewed, for the target"
 square-yards,Square Yards,squareyards.com,identity not established,no independent source ties the website to the name
 squarespace,Squarespace,squarespace.com,not selected,"identity evidence is sufficient; not needed, or not reviewed, for the target"
@@ -1616,6 +1618,7 @@ toei-animation,Toei Animation,toei-animation.com,identity not established,no ind
 together-ai,Together AI,together.ai,not selected,"identity evidence is sufficient; not needed, or not reviewed, for the target"
 toll-group,Toll Group,tollgroup.com,not selected,"identity evidence is sufficient; not needed, or not reviewed, for the target"
 topcon,Topcon,topcon.com,identity not established,official homepage does not name the company
+toptal,Toptal,toptal.com,"reviewed, not needed",passed every check; left out because the target was reached with better-evidenced records in its industry
 torm,Torm,torm.com,not selected,"identity evidence is sufficient; not needed, or not reviewed, for the target"
 toss,Toss,toss.im,identity not established,no independent source ties the website to the name
 totalenergies,TotalEnergies,totalenergies.com,identity not established,official site not readable (403)
@@ -1640,13 +1643,11 @@ truelayer,TrueLayer,truelayer.com,identity not established,no independent source
 trumpf,Trumpf,trumpf.com,"reviewed, not needed",passed every check; left out because the target was reached with better-evidenced records in its industry
 trust-bank,Trust Bank,trustbank.sg,"reviewed, not needed",passed every check; left out because the target was reached with better-evidenced records in its industry
 tsmc,TSMC,tsmc.com,"reviewed, not needed",passed every check; left out because the target was reached with better-evidenced records in its industry
-turner-construction,Turner Construction,turnerconstruction.com,"reviewed, not needed",passed every check; left out because the target was reached with better-evidenced records in its industry
 turner-duckworth,Turner Duckworth,turnerduckworth.com,identity not established,no independent source ties the website to the name
 turnitin,Turnitin,turnitin.com,identity not established,official site not readable (robots_disallowed)
 tuv-sud,TÜV SÜD,tuvsud.com,identity not established,official site not readable (403)
 tvs-motor,TVS Motor,tvsmotor.com,not selected,"identity evidence is sufficient; not needed, or not reviewed, for the target"
 tvs-supply-chain-solutions,TVS Supply Chain Solutions,tvsscs.com,identity not established,official site not readable (403)
-tylin,TYLin,tylin.com,"reviewed, not needed",passed every check; left out because the target was reached with better-evidenced records in its industry
 typeform,Typeform,typeform.com,not selected,"identity evidence is sufficient; not needed, or not reviewed, for the target"
 typsa,Typsa,typsa.com,identity not established,no independent source ties the website to the name
 uber,Uber,uber.com,"reviewed, not needed",passed every check; left out because the target was reached with better-evidenced records in its industry
@@ -1656,7 +1657,6 @@ ueno,Ueno,ueno.co,rejected in review,The homepage describes Ueno as a retired de
 uflex,Uflex,uflexltd.com,identity not established,no independent source ties the website to the name
 uizard,Uizard,uizard.io,identity not established,no independent source ties the website to the name
 umicore,Umicore,umicore.com,identity not established,official site not readable (522)
-unacademy,Unacademy,unacademy.com,"reviewed, not needed",passed every check; left out because the target was reached with better-evidenced records in its industry
 uncanny-vision,Uncanny Vision,uncannyvision.com,identity not established,official site not readable (robots_disallowed)
 unibail-rodamco-westfield,Unibail-Rodamco-Westfield,urw.com,identity not established,website redirects to westfieldgroup.com
 uniphore,Uniphore,uniphore.com,not selected,"identity evidence is sufficient; not needed, or not reviewed, for the target"
@@ -1721,6 +1721,7 @@ vonovia,Vonovia,vonovia.com,identity not established,no independent source ties 
 vornado-realty-trust,Vornado Realty Trust,vno.com,"reviewed, not needed",passed every check; left out because the target was reached with better-evidenced records in its industry
 vrbo,Vrbo,vrbo.com,identity not established,official site not readable (429)
 vrl-logistics,VRL Logistics,vrlgroup.in,identity not established,no independent source ties the website to the name
+vtex,VTEX,vtex.com,"reviewed, not needed",passed every check; left out because the target was reached with better-evidenced records in its industry
 vts,VTS,vts.com,identity not established,official site not readable (robots_disallowed)
 waberers,Waberer's,waberers.com,identity not established,official site not readable (robots_disallowed)
 wakefit,Wakefit,wakefit.co,identity not established,official site not readable (robots_disallowed)
@@ -1747,7 +1748,6 @@ wego,Wego,wego.com,identity not established,website redirects to wego.co.in
 weights-and-biases,Weights & Biases,wandb.ai,identity not established,no independent source ties the website to the name
 wellfound,Wellfound,wellfound.com,identity not established,no independent source ties the website to the name
 west-8,West 8,west8.com,identity not established,no independent source ties the website to the name
-west-monroe,West Monroe,westmonroe.com,"reviewed, not needed",passed every check; left out because the target was reached with better-evidenced records in its industry
 western-union,Western Union,westernunion.com,not selected,"identity evidence is sufficient; not needed, or not reviewed, for the target"
 weta-fx,Wētā FX,wetafx.co.nz,not selected,"identity evidence is sufficient; not needed, or not reviewed, for the target"
 wework,WeWork,wework.com,identity not established,official site not readable (403)

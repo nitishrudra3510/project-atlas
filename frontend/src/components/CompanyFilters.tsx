@@ -1,9 +1,9 @@
 import { X } from "lucide-react";
-import { useEffect, useState } from "react";
+import { useEffect, useId, useState } from "react";
 import type { FilterOptions, Industry } from "../api/types";
 import { LIST_FILTERS, listValues, MAX_VALUES, withList, withText, type ListFilter } from "../lib/companyQuery";
 import { countryName } from "../lib/format";
-import { DOCUMENTATION_LABELS, IDENTITY_LABELS } from "../lib/vocabulary";
+import { DOCUMENTATION_LABELS, IDENTITY_LABELS, STATUS_LABELS } from "../lib/vocabulary";
 import { SearchInput } from "./SearchInput";
 
 type Update = (params: URLSearchParams, replace?: boolean) => void;
@@ -38,6 +38,8 @@ function optionsFor(key: ListFilter, { params, options, industries }: Pick<Filte
       return (options?.identity_statuses ?? []).map((item) => ({ value: item.value, label: IDENTITY_LABELS[item.value], count: item.company_count }));
     case "documentation_status":
       return (options?.documentation_statuses ?? []).map((item) => ({ value: item.value, label: DOCUMENTATION_LABELS[item.value], count: item.company_count }));
+    case "verification_status":
+      return (options?.verification_statuses ?? []).map((item) => ({ value: item.value, label: STATUS_LABELS[item.value], count: item.company_count }));
   }
 }
 
@@ -49,6 +51,7 @@ const TITLES: Record<ListFilter, string> = {
   employee_range: "Company size",
   identity_status: "Company identity",
   documentation_status: "Profile information",
+  verification_status: "Research status",
 };
 
 export function CompanyFilters(props: FilterProps) {
@@ -85,6 +88,7 @@ export function CompanyFilters(props: FilterProps) {
 const LONG_LIST = 10;
 
 function CheckboxFilter({ title, options, selected, onChange, startOpen }: { title: string; options: Option[]; selected: string[]; onChange: (values: string[]) => void; startOpen?: boolean }) {
+  const id = useId();
   const [text, setText] = useState("");
   const needle = text.trim().toLowerCase();
   const shown = needle ? options.filter((option) => option.label.toLowerCase().includes(needle)) : options;
@@ -93,7 +97,10 @@ function CheckboxFilter({ title, options, selected, onChange, startOpen }: { tit
     <details className="filter-group" open={startOpen || selected.length > 0}>
       <summary><h3>{title}</h3>{selected.length > 0 && <span className="filter-count">{selected.length}<span className="visually-hidden"> selected</span></span>}</summary>
       {options.length > LONG_LIST && (
-        <input className="option-search" type="text" aria-label={`Find in ${title.toLowerCase()}`} placeholder="Find…" value={text} onChange={(event) => setText(event.target.value)} />
+        <>
+          <label className="visually-hidden" htmlFor={`${id}-search`}>Find in {title.toLowerCase()}</label>
+          <input id={`${id}-search`} name={`${id}-search`} className="option-search" type="text" placeholder="Find…" value={text} onChange={(event) => setText(event.target.value)} />
+        </>
       )}
       <div className="option-list" role="group" aria-label={title}>
         {shown.map((option) => {
@@ -101,6 +108,8 @@ function CheckboxFilter({ title, options, selected, onChange, startOpen }: { tit
           return (
             <label className="check" key={option.value}>
               <input
+                id={`${id}-${option.value}`}
+                name={`${id}-options`}
                 type="checkbox"
                 checked={checked}
                 disabled={!checked && full}
@@ -119,6 +128,7 @@ function CheckboxFilter({ title, options, selected, onChange, startOpen }: { tit
 }
 
 function YearFilter({ params, update, range }: { params: URLSearchParams; update: Update; range: FilterOptions["founded_year"] | undefined }) {
+  const id = useId();
   const from = params.get("founded_from") ?? "";
   const to = params.get("founded_to") ?? "";
   const [draft, setDraft] = useState({ from, to });
@@ -137,12 +147,17 @@ function YearFilter({ params, update, range }: { params: URLSearchParams; update
     update(withText(withText(params, "founded_from", draft.from), "founded_to", draft.to));
   };
   const input = (key: "from" | "to", label: string, hint: number | null | undefined) => (
-    <input
-      type="text" inputMode="numeric" maxLength={4} aria-label={label} placeholder={hint ? String(hint) : ""} value={draft[key]}
-      aria-invalid={error ? true : undefined} aria-describedby={error ? "year-error" : undefined}
-      onChange={(event) => setDraft({ ...draft, [key]: event.target.value.trim() })}
-      onKeyDown={(event) => event.key === "Enter" && apply()}
-    />
+    <>
+      <label className="visually-hidden" htmlFor={`${id}-${key}`}>{label}</label>
+      <input
+        id={`${id}-${key}`}
+        name={key === "from" ? "founded_from" : "founded_to"}
+        type="text" inputMode="numeric" maxLength={4} placeholder={hint ? String(hint) : ""} value={draft[key]}
+        aria-invalid={error ? true : undefined} aria-describedby={error ? "year-error" : undefined}
+        onChange={(event) => setDraft({ ...draft, [key]: event.target.value.trim() })}
+        onKeyDown={(event) => event.key === "Enter" && apply()}
+      />
+    </>
   );
   return (
     <div className="filter-group">

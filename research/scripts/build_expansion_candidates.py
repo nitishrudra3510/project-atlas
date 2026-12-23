@@ -9,6 +9,7 @@ The first 100 records of research-candidates.json are never touched by this scri
 """
 import argparse, csv, json, re
 from collections import Counter
+from difflib import SequenceMatcher
 from pathlib import Path
 from assess_identity import Evidence, core, live, similar
 from collect_company_evidence import ROOT, host_of, leads, norm, registrable
@@ -30,8 +31,6 @@ class Keys:
         item = ev["item"]; keys = {("public name", norm(lead["name"])), ("name without legal form", core(lead["name"])), ("website domain", registrable(ev["host"]))}
         if ev["qid"]: keys.add(("Wikidata item", ev["qid"]))
         if ev["gleif"]: keys |= {("LEI", ev["gleif"]["lei"]), ("legal name", norm(ev["gleif"]["entity"]["legalName"]["name"]))}
-        link = facts.linkedin(ev)
-        if link: keys.add(("LinkedIn page", link[0].lower()))
         for alias in item.get("aliases", []):
             if len(norm(alias)) >= 5: keys.add(("alias", norm(alias)))
         return {(kind, value) for kind, value in keys if value}  # names in other scripts normalise to nothing
@@ -39,6 +38,7 @@ class Keys:
         names = {"public name", "name without legal form", "alias", "legal name"}
         for kind, value in sorted(keys):
             for other in (names if kind in names else {kind}):
+                if {kind, other} == {"alias", "name without legal form"}: continue  # "Compass" is not "Compass Group"
                 if kind == "alias" and other == "alias": continue  # shared aliases alone (tickers, acronyms) prove nothing
                 if (other, value) in self.seen: return f"{kind} '{value}' equals {other} of", self.seen[(other, value)]
         return None
@@ -46,7 +46,7 @@ class Keys:
         for key in keys: self.seen.setdefault(key, slug)
 
 
-def build(lead, ev, review, places):
+def build(lead, ev, review, places, cities):
     slug, name = lead["slug"], lead["name"]; home = ev["pages"]["home"]; today = ev["accessed_at"]
     url = home["final_url"].split("?")[0].split("#")[0]; ev["wikidata_url"] = f"https://www.wikidata.org/wiki/{ev['qid']}" if ev["qid"] else ""
     quote = home["description"] or home["text"][:240]
@@ -61,15 +61,16 @@ def build(lead, ev, review, places):
     sources, used, fields = [], {}, {}
     def cite(field, page_url): used.setdefault(page_url, []).append(field); fields[field] = page_url
     for field in ("website", "description", "business_type"): cite(field, url)
-    wd, reg, note = facts.headquarters(ev, places); conflicts = [note] if note else []
-    if reg:
-        g = ev["gleif"]; lines = reg.get("addressLines") or []; region = (reg.get("region") or "").split("-", 1)[-1]
-        city = reg["city"] if reg["city"].isascii() or not wd else wd[0]; city = city.title() if city.isupper() and len(city) > 3 else city
+    wd, reg, note = facts.headquarters(ev, places, cities); conflicts = [note] if note else []
+    if ev["gleif"]:
+        g = ev["gleif"]; own = reg; reg = reg or g["entity"]["headquartersAddress"]; lines = reg.get("addressLines") or []; region = (reg.get("region") or "").split("-", 1)[-1]
+        city = reg["city"] if reg["city"].isascii() or not wd else wd[0]; city = wd[0] if wd and SequenceMatcher(None, norm(wd[0]), norm(city)).ratio() > 0.85 else city  # register typing errors
+        city = city.title() if city.isupper() and len(city) > 3 else city
         api_url = f"https://api.gleif.org/api/v1/lei-records/{g['lei']}"; legal = g["entity"]["legalName"]["name"]
         sources.append({"key": f"gleif-{g['lei'].lower()}", "title": f"GLEIF LEI record: {legal}", "url": api_url, "source_quality": "high" if g["registration"]["status"] == "ISSUED" else "medium",
             "notes": f"GLEIF LEI record {g['lei']} for {legal} (entity ACTIVE, registration {g['registration']['status']}, last updated {g['registration']['lastUpdateDate'][:10]}) reports headquarters address: {', '.join([*lines, reg['city'], reg.get('postalCode') or '', reg['country']])}.",
             "source_type": "registry", "platform": "GLEIF LEI register", "publisher": "Global Legal Entity Identifier Foundation (GLEIF)", "accessed_at": g["accessed_at"],
-            "locations": [{"key": "headquarters-registry", "location_name": "Headquarters", "address_line_1": lines[0] if lines else "", "address_line_2": ", ".join(lines[1:]), "locality": city, "region": region, "postal_code": reg.get("postalCode") or "", "country_code": reg["country"], "is_headquarters": True, "added_in_run": "execution7"}]})
+            "locations": [{"key": "headquarters-registry", "location_name": "Headquarters", "address_line_1": lines[0] if lines else "", "address_line_2": ", ".join(lines[1:]), "locality": city, "region": region, "postal_code": reg.get("postalCode") or "", "country_code": reg["country"], "is_headquarters": True, "added_in_run": "execution7"}] if own else [], **({} if own else {"purpose": "identity"})}); reg = own
         record.update(legal_name=legal, legal_name_source_key=f"gleif-{g['lei'].lower()}", legal_name_note=f"Legal name of LEI {g['lei']} in the GLEIF register."); fields["legal_name"] = api_url
     if ev["qid"]:
         place = [] if reg or not wd else [{"key": "headquarters-wikidata", "location_name": "Headquarters", "locality": wd[0], "country_code": wd[1], "is_headquarters": True, "added_in_run": "execution7"}]
@@ -90,7 +91,9 @@ def build(lead, ev, review, places):
     contact = facts.contacts(ev)
     if "page" in contact: record["public_contact_url"] = contact["page"]; cite("public_contact_url", contact["page"])
     if "email" in contact: record.update(public_email=contact["email"][0], public_email_note="General business address linked on the official website"); cite("public_email", contact["email"][1])
-    if "phone" in contact: record.update(public_phone=contact["phone"][0], public_phone_note="Phone number linked on the official contact page"); cite("public_phone", contact["phone"][1])
+    # sites may show a number for the visitor's own country (these pages were read from India)
+    country = next((l["country_code"] for s in sources for l in s["locations"]), None)
+    if "phone" in contact and not (contact["phone"][0].startswith("+91") and country != "IN"): record.update(public_phone=contact["phone"][0], public_phone_note="Phone number linked on the official contact page"); cite("public_phone", contact["phone"][1])
     record["profile_conflict_note"] = "; ".join(conflicts)
     clean = lambda u: u.split("#")[0]; titles = {clean(p["final_url"]): p for p in ev["pages"].values() if p.get("status") == 200}
     record["profile_field_sources"] = {k: (url if clean(v).split("?")[0] == url else clean(v)) for k, v in fields.items()}
@@ -185,9 +188,16 @@ def main():
         for lead, ev in pool:
             review = reviews.get(lead["slug"])
             if not review: log.append([lead["slug"], lead["name"], lead["domain"], "not selected", "identity evidence is sufficient; not needed, or not reviewed, for the target"]); continue
-            review["sub"] = review["sub"] or lead["sub"]; review["industry"] = tax[review["sub"]]; added.append(build(lead, ev, review, places))
+            review["sub"] = review["sub"] or lead["sub"]; review["industry"] = tax[review["sub"]]; added.append(build(lead, ev, review, places, evidence.wd["settlement"]))
     chosen = select(added, args.total - len(old)); held_back = [a for a in added if a["slug"] not in chosen]; added = [a for a in added if a["slug"] in chosen]
     log += [[a["slug"], a["name"], host_of(a["website"]), "reviewed, not needed", "passed every check; left out because the target was reached with better-evidenced records in its industry"] for a in held_back]
+    shared = {u for u, n in Counter(c.get("official_linkedin_url", "").lower() for c in [*old, *added]).items() if u and n > 1}
+    for a in added:  # a subsidiary's site may link its parent's page; keep the link only on the company it names
+        if a.get("official_linkedin_url", "").lower() in shared and core(a["name"]) != norm(a["official_linkedin_url"].rsplit("/", 1)[1]):
+            where = a["profile_field_sources"].pop("official_linkedin_url"); a.pop("official_linkedin_url"); a["profile_field_notes"]["official_linkedin_url"] = "the website links a page that belongs to a related company"
+            for s in a["profile_sources"]:
+                if s["url"] == where: s["fields"].remove("official_linkedin_url"); s["notes"] = s["notes"].replace(", official_linkedin_url", "").replace("official_linkedin_url, ", "")
+            a["profile_sources"] = [s for s in a["profile_sources"] if s["fields"]]
     unknown = set(reviews) - {a["slug"] for a in held_back} - {a["slug"] for a in added}
     if unknown: print("reviewed but not accepted:", sorted(unknown))
     CANDIDATES.write_text(json.dumps([*old, *added], indent=2, ensure_ascii=False) + "\n", encoding="utf-8")

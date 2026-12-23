@@ -9,7 +9,8 @@ export const pool = new Pool({
   ssl: config.DATABASE_SSL ? { rejectUnauthorized: true } : false,
   max: 10,
   idleTimeoutMillis: 30_000,
-  connectionTimeoutMillis: 5_000,
+  connectionTimeoutMillis: config.DATABASE_CONNECTION_TIMEOUT_MS,
+  statement_timeout: config.DATABASE_STATEMENT_TIMEOUT_MS,
 });
 
 pool.on("error", (error) => {

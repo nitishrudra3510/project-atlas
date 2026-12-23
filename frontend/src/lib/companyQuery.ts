@@ -2,7 +2,7 @@
  * The discovery state lives in the page URL, using the API's own parameter names. The same
  * URLSearchParams are therefore shareable, work with Back and Forward, and are sent to the API.
  */
-export const LIST_FILTERS = ["industry", "subcategory", "country", "business_type", "employee_range", "identity_status", "documentation_status"] as const;
+export const LIST_FILTERS = ["industry", "subcategory", "country", "business_type", "employee_range", "identity_status", "documentation_status", "verification_status"] as const;
 export const TEXT_FILTERS = ["q", "location", "founded_from", "founded_to"] as const;
 export type ListFilter = (typeof LIST_FILTERS)[number];
 export type TextFilter = (typeof TEXT_FILTERS)[number];
@@ -33,13 +33,16 @@ export function listValues(params: URLSearchParams, key: ListFilter): string[] {
 }
 
 /** Query for the API: known, non-empty parameters only. Values are validated by the API itself. */
-export function toApiQuery(params: URLSearchParams): URLSearchParams {
+export function toApiQuery(params: URLSearchParams, extra: readonly string[] = []): URLSearchParams {
   const query = new URLSearchParams();
   for (const [key, value] of params) {
-    if (KNOWN.has(key) && value.trim() !== "") query.append(key, value.trim());
+    if ((KNOWN.has(key) || extra.includes(key)) && value.trim() !== "") query.append(key, value.trim());
   }
   return query;
 }
+
+/** Admin-only list parameter: which companies to include (`active` by default, `archived` or `all`). */
+export const ARCHIVE_PARAM = "archived";
 
 /** Changing what is listed always returns to the first page. */
 function change(params: URLSearchParams, edit: (next: URLSearchParams) => void): URLSearchParams {

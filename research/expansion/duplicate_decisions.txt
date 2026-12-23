@@ -1,0 +1,30 @@
+# company_a|company_b|decision|reason   (no pair was merged; every company here has its own website and its own identity evidence)
+99designs|vistaprint|keep both|Subsidiary with its own brand, website and service (design marketplace, not printing)
+depositphotos|vistaprint|keep both|Subsidiary with its own brand, website and service (stock images)
+about-you|zalando|keep both|Subsidiary with its own shop and website
+accenture|avanade|keep both|Subsidiary with its own brand, website and Microsoft-only services
+accor|onefinestay|keep both|Subsidiary with its own brand and website (homes, not hotels)
+adani-green-energy|adani-group|keep both|Separately listed company of the group
+aditya-birla-group|hindalco|keep both|Separately listed company of the group
+aerotek|allegis-group|keep both|Operating company with its own brand and website
+allegis-group|teksystems|keep both|Operating company with its own brand and website
+boston-dynamics|hyundai-motor|keep both|Robotics company owned by the car maker; different business
+flipkart|myntra|keep both|Subsidiary with its own shop and website
+fremantle|pearson|keep both|Pearson is a former parent according to Wikidata; different businesses today
+freshfields|slaughter-and-may|keep both|Both are nicknamed a "Magic Circle" law firm; different firms
+graphisoft|nemetschek|keep both|Software maker owned by the group, with its own brand and website
+harpercollins|news-corp|keep both|Book publisher owned by the media group
+hindustan-unilever|unilever|keep both|Separately listed Indian company
+hochtief|turner-construction|keep both|US construction company owned by the German group
+intel|mobileye|keep both|Separately listed company
+intuit|mailchimp|keep both|Product company with its own brand and website
+ogilvy|wpp|keep both|Agency owned by the holding company
+performics|publicis-groupe|keep both|Agency owned by the holding company
+preply|reply|keep both|Similar spelling only; a tutoring marketplace and an Italian IT group
+reliance-industries|reliance-retail|keep both|Retail company of the group
+siemens|siemens-healthineers|keep both|Separately listed medical technology company
+sotc|thomas-cook-india|keep both|Travel company owned by Thomas Cook (India), with its own brand and website
+alibaba-group|lazada|keep both|Subsidiary with its own marketplace and website
+olam|temasek|keep both|Agricultural company in which the investor holds shares
+singapore-airlines|temasek|keep both|Listed airline in which the investor holds shares
+st-engineering|temasek|keep both|Listed engineering group in which the investor holds shares

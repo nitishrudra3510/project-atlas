@@ -1,7 +1,7 @@
 /**
  * Imports the research exports in research/ into PostgreSQL and verifies the result.
  *
- *   DATABASE_URL=... npm run db:import -- --database <expected database name> [--verify-only] [--research-dir <path>]
+ *   DATABASE_URL=... npm run db:import -- --database <expected database name> [--verify-only] [--allow-overwrite] [--research-dir <path>]
  *
  * The target must already be migrated (001-006). The import runs in one transaction with
  * idempotent upserts; any failure rolls everything back and reports the file, line, field
@@ -11,12 +11,19 @@ import { fileURLToPath } from "node:url";
 import type { DatabaseError, PoolClient } from "pg";
 import { pool } from "./pool.js";
 import {
+  assertImportConflictsAllowed,
   ExportError,
+  FIELD_EVIDENCE_REVIEW_CHECK,
+  ImportConflictError,
+  belongsToArchived,
+  type ArchivedRecords,
   buildImportPlan,
+  findImportConflicts,
   loadResearchExports,
   rowKey,
   upsertStatement,
   verifyStatement,
+  type ImportConflict,
   type ImportRow,
   type TableSpec,
 } from "./research-import.js";
@@ -42,7 +49,12 @@ function parseArguments(argv: string[]) {
   const researchIndex = argv.indexOf("--research-dir");
   const researchRoot = researchIndex >= 0 ? argv[researchIndex + 1] : defaultResearchRoot;
   if (!researchRoot || researchRoot.startsWith("--")) throw new Error("--research-dir needs a path.");
-  return { database, verifyOnly: argv.includes("--verify-only"), researchRoot };
+  return {
+    database,
+    verifyOnly: argv.includes("--verify-only"),
+    allowOverwrite: argv.includes("--allow-overwrite"),
+    researchRoot,
+  };
 }
 
 async function assertTarget(client: PoolClient, expected: string) {
@@ -100,28 +112,69 @@ async function describeFailure(error: RowImportError): Promise<string> {
   ].join("\n");
 }
 
-async function importPlan(client: PoolClient, plan: TableSpec[]) {
-  await client.query("BEGIN");
-  await client.query("SET LOCAL TIME ZONE 'UTC'");
-  out("\nImport (one transaction, upsert by primary key)");
+async function findConflicts(client: PoolClient, plan: TableSpec[]) {
+  const conflicts: ImportConflict[] = [];
   for (const spec of plan) {
-    const statement = upsertStatement(spec);
-    const columns = Object.keys(spec.columns);
-    let written = 0;
-    for (const row of spec.rows) {
-      await client.query("SAVEPOINT import_row");
-      try {
-        const result = await client.query(statement, columns.map((column) => row.values[column]));
-        written += result.rowCount ?? 0;
-      } catch (error) {
-        await client.query("ROLLBACK TO SAVEPOINT import_row");
-        throw new RowImportError(spec, row, error as DatabaseError);
-      }
-      await client.query("RELEASE SAVEPOINT import_row");
-    }
-    out(`  ${spec.table.padEnd(26)} ${String(spec.rows.length).padStart(5)} rows from ${spec.files.join(" + ")} (${written} inserted or changed, ${spec.rows.length - written} already identical)`);
+    const { rows } = await client.query<Record<string, string>>(verifyStatement(spec));
+    conflicts.push(...findImportConflicts(spec, rows));
   }
-  await client.query("COMMIT");
+  return conflicts;
+}
+
+/** Archived companies and their sources (empty before migration 013). */
+async function archivedRecords(client: PoolClient): Promise<ArchivedRecords> {
+  const hasArchive = await client.query("SELECT 1 FROM information_schema.columns WHERE table_schema = 'public' AND table_name = 'companies' AND column_name = 'archived_at'");
+  if (!hasArchive.rowCount) return { companies: new Set(), sources: new Set() };
+  const companies = await client.query<{ id: string }>("SELECT id FROM companies WHERE archived_at IS NOT NULL");
+  const sources = await client.query<{ id: string }>(
+    "SELECT DISTINCT e.source_id AS id FROM company_source_evidence e JOIN companies c ON c.id = e.company_id WHERE c.archived_at IS NOT NULL",
+  );
+  return { companies: new Set(companies.rows.map((row) => row.id)), sources: new Set(sources.rows.map((row) => row.id)) };
+}
+
+async function importPlan(client: PoolClient, plan: TableSpec[], allowOverwrite: boolean) {
+  await client.query("BEGIN ISOLATION LEVEL SERIALIZABLE");
+  try {
+    await client.query("SET LOCAL TIME ZONE 'UTC'");
+    // Rows of archived companies must not overwrite, recreate or unarchive them.
+    const archived = await archivedRecords(client);
+    const archivedRows = plan.flatMap((spec) => spec.rows.filter((row) => belongsToArchived(spec.table, row.values, archived)).map((row) => `${row.file}:${row.line}`));
+    if (archivedRows.length) {
+      throw new Error(`The exports contain ${archivedRows.length} row(s) of archived companies (first: ${archivedRows[0]}). Restore the company through the admin API or remove the rows; nothing was imported.`);
+    }
+    const conflicts = await findConflicts(client, plan);
+    assertImportConflictsAllowed(conflicts, allowOverwrite);
+
+    out("\nImport (one serializable transaction, upsert by primary key)");
+    for (const spec of plan) {
+      const statement = upsertStatement(spec);
+      const columns = Object.keys(spec.columns);
+      let written = 0;
+      for (const row of spec.rows) {
+        await client.query("SAVEPOINT import_row");
+        try {
+          const result = await client.query(statement, columns.map((column) => row.values[column]));
+          written += result.rowCount ?? 0;
+        } catch (error) {
+          await client.query("ROLLBACK TO SAVEPOINT import_row");
+          throw new RowImportError(spec, row, error as DatabaseError);
+        }
+        await client.query("RELEASE SAVEPOINT import_row");
+      }
+      out(`  ${spec.table.padEnd(26)} ${String(spec.rows.length).padStart(5)} rows from ${spec.files.join(" + ")} (${written} inserted or changed, ${spec.rows.length - written} already identical)`);
+    }
+
+    const results = [...(await compareWithExports(client, plan)), ...(await integrityChecks(client))];
+    const failed = results.filter((result) => !result.ok);
+    if (failed.length) {
+      throw new Error(`Import verification failed; the transaction was rolled back:\n${failed.map((result) => `  ${result.name}: ${result.detail}`).join("\n")}`);
+    }
+    await client.query("COMMIT");
+    return results;
+  } catch (error) {
+    await client.query("ROLLBACK").catch(() => undefined);
+    throw error;
+  }
 }
 
 interface CheckResult {
@@ -134,8 +187,10 @@ interface CheckResult {
 async function compareWithExports(client: PoolClient, plan: TableSpec[]): Promise<CheckResult[]> {
   await client.query("SET TIME ZONE 'UTC'");
   const results: CheckResult[] = [];
+  const archived = await archivedRecords(client);
   for (const spec of plan) {
-    const { rows } = await client.query<Record<string, string>>(verifyStatement(spec));
+    // Archived companies are compared with research/archive/, not with the active exports.
+    const rows = (await client.query<Record<string, string>>(verifyStatement(spec))).rows.filter((row) => !belongsToArchived(spec.table, row, archived));
     const actual = new Map(rows.map((row) => [rowKey(spec, row), row]));
     const expected = new Map(spec.rows.map((row) => [rowKey(spec, row.values), row]));
     const missing = [...expected.keys()].filter((key) => !actual.has(key));
@@ -171,7 +226,7 @@ const INTEGRITY_CHECKS: { name: string; sql: string }[] = [
   { name: "every location has source evidence from its own company", sql: "SELECT l.id FROM company_locations l WHERE NOT EXISTS (SELECT 1 FROM company_field_evidence e WHERE e.location_id = l.id AND e.company_id = l.company_id)" },
   { name: "every offering has source evidence from its own company", sql: "SELECT p.id FROM products_services p WHERE NOT EXISTS (SELECT 1 FROM company_field_evidence e WHERE e.product_service_id = p.id AND e.company_id = p.company_id)" },
   { name: "every contact has source evidence", sql: "SELECT k.id FROM company_contacts k WHERE NOT EXISTS (SELECT 1 FROM company_field_evidence e WHERE e.contact_id = k.id AND e.company_id = k.company_id)" },
-  { name: "field evidence never inherits company status (none verified)", sql: "SELECT id FROM company_field_evidence WHERE verification_status <> 'pending'" },
+  FIELD_EVIDENCE_REVIEW_CHECK,
   { name: "company status matches research mapping", sql: "SELECT id FROM companies WHERE verification_status NOT IN ('verified', 'partially_verified', 'unverified', 'rejected')" },
   { name: "every source is linked to exactly one company through evidence", sql: "SELECT s.id FROM research_sources s LEFT JOIN company_source_evidence e ON e.source_id = s.id GROUP BY s.id HAVING count(DISTINCT e.company_id) <> 1" },
   { name: "field-evidence sources are evidenced for the same company", sql: "SELECT f.id FROM company_field_evidence f WHERE NOT EXISTS (SELECT 1 FROM company_source_evidence e WHERE e.company_id = f.company_id AND e.source_id = f.source_id)" },
@@ -218,16 +273,17 @@ async function summary(client: PoolClient) {
 }
 
 async function main() {
-  const { database, verifyOnly, researchRoot } = parseArguments(process.argv.slice(2));
+  const { database, verifyOnly, allowOverwrite, researchRoot } = parseArguments(process.argv.slice(2));
   out(`Research exports: ${researchRoot}`);
   const exports = await loadResearchExports(researchRoot);
   const plan = buildImportPlan(exports);
   const client = await pool.connect();
   try {
     await assertTarget(client, database);
-    if (!verifyOnly) await importPlan(client, plan);
+    const results = verifyOnly
+      ? [...(await compareWithExports(client, plan)), ...(await integrityChecks(client))]
+      : await importPlan(client, plan, allowOverwrite);
     await assertTarget(client, database);
-    const results = [...(await compareWithExports(client, plan)), ...(await integrityChecks(client))];
     out("\nVerification");
     for (const result of results) out(`  ${result.ok ? "PASS" : "FAIL"}  ${result.name}: ${result.detail}`);
     await summary(client);

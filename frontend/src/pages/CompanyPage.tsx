@@ -46,13 +46,32 @@ function Profile({ company }: { company: CompanyProfile }) {
         </div>
       </header>
 
+      <nav className="profile-section-nav" aria-label="Company profile sections">
+        <a href="#overview">Overview</a>
+        <a href="#business-information">Business information</a>
+        <a href="#products-services">Products &amp; services</a>
+        <a href="#sources">Sources</a>
+        <a href="#evidence">Evidence</a>
+        <a href="#verification">Verification history</a>
+      </nav>
+
       <div className="profile-grid">
         <div className="profile-main">
-          <Section title="About"><p className="lead">{company.description ?? <Missing />}</p></Section>
+          <Section id="overview" title="Overview">
+            <p className="lead">{company.detailed_description ?? company.description ?? <Missing />}</p>
+            {company.description && company.detailed_description && company.detailed_description !== company.description && <p>{company.description}</p>}
+            {company.alternative_names.length > 0 && <p><strong>Also known as:</strong> {company.alternative_names.join(", ")}</p>}
+            {company.mission_vision && <><h3>Mission or vision</h3><p>{company.mission_vision}</p></>}
+            {company.main_business_activities.length > 0 && <><h3>Main business activities</h3><ul className="plain-list">{company.main_business_activities.map((item) => <li key={item}>{item}</li>)}</ul></>}
+            {company.target_customers.length > 0 && <><h3>Target customers</h3><ul className="plain-list">{company.target_customers.map((item) => <li key={item}>{item}</li>)}</ul></>}
+            {company.specializations.length > 0 && <><h3>Specializations</h3><ul className="plain-list">{company.specializations.map((item) => <li key={item}>{item}</li>)}</ul></>}
+          </Section>
 
-          <MissingInformation documentation={company.documentation} />
+          <div id="profile-completeness">
+            <MissingInformation documentation={company.documentation} />
+          </div>
 
-          <Section title="Products and services">
+          <Section id="products-services" title="Products and services">
             {company.products_services.length === 0 ? <Missing /> : (
               <ul className="plain-list">
                 {company.products_services.map((item) => (
@@ -72,13 +91,15 @@ function Profile({ company }: { company: CompanyProfile }) {
         </div>
 
         <aside className="profile-side" aria-label="Key facts and contact">
-          <Section title="Key facts">
+          <Section id="business-information" title="Business information">
             <dl className="facts">
               <Fact label="Legal name">{company.legal_name}</Fact>
               {company.registration_number && <Fact label="Registration">{company.registration_number}{company.registration_country_code && ` (${countryName(company.registration_country_code)})`}</Fact>}
               <Fact label="Founded">{company.founded_year && <>{company.founded_year}<Basis text={company.founded_year_basis} /></>}</Fact>
               <Fact label="Company size">{company.employee_range && <>{company.employee_range} employees<Basis text={company.employee_range_basis} /></>}</Fact>
               {company.employee_count_as_stated && <Fact label="Headcount as stated by the source">{company.employee_count_as_stated}</Fact>}
+              {company.ownership_type && <Fact label="Ownership or organization type">{company.ownership_type}</Fact>}
+              {company.parent_company && <Fact label="Parent company"><Link to={`/companies/${company.parent_company.id}`}>{company.parent_company.display_name}</Link></Fact>}
               <Fact label="Business type">{company.business_types.join(", ")}</Fact>
               {secondary.length > 0 && (
                 <Fact label="Also classified under">
@@ -93,6 +114,11 @@ function Profile({ company }: { company: CompanyProfile }) {
               <Fact label="Website">{company.website && <ExternalLink href={company.website}>{hostName(company.website)}</ExternalLink>}</Fact>
               <Fact label="LinkedIn">{company.linkedin_url && <ExternalLink href={company.linkedin_url}>Official LinkedIn page</ExternalLink>}</Fact>
               <Fact label="Contact page">{company.contact_page_url && <ExternalLink href={company.contact_page_url}>Official contact page</ExternalLink>}</Fact>
+              <Fact label="Careers">{company.careers_page_url && <ExternalLink href={company.careers_page_url}>Official careers page</ExternalLink>}</Fact>
+              <Fact label="Product website">{company.product_website_url && <ExternalLink href={company.product_website_url}>Official product website</ExternalLink>}</Fact>
+              {Object.entries(company.official_social_profiles).map(([name, url]) => (
+                <Fact key={name} label={name}>{safeUrl(url) && <ExternalLink href={url}>Official profile</ExternalLink>}</Fact>
+              ))}
               <ContactFact label="Business e-mail" type="email" company={company} />
               <ContactFact label="Business phone" type="phone" company={company} />
             </dl>
@@ -120,7 +146,7 @@ function MissingInformation({ documentation }: { documentation: CompanyProfile["
   );
 }
 
-const Section = ({ title, children }: { title: string; children: ReactNode }) => <section className="card"><h2>{title}</h2>{children}</section>;
+const Section = ({ title, children, id }: { title: string; children: ReactNode; id?: string }) => <section id={id} className="card"><h2>{title}</h2>{children}</section>;
 const Basis = ({ text }: { text: string | null }) => (text ? <small className="basis">{text}</small> : null);
 
 function LocationGroup({ title, items, note }: { title: string; items: CompanyLocation[]; note?: string }) {
@@ -185,24 +211,26 @@ function Research({ company }: { company: CompanyProfile }) {
         <div className="notice notice-info"><strong>What the research could not establish</strong><p>{company.research_limitations}</p></div>
       )}
 
-      <h3>{plural(company.sources.length, "research source")}</h3>
-      {company.sources.length === 0 ? <Missing /> : (
-        <ul className="plain-list source-list">
-          {company.sources.map((source) => (
-            <li key={source.id}>
-              <h4>{safeUrl(source.url) ? <ExternalLink href={source.url!}>{source.name}</ExternalLink> : source.name}</h4>
-              <p className="company-meta">
-                {[source.platform ?? SOURCE_TYPE_LABELS[source.source_type], source.publisher, source.published_at && `published ${formatDate(source.published_at)}`, accessed(source) && `accessed ${formatDate(accessed(source))}`].filter(Boolean).join(" · ")}
-              </p>
-              {source.evidence.map((evidence, index) => (
-                <p key={index}>{evidence.information_supported}{evidence.source_quality && <> <span className="tag">{QUALITY_LABELS[evidence.source_quality]}</span></>}</p>
-              ))}
-            </li>
-          ))}
-        </ul>
-      )}
+      <div id="sources" className="profile-research-section">
+        <h3>{plural(company.sources.length, "research source")}</h3>
+        {company.sources.length === 0 ? <Missing /> : (
+          <ul className="plain-list source-list">
+            {company.sources.map((source) => (
+              <li key={source.id}>
+                <h4>{safeUrl(source.url) ? <ExternalLink href={source.url!}>{source.name}</ExternalLink> : source.name}</h4>
+                <p className="company-meta">
+                  {[source.platform ?? SOURCE_TYPE_LABELS[source.source_type], source.publisher, source.published_at && `published ${formatDate(source.published_at)}`, accessed(source) && `accessed ${formatDate(accessed(source))}`].filter(Boolean).join(" · ")}
+                </p>
+                {source.evidence.map((evidence, index) => (
+                  <p key={index}>{evidence.information_supported}{evidence.source_quality && <> <span className="tag">{QUALITY_LABELS[evidence.source_quality]}</span></>}</p>
+                ))}
+              </li>
+            ))}
+          </ul>
+        )}
+      </div>
 
-      <details>
+      <details id="evidence">
         <summary>Field-level evidence ({company.field_evidence.length})</summary>
         {company.field_evidence.length === 0 ? <p><Missing /></p> : (
           <div className="table-scroll" tabIndex={0} role="region" aria-label="Field-level evidence">
@@ -224,7 +252,7 @@ function Research({ company }: { company: CompanyProfile }) {
         )}
       </details>
 
-      <details>
+      <details id="verification">
         <summary>Verification history ({company.verification_history.length})</summary>
         {company.verification_history.length === 0 ? <p>No reviews have been recorded.</p> : (
           <ul className="plain-list">

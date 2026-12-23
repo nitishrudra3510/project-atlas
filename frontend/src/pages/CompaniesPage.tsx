@@ -57,18 +57,18 @@ export function CompaniesPage() {
           <div className="results-bar">
             <p role="status">
               {data && !error && (data.data.length
-                ? `${(data.pagination.page - 1) * data.pagination.page_size + 1}–${(data.pagination.page - 1) * data.pagination.page_size + data.data.length} of ${plural(data.pagination.total, "company", "companies")}`
+                ? `${((data.pagination.page - 1) * data.pagination.page_size + 1).toLocaleString("en")}–${((data.pagination.page - 1) * data.pagination.page_size + data.data.length).toLocaleString("en")} of ${plural(data.pagination.total, "company", "companies")}`
                 : plural(data.pagination.total, "company", "companies"))}
               {loading && data && <span className="spinner spinner-small" aria-label="Updating" />}
             </p>
-            <label>Sort by{" "}
-              <select value={sortValue(params)} onChange={(event) => update(withSort(params, event.target.value))}>
+            <label htmlFor="company-sort">Sort by{" "}
+              <select id="company-sort" name="sort" value={sortValue(params)} onChange={(event) => update(withSort(params, event.target.value))}>
                 {!SORT_OPTIONS.some((option) => option.value === sortValue(params)) && <option value={sortValue(params)}>Custom</option>}
                 {SORT_OPTIONS.map((option) => <option key={option.value} value={option.value}>{option.label}</option>)}
               </select>
             </label>
-            <label>Per page{" "}
-              <select value={params.get("page_size") ?? "20"} onChange={(event) => update(withText(params, "page_size", event.target.value))}>
+            <label htmlFor="company-page-size">Per page{" "}
+              <select id="company-page-size" name="page_size" value={params.get("page_size") ?? "20"} onChange={(event) => update(withText(params, "page_size", event.target.value))}>
                 {[...new Set([...PAGE_SIZES.map(String), params.get("page_size") ?? "20"])].map((size) => <option key={size}>{size}</option>)}
               </select>
             </label>

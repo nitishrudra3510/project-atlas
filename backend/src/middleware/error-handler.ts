@@ -30,9 +30,20 @@ const isPostgresError = (error: unknown): error is PostgresError =>
   typeof error === "object" && error !== null && typeof (error as { code?: unknown }).code === "string" &&
   /^[0-9A-Z]{5}$/.test((error as { code: string }).code) && "severity" in error;
 
+function databaseUnavailable(error: unknown): boolean {
+  if (typeof error !== "object" || error === null || !("code" in error)) return false;
+  const code = (error as { code?: unknown }).code;
+  return typeof code === "string" && (
+    /^08[0-9A-Z]{3}$/.test(code) ||
+    ["53300", "57P01", "57P02", "57P03", "ECONNREFUSED", "ECONNRESET", "ETIMEDOUT", "EHOSTUNREACH", "ENETUNREACH"].includes(code)
+  );
+}
+
 function postgresResponse(error: PostgresError): { status: number; body: Record<string, unknown> } | null {
   const constraint = error.constraint;
   switch (error.code) {
+    case "57014":
+      return { status: 503, body: { code: "DATABASE_TIMEOUT", message: "The database operation exceeded its time limit" } };
     case "23505": {
       const known = constraint ? UNIQUE_CONFLICTS[constraint] : undefined;
       return { status: 409, body: { code: known?.code ?? "CONFLICT", message: known?.message ?? "The record conflicts with an existing record", constraint } };
@@ -56,7 +67,7 @@ function postgresResponse(error: PostgresError): { status: number; body: Record<
   }
 }
 
-export const errorHandler: ErrorRequestHandler = (error, _request, response, _next) => {
+export const errorHandler: ErrorRequestHandler = (error, request, response, _next) => {
   if (error instanceof ZodError) {
     response.status(400).json({
       error: {
@@ -73,7 +84,11 @@ export const errorHandler: ErrorRequestHandler = (error, _request, response, _ne
 
   if (error instanceof AppError) {
     response.status(error.statusCode).json({
-      error: { code: error.code, message: error.message },
+      error: {
+        code: error.code,
+        message: error.message,
+        ...(error.details ? { details: error.details } : {}),
+      },
     });
     return;
   }
@@ -90,11 +105,28 @@ export const errorHandler: ErrorRequestHandler = (error, _request, response, _ne
   }
 
   if (isPostgresError(error)) {
+    if (error.code === "42P01" && request.path.startsWith("/api/admin/imports")) {
+      logger.error({ err: error }, "Company import database schema is unavailable");
+      response.status(503).json({
+        error: {
+          code: "IMPORT_SCHEMA_UNAVAILABLE",
+          message: "Import Center is temporarily unavailable because its database schema is not ready. Contact your system administrator.",
+        },
+      });
+      return;
+    }
     const mapped = postgresResponse(error);
     if (mapped) {
       response.status(mapped.status).json({ error: mapped.body });
       return;
     }
+  }
+
+  if (databaseUnavailable(error)) {
+    response.status(503).json({
+      error: { code: "DATABASE_UNAVAILABLE", message: "The database is temporarily unavailable" },
+    });
+    return;
   }
 
   logger.error({ err: error }, "Unhandled request error");

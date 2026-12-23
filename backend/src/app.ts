@@ -14,13 +14,24 @@ import { industriesRouter, subcategoriesRouter } from "./routes/industries.js";
 export const app = express();
 
 app.disable("x-powered-by");
-app.set("trust proxy", config.TRUST_PROXY);
+app.set("trust proxy", config.TRUSTED_PROXY_CIDRS.length ? config.TRUSTED_PROXY_CIDRS : false);
 app.use(pinoHttp({ logger }));
-app.use((_request, response, next) => {
-  response.set({ "X-Content-Type-Options": "nosniff", "X-Frame-Options": "DENY", "Referrer-Policy": "no-referrer" });
+app.use((request, response, next) => {
+  response.set({
+    "Content-Security-Policy": "default-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'; object-src 'none'",
+    "X-Content-Type-Options": "nosniff",
+    "X-Frame-Options": "DENY",
+    "Referrer-Policy": "no-referrer",
+  });
+  if (config.NODE_ENV === "production" && request.secure) {
+    response.set("Strict-Transport-Security", "max-age=31536000; includeSubDomains");
+  }
   next();
 });
-app.use(cors({ origin: config.CORS_ORIGIN, allowedHeaders: ["Content-Type", "Authorization"] }));
+app.use(cors({
+  origin: (origin, callback) => callback(null, origin === config.CORS_ORIGIN ? origin : false),
+  allowedHeaders: ["Content-Type", "Authorization"],
+}));
 app.use(express.json({ limit: "100kb" }));
 
 app.use("/api/health", healthRouter);

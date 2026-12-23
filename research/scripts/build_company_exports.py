@@ -80,8 +80,31 @@ def stable_id(kind: str, key: str) -> str:
     return str(uuid.uuid5(uuid.NAMESPACE_URL, f"project-atlas:{kind}:{key}"))
 
 
-def write_csv(path: Path, headers: list[str], rows: list[dict[str, object]]) -> None:
+def preserve_unmanaged_rows(
+    existing_rows: list[dict[str, str]],
+    generated_rows: list[dict[str, object]],
+    replace_key: str,
+    replace_values: set[str],
+) -> list[dict[str, object]]:
+    return [
+        *[row for row in existing_rows if row.get(replace_key, "") not in replace_values],
+        *generated_rows,
+    ]
+
+
+def write_csv(
+    path: Path,
+    headers: list[str],
+    rows: list[dict[str, object]],
+    *,
+    replace_key: str,
+    replace_values: set[str],
+) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
+    if path.exists():
+        with path.open(encoding="utf-8", newline="") as stream:
+            existing_rows = list(csv.DictReader(stream))
+        rows = preserve_unmanaged_rows(existing_rows, rows, replace_key, replace_values)
     with path.open("w", encoding="utf-8", newline="") as stream:
         writer = csv.DictWriter(stream, fieldnames=headers, lineterminator="\n")
         writer.writeheader()
@@ -662,6 +685,9 @@ def main() -> None:
             "accessed_at": source_row["accessed_at"],
         }
 
+    generated_company_ids = {row["id"] for row in companies}
+    generated_source_ids = {row["id"] for row in sources}
+
     write_csv(
         RESEARCH / "companies" / "companies.csv",
         [
@@ -678,6 +704,8 @@ def main() -> None:
             "identity_checked_at",
         ],
         companies,
+        replace_key="id",
+        replace_values=generated_company_ids,
     )
     write_csv(
         RESEARCH / "companies" / "company_research_profiles.csv",
@@ -711,6 +739,8 @@ def main() -> None:
             "limitations",
         ],
         profiles,
+        replace_key="company_id",
+        replace_values=generated_company_ids,
     )
     write_csv(
         RESEARCH / "companies" / "company_locations.csv",
@@ -728,16 +758,22 @@ def main() -> None:
             "location_type",
         ],
         locations,
+        replace_key="company_id",
+        replace_values=generated_company_ids,
     )
     write_csv(
         RESEARCH / "companies" / "company_business_types.csv",
         ["company_id", "business_type"],
         business_types,
+        replace_key="company_id",
+        replace_values=generated_company_ids,
     )
     write_csv(
         RESEARCH / "companies" / "company_contacts.csv",
         ["id", "company_id", "location_id", "contact_type", "value", "label"],
         contacts,
+        replace_key="company_id",
+        replace_values=generated_company_ids,
     )
     write_csv(
         RESEARCH / "sources" / "company_field_evidence.csv",
@@ -756,16 +792,22 @@ def main() -> None:
             "accessed_at",
         ],
         list(field_evidence.values()),
+        replace_key="company_id",
+        replace_values=generated_company_ids,
     )
     write_csv(
         RESEARCH / "companies" / "company_offerings.csv",
         ["id", "company_id", "name", "description", "offering_type"],
         offerings,
+        replace_key="company_id",
+        replace_values=generated_company_ids,
     )
     write_csv(
         RESEARCH / "companies" / "company_subcategories.csv",
         ["company_id", "industry_id", "subcategory_id"],
         company_subcategories,
+        replace_key="company_id",
+        replace_values=generated_company_ids,
     )
     write_csv(
         RESEARCH / "companies" / "company_classifications.csv",
@@ -777,6 +819,8 @@ def main() -> None:
             "evidence_source_id",
         ],
         classifications,
+        replace_key="company_id",
+        replace_values=generated_company_ids,
     )
     write_csv(
         RESEARCH / "sources" / "research_sources.csv",
@@ -791,6 +835,8 @@ def main() -> None:
             "notes",
         ],
         sources,
+        replace_key="id",
+        replace_values=generated_source_ids,
     )
     write_csv(
         RESEARCH / "sources" / "company_source_evidence.csv",
@@ -809,6 +855,8 @@ def main() -> None:
             "platform",
         ],
         evidence_rows,
+        replace_key="company_id",
+        replace_values=generated_company_ids,
     )
     write_csv(
         RESEARCH / "verification" / "verification_history.csv",
@@ -822,6 +870,8 @@ def main() -> None:
             "verified_at",
         ],
         verifications,
+        replace_key="company_id",
+        replace_values=generated_company_ids,
     )
     print(
         f"Wrote {len(companies)} company rows, {len(sources)} sources, "

@@ -312,6 +312,32 @@ def wikidata(rows, work, search=False):
         save(); time.sleep(0.5)
 
 
+KNOWN_CITIES = {"Q334", "Q235", "Q19789", "Q19788", "Q844908", "Q770599", "Q570969", "Q69188"}  # city-states, and towns that Wikidata files under another class
+
+
+def settlements(work):
+    """Resolves every headquarters place to a city or town: a building or district becomes the settlement that contains it."""
+    data = json.loads((work / "wikidata.json").read_text()); wanted = sorted({c["v"] for it in data["items"].values() for c in it.get("P159", [])}); found = data.setdefault("settlement", {})
+    for i in range(0, len(wanted), 60):
+        batch = [q for q in wanted[i:i + 60] if q not in found]
+        if not batch: continue
+        values = " ".join("wd:" + q for q in batch)
+        here = sparql("SELECT DISTINCT ?i ?k WHERE { VALUES ?i { %s } VALUES ?k { wd:Q515 wd:Q3957 wd:Q532 wd:Q486972 wd:Q15284 wd:Q6256 wd:Q123705 wd:Q41176 } ?i wdt:P31/wdt:P279* ?k }" % values)
+        up = sparql("SELECT DISTINCT ?i ?a ?l WHERE { VALUES ?i { %s } ?i wdt:P131/wdt:P131? ?a . ?a wdt:P31/wdt:P279* wd:Q515 ; rdfs:label ?l FILTER(lang(?l)='en') }" % values)
+        if here is None or up is None: print("settlement batch failed", i); continue
+        kinds, parents = {}, {}
+        for b in here["results"]["bindings"]: kinds.setdefault(b["i"]["value"].rsplit("/", 1)[1], set()).add(b["k"]["value"].rsplit("/", 1)[1])
+        for b in up["results"]["bindings"]: parents.setdefault(b["i"]["value"].rsplit("/", 1)[1], []).append(b["l"]["value"])
+        for q in batch:
+            k = kinds.get(q, set()); part = k & {"Q123705", "Q41176"}  # neighbourhood, building
+            if q in KNOWN_CITIES: found[q] = data["places"][q]["label"]
+            elif "Q6256" in k: found[q] = ""
+            elif k & {"Q515", "Q3957", "Q532", "Q15284", "Q486972"} and not (part and "Q515" not in k): found[q] = data["places"].get(q, {}).get("label", "")
+            else: found[q] = parents[q][0] if len(set(parents.get(q, []))) == 1 else ""
+        (work / "wikidata.json").write_text(json.dumps(data, ensure_ascii=False), encoding="utf-8"); time.sleep(0.5)
+    print(len(found), "places;", sum(not v for v in found.values()), "without a single city")
+
+
 def gleif(work):
     data = json.loads((work / "wikidata.json").read_text()); folder = work / "gleif"; folder.mkdir(exist_ok=True)
     wanted = sorted({c["v"] for it in data["items"].values() for c in it.get("P1278", []) if re.fullmatch(r"[A-Z0-9]{20}", str(c["v"]))})
@@ -325,10 +351,11 @@ def gleif(work):
 
 
 if __name__ == "__main__":
-    parser = argparse.ArgumentParser(); parser.add_argument("stage", choices=["official", "wikidata", "gleif", "leads"]); parser.add_argument("--work", type=Path, required=True); parser.add_argument("--search", action="store_true", help="also search Wikidata by name for leads without a domain match (slow)")
+    parser = argparse.ArgumentParser(); parser.add_argument("stage", choices=["official", "wikidata", "settlements", "gleif", "leads"]); parser.add_argument("--work", type=Path, required=True); parser.add_argument("--search", action="store_true", help="also search Wikidata by name for leads without a domain match (slow)")
     args = parser.parse_args(); (args.work / "official").mkdir(parents=True, exist_ok=True); rows = leads()
     if args.stage == "leads": print(len(rows), "unique leads including existing")
     elif args.stage == "wikidata": wikidata(rows, args.work, args.search)
+    elif args.stage == "settlements": settlements(args.work)
     elif args.stage == "gleif": gleif(args.work)
     else:
         with cf.ThreadPoolExecutor(32) as pool:

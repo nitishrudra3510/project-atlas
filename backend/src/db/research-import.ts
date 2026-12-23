@@ -121,6 +121,34 @@ export interface TableSpec {
   verify?: Record<string, string>;
 }
 
+export interface ImportConflict {
+  table: string;
+  file: string;
+  line: number;
+  recordKey: string;
+  columns: string[];
+}
+
+export class ImportConflictError extends Error {
+  constructor(conflicts: ImportConflict[]) {
+    const details = conflicts.slice(0, 20).map(
+      (conflict) =>
+        `  ${conflict.file}:${conflict.line} ${conflict.table} key ${conflict.recordKey}: ${conflict.columns.join(", ")}`,
+    );
+    const remaining = conflicts.length - details.length;
+    super([
+      `Import refused: ${conflicts.length} existing row(s) differ from the CSV exports.`,
+      ...details,
+      ...(remaining > 0 ? [`  ...and ${remaining} additional conflicting row(s)`] : []),
+      "Review the differences first. Use --allow-overwrite only when replacing PostgreSQL values is intentional.",
+    ].join("\n"));
+  }
+}
+
+export function assertImportConflictsAllowed(conflicts: ImportConflict[], allowOverwrite: boolean): void {
+  if (conflicts.length > 0 && !allowOverwrite) throw new ImportConflictError(conflicts);
+}
+
 export const RESEARCH_FILES = {
   industries: "industries/industries.csv",
   subcategories: "industries/subcategories.csv",
@@ -416,4 +444,51 @@ export function verifyStatement(spec: TableSpec): string {
   return `SELECT ${expressions.join(", ")} FROM ${spec.table}`;
 }
 
+/**
+ * Field evidence leaves `pending` only through an administrator review, which records the reviewer
+ * (`PATCH /api/admin/companies/:id/field-evidence/:evidenceId`). The importer never writes `reviewed_by`,
+ * so imported evidence with any other status is still reported; the database separately requires
+ * `verified_at` for `verified` rows. Returns the violating rows.
+ */
+/** Companies archived in PostgreSQL, and the sources that belong to them. */
+export interface ArchivedRecords {
+  companies: ReadonlySet<string>;
+  sources: ReadonlySet<string>;
+}
+
+/**
+ * True when a row of `table` belongs to an archived company. Archived companies are exported to
+ * research/archive/, not to the active exports, so these rows are neither compared nor imported.
+ */
+export function belongsToArchived(table: string, row: Record<string, unknown>, archived: ArchivedRecords): boolean {
+  const value = (column: string) => (row[column] === null || row[column] === undefined ? "" : String(row[column]));
+  if (table === "companies") return archived.companies.has(value("id"));
+  if (table === "research_sources") return archived.sources.has(value("id"));
+  return archived.companies.has(value("company_id"));
+}
+
+export const FIELD_EVIDENCE_REVIEW_CHECK = {
+  name: "field evidence leaves 'pending' only through a recorded administrator review",
+  sql: "SELECT id FROM company_field_evidence WHERE verification_status <> 'pending' AND reviewed_by IS NULL",
+} as const;
+
 export const rowKey = (spec: TableSpec, values: Record<string, Value>) => spec.key.map((column) => values[column] ?? "").join("|");
+
+/** Returns existing rows whose imported key matches but whose imported values differ. */
+export function findImportConflicts(
+  spec: TableSpec,
+  databaseRows: Array<Record<string, string>>,
+): ImportConflict[] {
+  const existingByKey = new Map(databaseRows.map((row) => [rowKey(spec, row), row]));
+  return spec.rows.flatMap((row) => {
+    const recordKey = rowKey(spec, row.values);
+    const existing = existingByKey.get(recordKey);
+    if (!existing) return [];
+    const columns = Object.keys(spec.columns).filter(
+      (column) => (row.values[column] ?? "") !== (existing[column] ?? ""),
+    );
+    return columns.length
+      ? [{ table: spec.table, file: row.file, line: row.line, recordKey, columns }]
+      : [];
+  });
+}

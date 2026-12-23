@@ -1,15 +1,17 @@
+import { Download } from "lucide-react";
 import { useState } from "react";
 import { Link, useParams, useSearchParams } from "react-router";
 import { adminApi, discoveryApi } from "../../api/atlas";
-import { ApiError } from "../../api/client";
+import { ApiError, errorMessage } from "../../api/client";
 import type { CompanyLocation, CompanyProfile, FieldEvidence, FilterOptions, Industry } from "../../api/types";
 import { Dialog } from "../../components/Dialog";
 import { RecordForm } from "../../components/RecordForm";
 import { ErrorState, LoadingState } from "../../components/states";
 import { useToast } from "../../components/Toast";
-import { ExternalLink, IdentityBadge, Missing, Notice, ProfileDocumentation, StatusBadge } from "../../components/ui";
+import { ExternalLink, Fact, IdentityBadge, Missing, Notice, ProfileDocumentation, StatusBadge } from "../../components/ui";
 import { useApi } from "../../hooks/useApi";
 import { useDocumentTitle } from "../../hooks/useDocumentTitle";
+import { saveDownload } from "../../lib/download";
 import { formatDate, placeLabel, safeUrl, streetLabel } from "../../lib/format";
 import { BASIS_LABELS, CONTACT_LABELS, fieldLabel, IDENTITY_LABELS, LOCATION_LABELS, needsSource, OFFERING_LABELS, QUALITY_LABELS, STATUS_LABELS } from "../../lib/vocabulary";
 import { ChildRecords, EvidenceWarning } from "./ChildRecords";
@@ -41,7 +43,11 @@ export function AdminCompanyPage() {
   const companyId = useParams().companyId!;
   const [params, setParams] = useSearchParams();
   const toast = useToast();
-  const company = useApi(`company:${companyId}`, (signal) => discoveryApi.company(companyId, signal));
+  // The admin endpoint also returns archived companies, with their archive details.
+  const company = useApi(`admin-company:${companyId}`, (signal) => adminApi.company(companyId, signal));
+  const [lifecycle, setLifecycle] = useState<"archive" | "restore" | null>(null);
+  const [downloading, setDownloading] = useState<"pdf" | "csv" | "json" | null>(null);
+  const [downloadError, setDownloadError] = useState<string | null>(null);
   const reference = useApi("reference", async (signal) => {
     const [industries, options] = await Promise.all([discoveryApi.industries(signal), discoveryApi.filters(signal)]);
     return { industries, options };
@@ -60,6 +66,20 @@ export function AdminCompanyPage() {
     await reload();
     toast(message);
   };
+  const downloadProfile = async (format: "pdf" | "csv" | "json") => {
+    if (downloading) return;
+    setDownloading(format);
+    setDownloadError(null);
+    try {
+      const result = await adminApi.downloadCompany(companyId, format);
+      saveDownload(result.blob, result.filename);
+      toast(`${format.toUpperCase()} company report downloaded`);
+    } catch (reason) {
+      setDownloadError(errorMessage(reason));
+    } finally {
+      setDownloading(null);
+    }
+  };
   const active = SECTIONS.find(([key]) => key === params.get("section"))?.[0] ?? "details";
   const counts: Partial<Record<SectionKey, number>> = {
     classification: data.classifications.length,
@@ -76,10 +96,27 @@ export function AdminCompanyPage() {
       <nav className="breadcrumbs" aria-label="Breadcrumb"><Link to="/admin/companies">Manage companies</Link><span aria-hidden="true">/</span><span aria-current="page">{data.display_name}</span></nav>
       <div className="page-heading">
         <div><h1>{data.display_name}</h1><p className="company-meta"><IdentityBadge status={data.identity.status} /><ProfileDocumentation status={data.documentation.status} /><span>Last updated {formatDate(data.updated_at)}</span></p></div>
-        <Link className="button button-secondary" to={`/companies/${data.id}`}>View public profile</Link>
+        <div className="button-row">
+          {data.archive
+            ? <button type="button" className="button button-primary" onClick={() => setLifecycle("restore")}>Restore company</button>
+            : <><Link className="button button-secondary" to={`/companies/${data.id}`}>View public profile</Link><button type="button" className="button button-danger" onClick={() => setLifecycle("archive")}>Archive company</button></>}
+          <button type="button" className="button button-secondary" disabled={Boolean(downloading)} onClick={() => void downloadProfile("pdf")}><Download size={15} aria-hidden="true" />{downloading === "pdf" ? "Preparing PDF…" : "Download PDF"}</button>
+          <button type="button" className="button button-secondary" disabled={Boolean(downloading)} onClick={() => void downloadProfile("csv")}>{downloading === "csv" ? "Preparing CSV…" : "Download CSV"}</button>
+          <button type="button" className="button button-secondary" disabled={Boolean(downloading)} onClick={() => void downloadProfile("json")}>{downloading === "json" ? "Preparing JSON…" : "Download JSON"}</button>
+        </div>
       </div>
+      {downloadError && <Notice tone="error">{downloadError}</Notice>}
+      {lifecycle && <LifecycleDialog company={data} action={lifecycle} onClose={() => setLifecycle(null)} onDone={async (message) => { setLifecycle(null); await onSaved(message); }} />}
+      {data.archive && (
+        <Notice tone="warning">
+          Archived {formatDate(data.archive.archived_at)}{data.archive.archived_by ? ` by ${data.archive.archived_by.display_name}` : ""}: {data.archive.reason}.
+          The company is hidden from the public directory and its exports, and is read-only until it is restored. All records, sources and history are kept.
+        </Notice>
+      )}
       {company.error && <Notice tone="error">The latest data could not be loaded, so this page may be out of date. <button type="button" className="text-button" onClick={() => void reload()}>Try again</button></Notice>}
-      <div className="editor">
+      {data.archive
+        ? <ArchivedCompanyInspection company={data} />
+        : <div className="editor">
         <nav className="section-nav" aria-label="Record sections">
           {SECTIONS.map(([key, label]) => (
             <button key={key} type="button" aria-current={key === active ? "true" : undefined} onClick={() => setParams(key === "details" ? {} : { section: key }, { replace: true })}>
@@ -96,8 +133,167 @@ export function AdminCompanyPage() {
             </section>
           ))}
         </div>
-      </div>
+      </div>}
     </>
+  );
+}
+
+function ArchivedCompanyInspection({ company }: { company: CompanyProfile }) {
+  const sourceName = (sourceId: string | null) => company.sources.find((source) => source.id === sourceId)?.name ?? "Source not listed";
+  const locations: CompanyLocation[] = Object.values(company.locations).flat();
+  return (
+    <div className="editor-content">
+      <section className="card" aria-labelledby="archive-details-heading">
+        <h2 id="archive-details-heading">Company information</h2>
+        <dl className="facts">
+          <Fact label="Legal name">{company.legal_name}</Fact>
+          <Fact label="Alternative names">{company.alternative_names.join(", ")}</Fact>
+          <Fact label="Website">{company.website && safeUrl(company.website) ? <ExternalLink href={company.website}>{company.website}</ExternalLink> : company.website}</Fact>
+          <Fact label="Description">{company.description}</Fact>
+          <Fact label="Detailed description">{company.detailed_description}</Fact>
+          <Fact label="Mission or vision">{company.mission_vision}</Fact>
+          <Fact label="Main business activities">{company.main_business_activities.join(", ")}</Fact>
+          <Fact label="Target customers">{company.target_customers.join(", ")}</Fact>
+          <Fact label="Specializations">{company.specializations.join(", ")}</Fact>
+          <Fact label="Ownership type">{company.ownership_type}</Fact>
+          <Fact label="Parent company">{company.parent_company?.display_name}</Fact>
+          <Fact label="Registration number">{company.registration_number}</Fact>
+          <Fact label="Registration country">{company.registration_country_code}</Fact>
+          <Fact label="Founded year">{company.founded_year}{company.founded_year_basis && ` — ${company.founded_year_basis}`}</Fact>
+          <Fact label="Employee range">{company.employee_range}{company.employee_range_basis && ` — ${company.employee_range_basis}`}</Fact>
+          <Fact label="Headcount as stated">{company.employee_count_as_stated}</Fact>
+          <Fact label="Identity">{company.identity.status}{company.identity.basis && ` — ${company.identity.basis}`}</Fact>
+          <Fact label="Research status">{company.verification_status}</Fact>
+          <Fact label="Profile documentation">{company.documentation.status} ({company.documentation.documented_fields}/{company.documentation.total_fields})</Fact>
+          <Fact label="Missing profile fields">{company.documentation.missing_fields.join(", ")}</Fact>
+          <Fact label="Research limitations">{company.research_limitations}</Fact>
+          <Fact label="Careers page">{company.careers_page_url && safeUrl(company.careers_page_url) ? <ExternalLink href={company.careers_page_url}>{company.careers_page_url}</ExternalLink> : company.careers_page_url}</Fact>
+          <Fact label="Product website">{company.product_website_url && safeUrl(company.product_website_url) ? <ExternalLink href={company.product_website_url}>{company.product_website_url}</ExternalLink> : company.product_website_url}</Fact>
+          <Fact label="Official LinkedIn">{company.linkedin_url && safeUrl(company.linkedin_url) ? <ExternalLink href={company.linkedin_url}>{company.linkedin_url}</ExternalLink> : company.linkedin_url}</Fact>
+          <Fact label="Contact page">{company.contact_page_url && safeUrl(company.contact_page_url) ? <ExternalLink href={company.contact_page_url}>{company.contact_page_url}</ExternalLink> : company.contact_page_url}</Fact>
+          <Fact label="Social profiles">{Object.entries(company.official_social_profiles).map(([name, url]) => <span key={name}>{name}: {safeUrl(url) ? <ExternalLink href={url}>{url}</ExternalLink> : url}<br /></span>)}</Fact>
+          <Fact label="Logo">{company.logo?.url && safeUrl(company.logo.url) ? <ExternalLink href={company.logo.url}>{company.logo.url}</ExternalLink> : company.logo?.url}</Fact>
+          <Fact label="Logo source">{company.logo?.source_url && safeUrl(company.logo.source_url) ? <ExternalLink href={company.logo.source_url}>{company.logo.source_url}</ExternalLink> : company.logo?.source_url}</Fact>
+          <Fact label="Created">{formatDate(company.created_at)}</Fact>
+          <Fact label="Last updated">{formatDate(company.updated_at)}</Fact>
+        </dl>
+      </section>
+
+      <section className="card" aria-labelledby="archive-classification-heading">
+        <h2 id="archive-classification-heading">Classification and business types</h2>
+        {company.classifications.length === 0 ? <p>No classifications are recorded.</p> : (
+          <ul className="record-list">{company.classifications.map((item) => (
+            <li key={item.subcategory.id}><div><strong>{item.industry.name} / {item.subcategory.name}</strong> <span className="tag">{item.role}</span>{item.evidence_source_id && <p>Evidence source: {sourceName(item.evidence_source_id)}</p>}</div></li>
+          ))}</ul>
+        )}
+        <p><strong>Business types:</strong> {company.business_types.length ? company.business_types.join(", ") : "None recorded"}</p>
+      </section>
+
+      <section className="card" aria-labelledby="archive-locations-heading">
+        <h2 id="archive-locations-heading">Locations and contacts</h2>
+        {locations.length === 0 ? <p>No locations are recorded.</p> : (
+          <ul className="record-list">{locations.map((item) => (
+            <li key={item.id}><div><strong>{placeLabel(item)}</strong> <span className="tag">{LOCATION_LABELS[item.location_type]}</span>{item.is_primary_headquarters && <span className="tag">Primary</span>}<p>{[item.location_name, streetLabel(item)].filter(Boolean).join(", ")}</p></div></li>
+          ))}</ul>
+        )}
+        {company.contacts.length === 0 ? <p>No public contacts are recorded.</p> : (
+          <ul className="record-list">{company.contacts.map((item) => <li key={item.id}><div><strong>{item.value}</strong> <span className="tag">{CONTACT_LABELS[item.contact_type]}</span><p>{item.label}</p></div></li>)}</ul>
+        )}
+      </section>
+
+      <section className="card" aria-labelledby="archive-offerings-heading">
+        <h2 id="archive-offerings-heading">Products and services</h2>
+        {company.products_services.length === 0 ? <p>No products or services are recorded.</p> : (
+          <ul className="record-list">{company.products_services.map((item) => <li key={item.id}><div><strong>{item.name}</strong> <span className="tag">{OFFERING_LABELS[item.offering_type]}</span><p>{item.description}</p></div></li>)}</ul>
+        )}
+      </section>
+
+      <section className="card" aria-labelledby="archive-sources-heading">
+        <h2 id="archive-sources-heading">Research sources</h2>
+        {company.sources.length === 0 ? <p>No research sources are recorded.</p> : (
+          <ul className="record-list">{company.sources.map((item) => (
+            <li key={item.id}><div>
+              {item.url && safeUrl(item.url) ? <ExternalLink href={item.url}>{item.name}</ExternalLink> : <strong>{item.name}</strong>}
+              <p>{item.source_type} · {item.platform ?? "Platform not recorded"} · accessed {formatDate(item.accessed_at)}</p>
+              {item.publisher && <p>Publisher: {item.publisher}</p>}
+              {item.evidence.map((evidence, index) => <p key={index}>{evidence.information_supported ?? "Claim not recorded"}{evidence.source_quality && <> <span className="tag">{QUALITY_LABELS[evidence.source_quality]}</span></>}</p>)}
+            </div></li>
+          ))}</ul>
+        )}
+      </section>
+
+      <section className="card" aria-labelledby="archive-evidence-heading">
+        <h2 id="archive-evidence-heading">Field evidence</h2>
+        {company.field_evidence.length === 0 ? <p>No field evidence is recorded.</p> : (
+          <ul className="record-list">{company.field_evidence.map((item) => (
+            <li key={item.id}><div>
+              <strong>{fieldLabel(item.field_name)}</strong>: {item.field_value ?? <Missing />}
+              <p>Source: {sourceName(item.source_id)} · Basis: {BASIS_LABELS[item.basis]} · <StatusBadge status={item.verification_status} /></p>
+              {item.evidence_notes && <p>{item.evidence_notes}</p>}
+              <p>Accessed {formatDate(item.accessed_at)}{item.verified_at && ` · verified ${formatDate(item.verified_at)}`}</p>
+            </div></li>
+          ))}</ul>
+        )}
+      </section>
+
+      <section className="card" aria-labelledby="archive-history-heading">
+        <h2 id="archive-history-heading">Verification history</h2>
+        {company.verification_history.length === 0 ? <p>No verification history is recorded.</p> : (
+          <ul className="record-list">{company.verification_history.map((item) => (
+            <li key={item.id}><div>
+              <StatusBadge status={item.status} /> {formatDate(item.created_at)}{item.reviewed_by && ` · ${item.reviewed_by.display_name}`}
+              {item.source_id && <p>Source: {sourceName(item.source_id)}</p>}
+              {item.notes && <p>{item.notes}</p>}
+            </div></li>
+          ))}</ul>
+        )}
+      </section>
+    </div>
+  );
+}
+
+/** Archive (with an explicit confirmation) or restore; both need a reason, which goes into the history. */
+function LifecycleDialog({ company, action, onClose, onDone }: { company: CompanyProfile; action: "archive" | "restore"; onClose: () => void; onDone: (message: string) => Promise<void> }) {
+  const [reason, setReason] = useState("");
+  const [confirmed, setConfirmed] = useState(action === "restore");
+  const [busy, setBusy] = useState(false);
+  const [problem, setProblem] = useState<string | null>(null);
+  const ready = reason.trim().length >= 10 && confirmed && !busy;
+  const submit = async () => {
+    if (!ready) return;
+    setBusy(true);
+    setProblem(null);
+    try {
+      if (action === "archive") await adminApi.archiveCompany(company.id, reason.trim());
+      else await adminApi.restoreCompany(company.id, reason.trim());
+      await onDone(action === "archive" ? `${company.display_name} was archived` : `${company.display_name} was restored`);
+    } catch (error) {
+      setProblem(errorMessage(error));
+      setBusy(false);
+    }
+  };
+  return (
+    <Dialog title={action === "archive" ? `Archive ${company.display_name}?` : `Restore ${company.display_name}?`} onClose={onClose} busy={busy}>
+      <div className="dialog-body">
+        <p>{action === "archive"
+          ? "The company will be hidden from the public directory, search, industry counts and the research exports. Nothing is deleted: its records, sources, evidence and history are kept, and it can be restored."
+          : "The company will appear again in the public directory, search, counts and exports."}</p>
+        <div className="field">
+          <label htmlFor="lifecycle-reason">Reason (at least 10 characters, kept in the history)</label>
+          <textarea id="lifecycle-reason" name="reason" value={reason} maxLength={2000} disabled={busy} onChange={(event) => setReason(event.target.value)} />
+        </div>
+        {action === "archive" && (
+          <label className="check"><input id="confirm-archive" name="confirm_archive" type="checkbox" checked={confirmed} disabled={busy} onChange={(event) => setConfirmed(event.target.checked)} /> <span>I confirm that {company.display_name} should be archived</span></label>
+        )}
+      </div>
+      {problem && <div className="notice notice-error" role="alert">{problem}</div>}
+      <div className="button-row dialog-actions">
+        <button type="button" className="button button-secondary" disabled={busy} onClick={onClose}>Cancel</button>
+        <button type="button" className={`button ${action === "archive" ? "button-danger" : "button-primary"}`} disabled={!ready} onClick={() => void submit()}>
+          {busy ? "Working…" : action === "archive" ? "Archive company" : "Restore company"}
+        </button>
+      </div>
+    </Dialog>
   );
 }
 

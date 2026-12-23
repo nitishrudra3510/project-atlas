@@ -1,5 +1,5 @@
 import { Search } from "lucide-react";
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useId, useRef, useState } from "react";
 
 interface SearchInputProps {
   label: string;
@@ -11,6 +11,7 @@ interface SearchInputProps {
 
 /** Text filter that searches shortly after typing stops, or at once with Enter. */
 export function SearchInput({ label, placeholder, value, maxLength, onSearch }: SearchInputProps) {
+  const id = useId();
   const [text, setText] = useState(value);
   const sent = useRef(value);
   const latest = useRef(onSearch);
@@ -40,9 +41,11 @@ export function SearchInput({ label, placeholder, value, maxLength, onSearch }: 
   return (
     <div className="search-input">
       <Search size={17} aria-hidden="true" />
+      <label className="visually-hidden" htmlFor={id}>{label}</label>
       <input
+        id={id}
+        name="search"
         type="search"
-        aria-label={label}
         placeholder={placeholder ?? label}
         maxLength={maxLength}
         value={text}

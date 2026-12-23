@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { pageList } from "../components/Pagination";
-import { listValues, sortValue, toApiQuery, withList, withoutFilters, withPage, withSort, withText } from "../lib/companyQuery";
+import { activeFilterCount, listValues, sortValue, toApiQuery, withList, withoutFilters, withPage, withSort, withText } from "../lib/companyQuery";
 import { formatDate, isCountryCode, placeLabel, safeUrl } from "../lib/format";
 import { buildPayload, toFormValues, validateFields, type FieldDef } from "../lib/forms";
 
@@ -27,6 +27,17 @@ describe("company query", () => {
     expect(toApiQuery(params).has("utm")).toBe(false);
     expect(toApiQuery(params).getAll("country")).toEqual(["GB", "IE"]);
     expect(toApiQuery(new URLSearchParams("q=+&page=2")).toString()).toBe("page=2");
+  });
+  it("sends the admin-only archive parameter only when asked to", () => {
+    const withArchive = new URLSearchParams("archived=all&q=bank");
+    expect(toApiQuery(withArchive).has("archived")).toBe(false);
+    expect(toApiQuery(withArchive, ["archived"]).get("archived")).toBe("all");
+  });
+  it("keeps the research-status filter, counts it and clears it with the other filters", () => {
+    const pending = new URLSearchParams("verification_status=pending&sort=name&order=desc");
+    expect(toApiQuery(pending).getAll("verification_status")).toEqual(["pending"]);
+    expect(activeFilterCount(pending)).toBe(1);
+    expect(withoutFilters(pending).toString()).toBe("sort=name&order=desc");
   });
   it("reads comma lists except for company sizes, whose values contain commas", () => {
     expect(listValues(new URLSearchParams("country=GB,IE"), "country")).toEqual(["GB", "IE"]);

@@ -43,30 +43,34 @@ const year = z.coerce.number().int().min(1000).max(2100).optional();
 
 export const SORT_FIELDS = ["name", "founded_year", "employee_range", "verification_status", "identity_status", "documentation"] as const;
 
-export const companyListQuerySchema = z
-  .object({
-    q: singleText(200),
-    industry: listOf(identifier),
-    subcategory: listOf(identifier),
-    country: listOf(z.string().transform((value) => value.toUpperCase()).pipe(z.string().regex(/^[A-Z]{2}$/, "Must be an ISO 3166-1 alpha-2 code"))),
-    location: singleText(100),
-    business_type: listOf(caseInsensitive(BUSINESS_TYPES, "business type")),
-    employee_range: listOf(caseInsensitive(EMPLOYEE_RANGES, "employee range"), false),
-    founded_from: year,
-    founded_to: year,
-    identity_status: listOf(z.enum(IDENTITY_STATUSES)),
-    documentation_status: listOf(z.enum(DOCUMENTATION_STATUSES)),
-    verification_status: listOf(z.enum(VERIFICATION_STATUSES)),
-    sort: z.enum(SORT_FIELDS).default("name"),
-    order: z.enum(["asc", "desc"]).default("asc"),
-    page: z.coerce.number().int().min(1).max(100_000).default(1),
-    page_size: z.coerce.number().int().min(1).max(MAX_PAGE_SIZE).default(20),
-  })
-  .strict()
-  .refine((query) => query.founded_from === undefined || query.founded_to === undefined || query.founded_from <= query.founded_to, {
-    message: "founded_from must not be later than founded_to",
-    path: ["founded_from"],
-  });
+const companyListFilterShape = {
+  q: singleText(200),
+  industry: listOf(identifier),
+  subcategory: listOf(identifier),
+  country: listOf(z.string().transform((value) => value.toUpperCase()).pipe(z.string().regex(/^[A-Z]{2}$/, "Must be an ISO 3166-1 alpha-2 code"))),
+  location: singleText(100),
+  business_type: listOf(caseInsensitive(BUSINESS_TYPES, "business type")),
+  employee_range: listOf(caseInsensitive(EMPLOYEE_RANGES, "employee range"), false),
+  founded_from: year,
+  founded_to: year,
+  identity_status: listOf(z.enum(IDENTITY_STATUSES)),
+  documentation_status: listOf(z.enum(DOCUMENTATION_STATUSES)),
+  verification_status: listOf(z.enum(VERIFICATION_STATUSES)),
+  sort: z.enum(SORT_FIELDS).default("name"),
+  order: z.enum(["asc", "desc"]).default("asc"),
+};
+const pageShape = {
+  page: z.coerce.number().int().min(1).max(100_000).default(1),
+  page_size: z.coerce.number().int().min(1).max(MAX_PAGE_SIZE).default(20),
+};
+const foundedRangeValid = (query: { founded_from?: number; founded_to?: number }) =>
+  query.founded_from === undefined || query.founded_to === undefined || query.founded_from <= query.founded_to;
+const foundedRangeIssue = {
+  message: "founded_from must not be later than founded_to",
+  path: ["founded_from"],
+};
+export const companyListFilterSchema = z.object(companyListFilterShape).strict().refine(foundedRangeValid, foundedRangeIssue);
+export const companyListQuerySchema = z.object({ ...companyListFilterShape, ...pageShape }).strict().refine(foundedRangeValid, foundedRangeIssue);
 
 export type CompanyListQuery = z.infer<typeof companyListQuerySchema>;
 
@@ -163,9 +167,16 @@ export interface CompanySummary {
   business_types: string[];
 }
 
+/** Which companies a list includes. Public lists always use "active"; archived companies are admin-only. */
+export const ARCHIVE_SCOPES = ["active", "archived", "all"] as const;
+export type ArchiveScope = (typeof ARCHIVE_SCOPES)[number];
+
 /** Filters, counts and pages in PostgreSQL; only the requested page is returned to the application. */
-export async function listCompanies(query: CompanyListQuery) {
-  const { where, params } = buildCompanyFilter(query);
+export async function listCompanies(query: CompanyListQuery, scope: ArchiveScope = "active") {
+  const filter = buildCompanyFilter(query);
+  const archiveCondition = scope === "active" ? "c.archived_at IS NULL" : scope === "archived" ? "c.archived_at IS NOT NULL" : null;
+  const where = archiveCondition ? (filter.where ? `${filter.where}\n  AND ${archiveCondition}` : `WHERE ${archiveCondition}`) : filter.where;
+  const { params } = filter;
   const from = `FROM companies c LEFT JOIN company_profiles p ON p.company_id = c.id
     JOIN company_profile_documentation d ON d.company_id = c.id`;
   const countResult = await pool.query<{ total: number }>(`SELECT count(*)::int AS total ${from} ${where}`, params);
@@ -184,7 +195,7 @@ export async function listCompanies(query: CompanyListQuery) {
      )
      SELECT c.id, c.display_name, c.legal_name, c.website, c.description, p.official_logo_url AS logo_url,
             c.identity_status, d.documentation_status, d.missing_fields,
-            c.verification_status, p.founded_year, p.employee_range,
+            c.verification_status,${scope === "active" ? "" : " c.archived_at,"} p.founded_year, p.employee_range,
             cls.industry, cls.subcategory, hq.headquarters,
             coalesce(loc.countries, '{}') AS countries, coalesce(bt.business_types, '{}') AS business_types
        FROM page
@@ -228,4 +239,22 @@ export async function listCompanies(query: CompanyListQuery) {
       total_pages: Math.ceil(total / query.page_size),
     },
   };
+}
+
+/** Returns the complete filtered ID set rather than a visible page, with a caller-provided cap. */
+export async function findCompanyIds(query: CompanyListQuery, scope: ArchiveScope, maxRecords: number) {
+  const filter = buildCompanyFilter(query);
+  const archiveCondition = scope === "active" ? "c.archived_at IS NULL" : scope === "archived" ? "c.archived_at IS NOT NULL" : null;
+  const where = archiveCondition ? (filter.where ? `${filter.where}\n  AND ${archiveCondition}` : `WHERE ${archiveCondition}`) : filter.where;
+  const from = `FROM companies c LEFT JOIN company_profiles p ON p.company_id = c.id
+    JOIN company_profile_documentation d ON d.company_id = c.id`;
+  const countResult = await pool.query<{ total: number }>(`SELECT count(*)::int AS total ${from} ${where}`, filter.params);
+  const total = countResult.rows[0]?.total ?? 0;
+  if (total > maxRecords) return { ids: [], total, exceedsLimit: true };
+  const limitParameter = `$${filter.params.length + 1}`;
+  const idResult = await pool.query<{ id: string }>(
+    `SELECT c.id ${from} ${where} ${buildOrderBy(query)} LIMIT ${limitParameter}`,
+    [...filter.params, maxRecords],
+  );
+  return { ids: idResult.rows.map((row) => row.id), total, exceedsLimit: false };
 }

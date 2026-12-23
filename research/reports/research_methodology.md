@@ -66,6 +66,8 @@ Every company was revisited individually on 2026-12-17. The official homepage, t
 
 ## Verification, duplicates, privacy
 
+The levels below describe the original research status. Identity and profile documentation are explained in the [verification methodology](verification_methodology.md).
+
 Use the assignment levels: VERIFIED requires official identity plus supporting evidence for important collected facts and no unresolved material conflict; PARTIALLY_VERIFIED means credible identity with material gaps; UNVERIFIED means evidence is insufficient; REJECTED is reserved for unsuitable or duplicate candidates. Source quality is tracked separately from company verification.
 
 Normalize names by lowercasing and removing punctuation/spacing differences for comparison. Normalize website hosts by lowercasing and dropping `www.` and default ports. Review same-name/different-domain and same-domain/different-name cases manually. Preserve genuine subsidiaries as separate entities only when the evidence establishes distinct businesses; document uncertain relationships.
@@ -76,11 +78,11 @@ Collect only public business contacts published by the organization. Do not coll
 
 Use empty values for unavailable facts. Employee ranges, founding years, logos, LinkedIn URLs, and physical locations are included only when supported by accessed evidence. A public company or recognizable brand alone is not adequate support for specific profile fields.
 
-The current schema lacks multiple requested profile fields, a primary/secondary classification flag, and the `PARTIALLY_VERIFIED` state; the supplements and proposed minimal migration are documented in the data dictionary. Source records can be linked to companies through verification history, but cannot independently state field-level support except in notes.
+Identity and profile completeness are recorded separately since migration 006.
 
-## Expansion toward 1,000
+## Expansion to 1,000
 
-Treat this work as a staged first milestone, not completion of the 1,000-company objective. Continue country-by-industry batches, deduplicate before entry, use official sources first, and publish counts from validated rows only. Add more only while source quality remains adequate.
+The expansion was carried out on 2026-12-18 and brought the dataset to 1,000 companies. Leads were checked automatically, read one by one, and kept only when their identity was established. The rules are in the [verification methodology](verification_methodology.md), the results in the [dataset statistics](dataset_statistics.md), and the working files in [`expansion/`](../expansion/README.md).
 
 ## Research execution record
 

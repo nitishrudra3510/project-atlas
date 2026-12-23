@@ -13,6 +13,9 @@ describe.skipIf(!url)(`discovery API against ${READ_DATABASE} (read-only)`, () =
   let sql: pg.Pool;
   let appPool: pg.Pool;
   let before: Record<string, string>;
+  let companies = 0;
+
+  const count = async (query: string) => (await sql.query<{ n: number }>(`SELECT count(*)::int AS n FROM ${query}`)).rows[0]!.n;
 
   const ids = async (query: string, params: unknown[] = []) =>
     new Set((await sql.query<{ id: string }>(query, params)).rows.map((row) => row.id));
@@ -29,6 +32,7 @@ describe.skipIf(!url)(`discovery API against ${READ_DATABASE} (read-only)`, () =
   beforeAll(async () => {
     sql = await connectExpected(url!, READ_DATABASE);
     before = await fingerprint(sql);
+    companies = await count("companies");
     process.env.DATABASE_URL = url;
     process.env.LOG_LEVEL = "silent";
     delete process.env.AUTH_TOKEN_SECRET;
@@ -50,12 +54,12 @@ describe.skipIf(!url)(`discovery API against ${READ_DATABASE} (read-only)`, () =
     it("returns the first page with accurate totals and summary fields", async () => {
       const response = await request(app).get("/api/companies");
       expect(response.status).toBe(200);
-      expect(response.body.pagination).toEqual({ page: 1, page_size: 20, total: 100, total_pages: 5 });
+      expect(response.body.pagination).toEqual({ page: 1, page_size: 20, total: companies, total_pages: Math.ceil(companies / 20) });
       expect(response.body.data).toHaveLength(20);
       const first = response.body.data[0];
       expect(Object.keys(first).sort()).toEqual([
-        "business_types", "countries", "description", "display_name", "employee_range", "founded_year", "headquarters",
-        "id", "industry", "legal_name", "logo_url", "subcategory", "verification_status", "website",
+        "business_types", "countries", "description", "display_name", "documentation_status", "employee_range", "founded_year", "headquarters",
+        "id", "identity_status", "industry", "legal_name", "logo_url", "missing_fields", "subcategory", "verification_status", "website",
       ]);
       const names = response.body.data.map((company: { display_name: string }) => company.display_name.toLowerCase());
       expect(names).toEqual([...names].sort((a: string, b: string) => (a < b ? -1 : a > b ? 1 : 0)));
@@ -63,16 +67,18 @@ describe.skipIf(!url)(`discovery API against ${READ_DATABASE} (read-only)`, () =
 
     it("pages through every company exactly once", async () => {
       const { ids: listed, total } = await all("/api/companies");
-      expect(total).toBe(100);
-      expect(new Set(listed).size).toBe(100);
+      expect(total).toBe(companies);
+      expect(listed).toHaveLength(companies);
+      expect(new Set(listed).size).toBe(companies);
       expect(new Set(listed)).toEqual(await ids("SELECT id FROM companies"));
     });
 
     it("returns an empty page past the end with the real total", async () => {
-      const response = await request(app).get("/api/companies?page=6&page_size=20");
+      const lastPage = Math.ceil(companies / 20);
+      const response = await request(app).get(`/api/companies?page=${lastPage + 1}&page_size=20`);
       expect(response.status).toBe(200);
       expect(response.body.data).toEqual([]);
-      expect(response.body.pagination).toMatchObject({ page: 6, total: 100, total_pages: 5 });
+      expect(response.body.pagination).toMatchObject({ page: lastPage + 1, total: companies, total_pages: lastPage });
     });
 
     it.each([
@@ -199,10 +205,34 @@ describe.skipIf(!url)(`discovery API against ${READ_DATABASE} (read-only)`, () =
     });
 
     it("filters by verification status", async () => {
-      const response = await request(app).get("/api/companies?verification_status=verified");
-      expect(response.body.pagination.total).toBe(33);
-      const partial = await request(app).get("/api/companies?verification_status=partially_verified");
-      expect(partial.body.pagination.total).toBe(67);
+      for (const status of ["verified", "partially_verified"]) {
+        const response = await request(app).get(`/api/companies?verification_status=${status}`);
+        expect(response.body.pagination.total).toBe(await count(`companies WHERE verification_status = '${status}'`));
+      }
+    });
+
+    it("filters by identity status independently of the research status", async () => {
+      const verified = await ids("SELECT id FROM companies WHERE identity_status = 'verified'");
+      expect(new Set((await all("/api/companies?identity_status=verified")).ids)).toEqual(verified);
+      const partial = await request(app).get("/api/companies?identity_status=verified&verification_status=partially_verified");
+      expect(partial.body.pagination.total).toBe(await count("companies WHERE identity_status = 'verified' AND verification_status = 'partially_verified'"));
+      expect(partial.body.pagination.total).toBeGreaterThan(0);
+      const unverified = await request(app).get("/api/companies?identity_status=unverified");
+      expect(unverified.body.pagination.total).toBe(companies - verified.size);
+      expect((await request(app).get("/api/companies?identity_status=confirmed")).status).toBe(400);
+    });
+
+    it("filters by profile documentation, recomputed here from the stored fields", async () => {
+      const missing = `(c.legal_name IS NULL)::int + (c.description IS NULL)::int + (NOT EXISTS (SELECT 1 FROM products_services x WHERE x.company_id = c.id))::int
+        + (NOT EXISTS (SELECT 1 FROM company_business_types x WHERE x.company_id = c.id))::int
+        + (NOT EXISTS (SELECT 1 FROM company_locations x WHERE x.company_id = c.id AND x.location_type = 'headquarters'))::int
+        + (p.founded_year IS NULL)::int + (p.employee_range IS NULL)::int + (p.official_logo_url IS NULL)::int + (p.official_linkedin_url IS NULL)::int + (p.public_contact_url IS NULL)::int
+        + (NOT EXISTS (SELECT 1 FROM company_contacts x WHERE x.company_id = c.id AND x.contact_type = 'email'))::int
+        + (NOT EXISTS (SELECT 1 FROM company_contacts x WHERE x.company_id = c.id AND x.contact_type = 'phone'))::int`;
+      for (const [status, rule] of [["fully_documented", "= 0"], ["partially_documented", "BETWEEN 1 AND 6"], ["limited_information", "> 6"]]) {
+        const expected = await ids(`SELECT c.id FROM companies c LEFT JOIN company_profiles p ON p.company_id = c.id WHERE ${missing} ${rule}`);
+        expect(new Set((await all(`/api/companies?documentation_status=${status}`)).ids), status).toEqual(expected);
+      }
     });
 
     it("combines filters with AND semantics", async () => {
@@ -261,9 +291,9 @@ describe.skipIf(!url)(`discovery API against ${READ_DATABASE} (read-only)`, () =
       values.every((value, index) => index === 0 || (descending ? values[index - 1]! >= value : values[index - 1]! <= value));
 
     it("sorts by name in both directions", async () => {
-      const ascending = await sortKeys("sort=name", "display_name");
-      const descending = await sortKeys("sort=name&order=desc", "display_name");
-      expect(descending).toEqual([...ascending].reverse());
+      const ascending = await all("/api/companies?sort=name");
+      const descending = await all("/api/companies?sort=name&order=desc");
+      expect(descending.ids).toEqual([...ascending.ids].reverse());
     });
 
     it("sorts by founded year with unknown years last", async () => {
@@ -286,6 +316,14 @@ describe.skipIf(!url)(`discovery API against ${READ_DATABASE} (read-only)`, () =
       const statuses = ["verified", "partially_verified", "pending", "unverified", "rejected"];
       const values = (await sortKeys("sort=verification_status", "verification_status")).map(ordinal(statuses));
       expect(isSorted(values)).toBe(true);
+    });
+
+    it("sorts by identity status and by profile documentation", async () => {
+      const identity = (await sortKeys("sort=identity_status", "identity_status")).map(ordinal(["verified", "unverified", "rejected"]));
+      expect(isSorted(identity)).toBe(true);
+      const missing = (await sortKeys("sort=documentation&order=desc", "missing_fields")).map((fields: string[]) => fields.length);
+      expect(isSorted(missing)).toBe(true);
+      expect(missing[0]).toBe(0);
     });
 
     it("rejects fields outside the sort allowlist", async () => {
@@ -317,7 +355,8 @@ describe.skipIf(!url)(`discovery API against ${READ_DATABASE} (read-only)`, () =
       expect(amazon.locations.headquarters[1]).toMatchObject({ is_primary_headquarters: false, locality: "Arlington" });
       expect(amazon.locations.operating_offices).toHaveLength(2);
       expect(amazon.logo).toBeNull();
-      expect(amazon.founded_year).toBeNull();
+      expect(amazon.founded_year).toBe(1994);
+      expect(amazon.documentation.missing_fields).toContain("official_logo_url");
     });
 
     it("returns contacts, legal name and field evidence that keeps its own status", async () => {
@@ -342,7 +381,17 @@ describe.skipIf(!url)(`discovery API against ${READ_DATABASE} (read-only)`, () =
       }
     });
 
-    it("returns every related record exactly once for all 100 companies", async () => {
+    it("returns the identity conclusion with its basis, and lists what is missing", async () => {
+      const response = await request(app).get("/api/companies/5c794884-c34e-523b-ae38-0892ab5ac696");
+      const stripe = response.body.data;
+      expect(stripe.identity).toMatchObject({ status: "verified", basis: expect.stringContaining("Wikidata"), checked_at: expect.stringMatching(DATE_ONLY) });
+      expect(stripe.verification_status).toBe("partially_verified");
+      expect(stripe.documentation).toMatchObject({ status: "partially_documented", total_fields: 12 });
+      expect(stripe.documentation.documented_fields + stripe.documentation.missing_fields.length).toBe(12);
+      expect(stripe.documentation.missing_fields).toEqual(expect.arrayContaining(["legal_name", "public_email", "public_phone"]));
+    });
+
+    it("returns every related record exactly once for every company", { timeout: 240_000 }, async () => {
       const totals = { locations: 0, offerings: 0, contacts: 0, business_types: 0, field_evidence: 0, source_links: 0, verifications: 0, classifications: 0 };
       const companyIds = [...(await ids("SELECT id FROM companies"))];
       for (const id of companyIds) {
@@ -363,7 +412,9 @@ describe.skipIf(!url)(`discovery API against ${READ_DATABASE} (read-only)`, () =
         totals.classifications += profile.classifications.length;
       }
       expect(totals).toEqual({
-        locations: 287, offerings: 195, contacts: 42, business_types: 214, field_evidence: 997, source_links: 527, verifications: 422, classifications: 100,
+        locations: await count("company_locations"), offerings: await count("products_services"), contacts: await count("company_contacts"),
+        business_types: await count("company_business_types"), field_evidence: await count("company_field_evidence"),
+        source_links: await count("company_source_evidence"), verifications: await count("company_verifications"), classifications: await count("company_subcategories"),
       });
     });
 
@@ -419,7 +470,9 @@ describe.skipIf(!url)(`discovery API against ${READ_DATABASE} (read-only)`, () =
         "SELECT country_code::text AS value, count(DISTINCT company_id)::int AS company_count FROM company_locations GROUP BY 1 ORDER BY 1",
       );
       expect(response.body.data.countries).toEqual(rows);
-      expect(response.body.data.verification_statuses).toEqual(expect.arrayContaining([{ value: "verified", company_count: 33 }]));
+      expect(response.body.data.verification_statuses).toEqual(expect.arrayContaining([{ value: "verified", company_count: await count("companies WHERE verification_status = 'verified'") }]));
+      expect(response.body.data.identity_statuses).toEqual(expect.arrayContaining([{ value: "verified", company_count: await count("companies WHERE identity_status = 'verified'") }]));
+      expect(response.body.data.documentation_statuses.reduce((sum: number, entry: { company_count: number }) => sum + entry.company_count, 0)).toBe(companies);
       expect(response.body.data.employee_ranges).toHaveLength(8);
       expect(response.body.data.business_types).toHaveLength(13);
     });

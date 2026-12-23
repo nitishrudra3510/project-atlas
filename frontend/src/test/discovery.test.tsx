@@ -6,7 +6,7 @@ import { apiError, industries, location, mockApi, page, place, profile, referenc
 describe("company discovery", () => {
   it("lists companies from the API and states missing values", async () => {
     mockApi({ ...reference, "GET /companies": () => page([summary(), summary({ id: "c-2", display_name: "Beta Test", founded_year: null, headquarters: null, countries: ["GB", "IE"] })], 45) });
-    renderApp("/");
+    renderApp("/companies");
     const row = (await screen.findByRole("link", { name: "Beta Test" })).closest("li")!;
     expect(within(row).getByText("Not publicly available")).toBeTruthy();
     expect(within(row).getByText("Locations in United Kingdom, Ireland")).toBeTruthy();
@@ -112,6 +112,11 @@ describe("company profile", () => {
     mockApi({ "GET /companies/c-1": () => ({ body: { data: profile() } }) });
     renderApp("/companies/c-1");
     await screen.findByRole("heading", { level: 1, name: "Alpha Test" });
+    const sectionNav = within(screen.getByRole("navigation", { name: "Company profile sections" }));
+    for (const label of ["Overview", "Business information", "Products & services", "Sources", "Evidence", "Verification history"]) {
+      const target = sectionNav.getByRole("link", { name: label }).getAttribute("href")!;
+      expect(document.querySelector(target), `${label} navigation target`).toBeTruthy();
+    }
     for (const label of ["Legal name", "Founded", "Company size", "Business type", "Website", "LinkedIn", "Contact page", "Business e-mail", "Business phone"]) {
       expect(screen.getByText(label).nextElementSibling?.textContent, label).toBe("Not publicly available");
     }

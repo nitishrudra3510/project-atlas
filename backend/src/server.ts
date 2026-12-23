@@ -3,7 +3,7 @@ import { config } from "./config.js";
 import { logger } from "./logger.js";
 import { pool } from "./db/pool.js";
 
-const server = app.listen(config.PORT, () => {
+const server = app.listen(config.PORT, "0.0.0.0", () => {
   logger.info({ port: config.PORT }, "Project Atlas API listening");
 });
 

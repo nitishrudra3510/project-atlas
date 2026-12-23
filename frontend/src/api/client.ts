@@ -84,6 +84,50 @@ export async function apiRequest<T>(path: string, options: RequestOptions = {}):
   return payload as T;
 }
 
+export async function apiDownload(path: string, options: Pick<RequestOptions, "method" | "body"> = {}) {
+  const headers: Record<string, string> = { Accept: "*/*" };
+  if (options.body !== undefined) headers["Content-Type"] = "application/json";
+  const token = auth.getToken();
+  if (token) headers.Authorization = `Bearer ${token}`;
+  let response: Response;
+  try {
+    response = await fetch(`${BASE_URL}${path}`, {
+      method: options.method ?? "GET",
+      headers,
+      body: options.body === undefined ? undefined : JSON.stringify(options.body),
+    });
+  } catch {
+    throw new ApiError("The Atlas API could not be reached. Check your connection and try again.", 0, "NETWORK_ERROR");
+  }
+  if (!response.ok) {
+    const payload: unknown = await response.json().catch(() => null);
+    if (response.status === 401) auth.onUnauthorized();
+    throw toApiError(response.status, payload);
+  }
+  const disposition = response.headers.get("Content-Disposition") ?? "";
+  const filename = disposition.match(/filename="([^"]+)"/i)?.[1] ?? "project-atlas-export";
+  return { blob: await response.blob(), filename };
+}
+
+export async function apiUpload<T>(path: string, form: FormData): Promise<T> {
+  const headers: Record<string, string> = { Accept: "application/json" };
+  const token = auth.getToken();
+  if (token) headers.Authorization = `Bearer ${token}`;
+  let response: Response;
+  try {
+    response = await fetch(`${BASE_URL}${path}`, { method: "POST", headers, body: form });
+  } catch {
+    throw new ApiError("The Atlas API could not be reached. Check your connection and try again.", 0, "NETWORK_ERROR");
+  }
+  const payload: unknown = await response.json().catch(() => null);
+  if (!response.ok) {
+    if (response.status === 401) auth.onUnauthorized();
+    throw toApiError(response.status, payload);
+  }
+  if (payload === null) throw toApiError(response.status, payload);
+  return payload as T;
+}
+
 /** Unwraps the API's `{ data }` envelope. */
 export async function apiData<T>(path: string, options?: RequestOptions): Promise<T> {
   const result = await apiRequest<{ data: T } | undefined>(path, options);
