@@ -1,6 +1,7 @@
 /** Types for the REST API documented in docs/api/api-reference.md. */
 
 export type VerificationStatus = "verified" | "partially_verified" | "pending" | "unverified" | "rejected";
+export type FieldEvidenceStatus = VerificationStatus | "provenance_pending";
 export type IdentityStatus = "verified" | "unverified" | "rejected";
 export type DocumentationStatus = "fully_documented" | "partially_documented" | "limited_information";
 export type LocationType = "headquarters" | "regional_headquarters" | "operating_office" | "registered_office" | "other";
@@ -121,7 +122,7 @@ export interface FieldEvidence {
   contact_id: string | null;
   basis: EvidenceBasis;
   evidence_notes: string | null;
-  verification_status: VerificationStatus;
+  verification_status: FieldEvidenceStatus;
   accessed_at: string | null;
   verified_at: string | null;
 }

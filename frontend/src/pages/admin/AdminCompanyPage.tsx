@@ -537,12 +537,20 @@ function Evidence({ company, onSaved }: SectionProps) {
       {reviewing && (
         <Dialog title={`Review ${fieldLabel(reviewing.field_name).toLowerCase()}`} onClose={() => setReviewing(null)}>
           <div className="dialog-body">
+            {reviewing.verification_status === "provenance_pending" && (
+              <Notice tone="warning">
+                The source export marked this evidence verified but did not include administrator review provenance. It is not currently treated as verified. Review the cited source and select a status to record a new administrator decision.
+              </Notice>
+            )}
             <p className="break"><strong>{reviewing.field_value ?? "No value recorded"}</strong></p>
             {reviewedSource && safeUrl(reviewedSource.url) && <p>Check it against <ExternalLink href={reviewedSource.url!}>{reviewedSource.name}</ExternalLink></p>}
           </div>
           <RecordForm
             fields={evidenceReviewFields}
-            initial={{ verification_status: reviewing.verification_status, evidence_notes: reviewing.evidence_notes }}
+            initial={{
+              verification_status: reviewing.verification_status === "provenance_pending" ? "pending" : reviewing.verification_status,
+              evidence_notes: reviewing.evidence_notes,
+            }}
             mode="replace"
             submitLabel="Save review"
             onCancel={() => setReviewing(null)}

@@ -1,4 +1,4 @@
-import type { ContactType, DocumentationStatus, EvidenceBasis, IdentityStatus, LocationType, OfferingType, SourceQuality, SourceType, VerificationStatus } from "../api/types";
+import type { ContactType, DocumentationStatus, EvidenceBasis, FieldEvidenceStatus, IdentityStatus, LocationType, OfferingType, SourceQuality, SourceType, VerificationStatus } from "../api/types";
 import { humanize } from "./format";
 
 /** Display labels for the controlled values of the API. */
@@ -8,6 +8,10 @@ export const STATUS_LABELS: Record<VerificationStatus, string> = {
   pending: "Pending review",
   unverified: "Unverified",
   rejected: "Rejected",
+};
+export const FIELD_EVIDENCE_STATUS_LABELS: Record<FieldEvidenceStatus, string> = {
+  ...STATUS_LABELS,
+  provenance_pending: "Provenance pending — not verified",
 };
 
 /** Is this a genuine, correctly identified company? Says nothing about how complete the profile is. */

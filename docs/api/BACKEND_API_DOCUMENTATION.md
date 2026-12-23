@@ -591,7 +591,7 @@ Body requires `status` (`verified`, `unverified`, `rejected`) and `basis` (10–
 
 #### `PATCH /api/admin/companies/:companyId/field-evidence/:evidenceId`
 
-Body requires `verification_status` (the verification status vocabulary) and optionally `evidence_notes` (nullable, max 5,000). Updates only evidence for that company, records the reviewing admin, and sets/clears `verified_at` according to the requested status. Success is `200` with the updated field-evidence row. The response does not include reviewer identity; the full profile field-evidence representation also exposes `verified_at`.
+Body requires `verification_status` (the verification status vocabulary) and optionally `evidence_notes` (nullable, max 5,000). Updates only evidence for that company, records the reviewing admin, and sets/clears `verified_at` according to the requested status. Success is `200` with the updated field-evidence row. The response does not include reviewer identity; the full profile field-evidence representation also exposes `verified_at`. The `provenance_pending` value is read-only import-exception state and is not accepted by this endpoint; it means the source export said `verified`, but administrator review provenance was unavailable.
 
 ### Archive and restore (soft deletion)
 

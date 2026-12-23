@@ -184,6 +184,9 @@ const REQUIRED_HEADERS: Record<FileKey, string[]> = {
   fieldEvidence: ["id", "company_id", "field_name", "field_value", "source_id", "location_id", "product_service_id", "contact_id", "basis", "evidence_notes", "verification_status", "accessed_at"],
   verifications: ["id", "company_id", "source_id", "reviewed_by", "status", "notes", "verified_at"],
 };
+const OPTIONAL_HEADERS: Partial<Record<FileKey, string[]>> = {
+  fieldEvidence: ["reviewed_by", "verified_at"],
+};
 
 export class ExportError extends Error {}
 
@@ -199,6 +202,9 @@ export async function loadResearchExports(researchRoot: string): Promise<Record<
       }
       const missing = REQUIRED_HEADERS[key].filter((header) => !parsed.headers.includes(header));
       if (missing.length) throw new ExportError(`${file}: missing column(s) ${missing.join(", ")}`);
+      for (const header of OPTIONAL_HEADERS[key] ?? []) {
+        if (!parsed.headers.includes(header)) parsed.headers.push(header);
+      }
       return [key, parsed] as const;
     }),
   );
@@ -401,15 +407,17 @@ export function buildImportPlan(exports: Record<FileKey, CsvFile>): TableSpec[] 
       key: ["id"],
       columns: {
         id: "uuid", company_id: "uuid", field_name: "text", field_value: "text", source_id: "uuid", location_id: "uuid",
-        product_service_id: "uuid", contact_id: "uuid", basis: "text", evidence_notes: "text", verification_status: "text", accessed_at: "date",
+        product_service_id: "uuid", contact_id: "uuid", basis: "text", evidence_notes: "text", verification_status: "text",
+        accessed_at: "date", reviewed_by: "uuid", verified_at: timestampCast,
       },
       rows: exports.fieldEvidence.records.map((r) =>
         pick(f.fieldEvidence, r, {
           id: "id", company_id: "company_id", field_name: "field_name", field_value: "field_value", source_id: "source_id", location_id: "location_id",
           product_service_id: "product_service_id", contact_id: "contact_id", basis: "basis", evidence_notes: "evidence_notes",
-          verification_status: "verification_status", accessed_at: "accessed_at",
+          verification_status: "verification_status", accessed_at: "accessed_at", reviewed_by: "reviewed_by", verified_at: "verified_at",
         }),
       ),
+      verify: { verified_at: "to_char(verified_at AT TIME ZONE 'UTC', 'YYYY-MM-DD\"T\"HH24:MI:SS.US\"Z\"')" },
     },
     {
       table: "company_verifications",
@@ -469,7 +477,7 @@ export function belongsToArchived(table: string, row: Record<string, unknown>, a
 
 export const FIELD_EVIDENCE_REVIEW_CHECK = {
   name: "field evidence leaves 'pending' only through a recorded administrator review",
-  sql: "SELECT id FROM company_field_evidence WHERE verification_status <> 'pending' AND reviewed_by IS NULL",
+  sql: "SELECT id FROM company_field_evidence WHERE verification_status NOT IN ('pending', 'provenance_pending') AND reviewed_by IS NULL",
 } as const;
 
 export const rowKey = (spec: TableSpec, values: Record<string, Value>) => spec.key.map((column) => values[column] ?? "").join("|");

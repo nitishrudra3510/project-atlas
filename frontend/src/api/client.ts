@@ -18,7 +18,38 @@ export class ApiError extends Error {
   }
 }
 
-const BASE_URL = (import.meta.env.VITE_API_BASE_URL || "/api").replace(/\/+$/, "");
+const API_BASE_URL = normalizeApiBaseUrl(import.meta.env.VITE_API_BASE_URL);
+
+function appendApiPrefix(path: string): string {
+  const basePath = path.replace(/\/+$/, "").replace(/(?:\/api)+$/i, "");
+  return `${basePath}/api`;
+}
+
+export function normalizeApiBaseUrl(configured?: string): string {
+  const value = configured?.trim();
+  if (!value) return "/api";
+  if (value.startsWith("/") && !value.startsWith("//")) return appendApiPrefix(value);
+
+  let url: URL;
+  try {
+    url = new URL(value);
+  } catch {
+    throw new Error("VITE_API_BASE_URL must be an HTTP(S) URL or a root-relative API path.");
+  }
+  if (!["http:", "https:"].includes(url.protocol) || url.username || url.password || url.search || url.hash) {
+    throw new Error("VITE_API_BASE_URL must be an HTTP(S) URL or a root-relative API path.");
+  }
+  return `${url.origin}${appendApiPrefix(url.pathname)}`;
+}
+
+export function buildApiUrl(baseUrl: string, path: string): string {
+  const base = normalizeApiBaseUrl(baseUrl);
+  const resourcePath = path
+    .replace(/^\/+/, "")
+    .replace(/^api(?=\/|\?|$)/i, "")
+    .replace(/^\/+/, "");
+  return `${base}${resourcePath ? `/${resourcePath}` : ""}`;
+}
 
 interface AuthBridge {
   getToken: () => string | null;
@@ -63,7 +94,7 @@ export async function apiRequest<T>(path: string, options: RequestOptions = {}):
 
   let response: Response;
   try {
-    response = await fetch(`${BASE_URL}${path}`, {
+    response = await fetch(buildApiUrl(API_BASE_URL, path), {
       method: options.method ?? "GET",
       headers,
       body: options.body === undefined ? undefined : JSON.stringify(options.body),
@@ -91,7 +122,7 @@ export async function apiDownload(path: string, options: Pick<RequestOptions, "m
   if (token) headers.Authorization = `Bearer ${token}`;
   let response: Response;
   try {
-    response = await fetch(`${BASE_URL}${path}`, {
+    response = await fetch(buildApiUrl(API_BASE_URL, path), {
       method: options.method ?? "GET",
       headers,
       body: options.body === undefined ? undefined : JSON.stringify(options.body),
@@ -115,7 +146,7 @@ export async function apiUpload<T>(path: string, form: FormData): Promise<T> {
   if (token) headers.Authorization = `Bearer ${token}`;
   let response: Response;
   try {
-    response = await fetch(`${BASE_URL}${path}`, { method: "POST", headers, body: form });
+    response = await fetch(buildApiUrl(API_BASE_URL, path), { method: "POST", headers, body: form });
   } catch {
     throw new ApiError("The Atlas API could not be reached. Check your connection and try again.", 0, "NETWORK_ERROR");
   }

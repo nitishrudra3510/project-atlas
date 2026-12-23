@@ -68,7 +68,7 @@ The deployment package must retain `database/migrations/` beside the workspaces.
 
 ### Vercel frontend project configuration
 
-The repository has no `vercel.json` or Vercel project configuration. A likely configuration is:
+The root `vercel.json` defines the frontend build command, `frontend/dist` output, and an SPA fallback for client-side routes such as `/companies` and `/admin/login` when the Vercel project root is the repository root. `frontend/vercel.json` supplies the same SPA fallback when the project root is `frontend`; keep the build/output settings appropriate to the selected root.
 
 ```text
 Project root:    repository root
@@ -80,10 +80,10 @@ Output folder:   frontend/dist
 For a split-origin deployment, set the build-time variable:
 
 ```text
-VITE_API_BASE_URL=https://<stable-render-api-host>/api
+VITE_API_BASE_URL=https://<stable-render-api-host>
 ```
 
-Set backend `CORS_ORIGIN` to the exact public frontend origin, including scheme and hostname (and port if applicable). CORS currently accepts one exact origin. Vercel preview hostnames therefore need a deliberate strategy. Alternatively, configure a Vercel external rewrite for `/api/*` to Render and keep the browser API base same-origin; no such rewrite is currently present. Whichever approach is selected, verify SPA fallback behavior for direct navigation to routes such as `/admin/login` and `/companies/<id>`.
+The frontend API client normalizes this value to exactly one `/api` suffix, whether the setting is an origin or already ends in `/api`. Set backend `CORS_ORIGIN` to the exact public frontend origin, including scheme and hostname (and port if applicable). CORS currently accepts one exact origin. Vercel preview hostnames therefore need a deliberate strategy. Verify SPA fallback behavior for direct navigation to routes such as `/admin/login` and `/companies/<id>`.
 
 Do not set `API_PROXY_TARGET` as a production API URL; it is only consumed by Vite's dev and preview servers.
 
@@ -116,7 +116,7 @@ Set secrets through the hosting provider's secret/environment manager, not sourc
 - `GET /api/health` is liveness only and returns `200 {"status":"ok"}` without checking PostgreSQL.
 - `GET /api/health/ready` checks PostgreSQL and compares recorded `atlas_migrations` entries with the migrations shipped in the code. It returns 503 when the database is unavailable, the history cannot be checked, or migrations are pending. It is read-only and never applies migrations.
 - Use `/api/health/ready` as the service readiness/health-check path; do not treat `/api/health` or a successful build as evidence of database readiness.
-- Vercel must route `/api` to the Render API or the frontend must be built with the absolute API URL. Current repository configuration provides neither production route.
+- For split-origin deployments, `VITE_API_BASE_URL` must resolve to the Render API; the client appends `/api` centrally. The root Vercel configuration provides SPA fallback routing but does not proxy API requests.
 
 ## Database migrations, backups, and recovery
 

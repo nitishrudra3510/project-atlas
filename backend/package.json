@@ -13,6 +13,7 @@
     "db:migrate": "tsx src/db/migrate.ts",
     "db:migrate:dist": "node dist/db/migrate.js",
     "db:import": "tsx src/db/import-research.ts",
+    "db:import:staging": "tsx src/db/staging-import.ts",
     "admin:create": "tsx src/db/create-admin.ts"
   },
   "dependencies": {

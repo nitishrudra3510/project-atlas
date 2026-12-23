@@ -1,8 +1,8 @@
 import { ExternalLink as ExternalIcon } from "lucide-react";
 import { useState, type ReactNode } from "react";
-import type { DocumentationStatus, IdentityStatus, VerificationStatus } from "../api/types";
+import type { DocumentationStatus, FieldEvidenceStatus, IdentityStatus, VerificationStatus } from "../api/types";
 import { NOT_AVAILABLE, safeUrl } from "../lib/format";
-import { DOCUMENTATION_SHORT, IDENTITY_LABELS, STATUS_LABELS } from "../lib/vocabulary";
+import { DOCUMENTATION_SHORT, FIELD_EVIDENCE_STATUS_LABELS, IDENTITY_LABELS, STATUS_LABELS } from "../lib/vocabulary";
 
 /** Main badge of a company: its identity only. */
 export function IdentityBadge({ status }: { status: IdentityStatus }) {
@@ -13,8 +13,9 @@ export function IdentityBadge({ status }: { status: IdentityStatus }) {
 export const ProfileDocumentation = ({ status }: { status: DocumentationStatus }) => <span>Profile information: {DOCUMENTATION_SHORT[status] ?? status}</span>;
 
 /** Status of one review or evidence row. */
-export function StatusBadge({ status }: { status: VerificationStatus }) {
-  return <span className={`badge badge-${status}`}><span className="badge-dot" aria-hidden="true" />{STATUS_LABELS[status] ?? status}</span>;
+export function StatusBadge({ status }: { status: VerificationStatus | FieldEvidenceStatus }) {
+  const label = status === "provenance_pending" ? FIELD_EVIDENCE_STATUS_LABELS[status] : STATUS_LABELS[status];
+  return <span className={`badge badge-${status}`}><span className="badge-dot" aria-hidden="true" />{label}</span>;
 }
 
 /** Official logo, or the company's initials when there is no logo or it cannot be loaded. */

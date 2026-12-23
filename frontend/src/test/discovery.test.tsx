@@ -153,7 +153,7 @@ describe("company profile", () => {
         locations: { headquarters: [place()], regional_headquarters: [], operating_offices: [], registered_offices: [office], other: [] },
         contacts: [{ id: "k-1", contact_type: "email", value: "info@alpha.example", label: "General", location_id: "l-1" }],
         sources: [source],
-        field_evidence: [{ id: "e-1", field_name: "location", field_value: "London", source_id: "s-1", location_id: "l-1", product_service_id: null, contact_id: null, basis: "official_disclosure", evidence_notes: null, verification_status: "pending", accessed_at: "2026-01-01", verified_at: null }],
+        field_evidence: [{ id: "e-1", field_name: "location", field_value: "London", source_id: "s-1", location_id: "l-1", product_service_id: null, contact_id: null, basis: "official_disclosure", evidence_notes: null, verification_status: "provenance_pending", accessed_at: "2026-01-01", verified_at: null }],
       }) } }),
     });
     renderApp("/companies/c-1");
@@ -167,6 +167,7 @@ describe("company profile", () => {
     expect(document.querySelector('a[href^="javascript"]')).toBeNull();
     expect(screen.getByText(/accessed 1 Jan 2026/)).toBeTruthy();
     expect(screen.getByText("Field-level evidence (1)")).toBeTruthy();
+    expect(screen.getByText("Provenance pending — not verified")).toBeTruthy();
   });
   it("reports an unknown company", async () => {
     mockApi({ "GET /companies/x": () => apiError(400, "VALIDATION_ERROR", "Invalid request") });
